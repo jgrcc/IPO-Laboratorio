@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 04 de laboratorio: análisis de tareas (HTA y Gherkin) y cierre de la Actividad A (contexto de uso). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 04 · Análisis de tareas y cierre de la Actividad A · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 04 · Material de apoyo · Cierre de la Actividad A</p>
+    <h1>Análisis de tareas y cierre de la Actividad A
+      <span class="sub">Estructurar qué hace el usuario con HTA y Gherkin, y ensamblar el contexto de uso completo</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>04 · Análisis de tareas (cierre Actividad A)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CG05 · CI17 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: del escenario a la estructura</a></li>
+          <li class="lvl2"><a href="#niveles">Objetivo, tarea y acción: tres niveles distintos</a></li>
+          <li class="lvl2"><a href="#hta">HTA: análisis jerárquico de tareas</a></li>
+          <li class="lvl2"><a href="#gherkin">Gherkin: la tarea como comportamiento verificable</a></li>
+          <li class="lvl2"><a href="#complementan">HTA y Gherkin: dos miradas que se complementan</a></li>
+          <li class="lvl2"><a href="#info">La información de la tarea, puente a los requisitos</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Elegid el objetivo clave del escenario</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Construid el HTA con sus planes</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Anotad la información de cada tarea</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Escribid escenarios Gherkin</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Ensamblad y revisad el contexto de uso</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: se cierra la Actividad A</a>
+        <ol>
+          <li class="lvl2"><a href="#cierre">Ensamblar las cuatro piezas del contexto de uso</a></li>
+          <li class="lvl2"><a href="#entregable">El entregable completo de la Actividad A</a></li>
+          <li class="lvl2"><a href="#puente">De la tarea al requisito: el puente a la Actividad B</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la Actividad B (requisitos de usuario)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Esta sesión cierra la <strong>Actividad A</strong> con su pieza más operativa: el <strong>análisis de tareas</strong>. Ya tenéis personas, escenarios y journey map; ahora estructuráis <strong>qué hace exactamente</strong> el usuario.</p>
+    <p>Es la práctica «análisis de tareas del usuario» del Tema 2 y completa el componente «tareas e información» del contexto de uso.</p>
+    <p>Léela antes del laboratorio y traed el escenario de contexto de la Sesión 03: es el punto de partida de hoy.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Veréis <strong>dos técnicas complementarias</strong>: <strong>HTA</strong> (estructura jerárquica de la tarea) y <strong>Gherkin</strong> (comportamiento verificable). Una mapea; la otra especifica y prueba.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>número de tareas/objetivos a analizar</strong> y el <strong>formato del entregable</strong> completo de la Actividad A se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Distinguido <strong>objetivo, tarea y acción</strong> en una actividad real.</li>
+      <li>Construido un <strong>HTA</strong> (jerarquía de subtareas con sus <strong>planes</strong>) de un objetivo clave.</li>
+      <li>Anotado la <strong>información</strong> que cada tarea necesita y produce.</li>
+      <li>Escrito <strong>escenarios Gherkin</strong> (camino feliz y algún caso límite) verificables.</li>
+      <li><strong>Ensamblado y revisado</strong> el contexto de uso completo para cerrar la Actividad A.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG05 · ingeniería del software</span>
+        <span class="pill">CI17 · diseñar y evaluar interfaces</span>
+        <span class="pill">CB04 · transmitir soluciones</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, estructurando la actividad del usuario.</li>
+        <li><strong>De método:</strong> deriva criterios verificables (Gherkin) que conectan el análisis con los requisitos y las pruebas.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es el análisis de tareas, la diferencia entre objetivo, tarea y acción, las técnicas HTA y Gherkin, y cómo la información de la tarea lleva a los requisitos.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: del escenario a la estructura</h3>
+
+    <p>El escenario de la Sesión 03 os dio la historia en prosa. El análisis de tareas la <strong>descompone y ordena</strong>.</p>
+    <p>Pasáis de «Marta paga y sube al autobús» a una estructura precisa de subtareas que podéis discutir, completar y verificar.</p>
+
+    <h4>Para qué sirve, en concreto</h4>
+    <ul>
+      <li><strong>Entender</strong> la actividad real, paso a paso.</li>
+      <li><strong>Detectar</strong> pasos redundantes o propensos a error.</li>
+      <li><strong>Derivar</strong> requisitos y decisiones de diseño: qué debe permitir el sistema, en qué orden y con qué información.</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Analizar tareas es responder con rigor: <strong>¿qué hace la persona, en qué pasos, en qué orden, con qué información y bajo qué condiciones?</strong> Es el puente entre el escenario (narrativo) y los requisitos (verificables).</p>
+    </div>
+  </section>
+
+  <section id="niveles" class="sec--v" aria-labelledby="niveles-h">
+    <h3 id="niveles-h"><span class="num" aria-hidden="true">1.2</span>Objetivo, tarea y acción: tres niveles distintos</h3>
+
+    <p>El lenguaje corriente mezcla tres palabras que aquí son niveles distintos. Conviene separarlas antes de descomponer nada.</p>
+    <ul>
+      <li><strong>Objetivo (goal):</strong> el <strong>estado final</strong> que la persona desea, sin el «cómo». Ej.: «tener el billete validado antes de subir».</li>
+      <li><strong>Tarea:</strong> la <strong>actividad estructurada</strong> para lograrlo. Ej.: «preparar el pago y validar».</li>
+      <li><strong>Acción u operación:</strong> el <strong>paso atómico</strong>, indivisible para nuestro propósito. Ej.: «acercar el móvil al validador».</li>
+    </ul>
+
+    <p>La distinción no es académica: el diseño debe servir al <strong>objetivo</strong>, no perpetuar las tareas de hoy.</p>
+    <p>Un buen diseño a veces <strong>elimina</strong> tareas enteras manteniendo el objetivo. Analizad las tareas para entender el objetivo, y luego preguntaos si siguen siendo necesarias.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Un error clásico es «pavimentar el camino de tierra»: digitalizar tal cual un proceso manual con sus mismos pasos absurdos. El análisis de tareas separa el <strong>objetivo</strong> (que se conserva) de las <strong>tareas</strong> (que se pueden rediseñar o suprimir).</p>
+    </div>
+  </section>
+
+  <section id="hta" class="sec--v" aria-labelledby="hta-h">
+    <h3 id="hta-h"><span class="num" aria-hidden="true">1.3</span>HTA: análisis jerárquico de tareas</h3>
+
+    <p>El <strong>Análisis Jerárquico de Tareas</strong> (HTA) es la técnica más extendida. Descompone un <strong>objetivo</strong> en una jerarquía de subtareas y operaciones, y añade <strong>planes</strong> que indican en qué orden y bajo qué condiciones se ejecutan.</p>
+
+    <h4>Los cuatro elementos del HTA</h4>
+    <ol class="pillars">
+      <li><b>Objetivo (nivel 0).</b> El propósito global en términos del usuario. No es una función del sistema ni una pantalla.</li>
+      <li><b>Tareas y subtareas.</b> La descomposición en niveles (1; 1.1; 1.1.1…). Conviene <strong>4–8 por nivel</strong>: menos no aporta, más abruma.</li>
+      <li><b>Operaciones.</b> Las hojas del árbol: acciones atómicas donde se deja de descomponer.</li>
+      <li><b>Planes.</b> El elemento <strong>distintivo</strong>. Para cada tarea con subtareas, un plan dice cómo se combinan. Sin planes, el HTA es solo una lista.</li>
+    </ol>
+
+    <h4>Los tres patrones de plan</h4>
+    <ul>
+      <li><strong>Secuencia:</strong> «Plan 0: hacer 1, luego 2, luego 3».</li>
+      <li><strong>Selección (condición):</strong> «Plan 1: si hay saldo, hacer 1.1; si no, 1.2».</li>
+      <li><strong>Iteración:</strong> «Plan 2: repetir 2.1 hasta completar el campo».</li>
+    </ul>
+
+    <h4>Un ejemplo de descomposición</h4>
+    <p>El mismo objetivo que usaremos después en Gherkin, ahora descompuesto como HTA con su numeración y sus planes:</p>
+    <pre class="code" aria-label="Ejemplo de descomposición HTA del objetivo validar el billete"><code><span class="kw">0</span>  Tener el billete validado antes de subir
+   <span class="kw">1</span>  Comprobar el saldo del título
+   <span class="kw">2</span>  Recargar el título de transporte
+      <span class="kw">2.1</span>  Elegir el importe de recarga
+      <span class="kw">2.2</span>  Confirmar el pago
+   <span class="kw">3</span>  Validar el billete en el acceso
+
+<span class="kw">Plan 0:</span> hacer 1; <span class="cm">si el saldo es insuficiente →</span> hacer 2; después, hacer 3.
+<span class="kw">Plan 2:</span> hacer 2.1 y luego 2.2 <span class="cm">(secuencia)</span>.</code></pre>
+    <p>Fijaos en la lectura: el <strong>nivel 0</strong> es un objetivo (sin pantallas), las hojas (2.1, 2.2, 3) son <strong>operaciones</strong>, y los <strong>planes</strong> añaden el orden y la condición que una simple lista no expresaría.</p>
+
+    <h4>¿Hasta dónde descomponer? La regla P × C</h4>
+    <p>No se descompone hasta el infinito. La heurística clásica es la <strong>regla P × C</strong>: parad cuando la <strong>probabilidad</strong> de que el paso se haga mal por el <strong>coste</strong> de ese fallo sea aceptablemente baja, o cuando la operación ya sea obvia.</p>
+    <p>Mantened un nivel de detalle <strong>coherente</strong> en todas las ramas: no bajéis una rama a la pulsación de teclas y dejéis otra en lo general.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>HTA = objetivo + jerarquía de subtareas + operaciones + <strong>planes</strong>. Los planes (secuencia, selección, iteración) son lo que convierte una lista en un análisis: capturan la lógica de la tarea.</p>
+    </div>
+  </section>
+
+  <section id="gherkin" class="sec--v" aria-labelledby="gherkin-h">
+    <h3 id="gherkin-h"><span class="num" aria-hidden="true">1.4</span>Gherkin: la tarea como comportamiento verificable</h3>
+
+    <p>El HTA estructura la tarea. <strong>Gherkin</strong> describe su <strong>comportamiento esperado</strong> de forma estructurada y verificable, con ejemplos concretos.</p>
+    <p>Viene del <strong>BDD</strong> (Desarrollo Guiado por el Comportamiento) y enlaza directamente con tu formación en ingeniería del software.</p>
+
+    <h4>La estructura Dado / Cuando / Entonces</h4>
+    <ul>
+      <li><strong>Dado:</strong> el contexto o precondición.</li>
+      <li><strong>Cuando:</strong> la acción o evento (uno por escenario).</li>
+      <li><strong>Entonces:</strong> el resultado esperado, <strong>observable y verificable</strong>.</li>
+    </ul>
+
+    <pre class="code" aria-label="Ejemplo de escenario Gherkin en español"><code><span class="kw">Característica:</span> Validar el billete antes de subir
+  <span class="kw">Escenario:</span> Validación con saldo suficiente
+    <span class="kw">Dado</span> que Marta tiene saldo en su título de transporte
+    <span class="kw">Cuando</span> valida el billete en el acceso
+    <span class="kw">Entonces</span> el sistema muestra el estado "Validado"
+    <span class="kw">Y</span> descuenta un viaje del saldo</code></pre>
+
+    <h4>Declarativo, no imperativo</h4>
+    <p>Gherkin debe describir la <strong>intención</strong> («confirmo el pago»), no los clics de una interfaz concreta («pulso el botón azul»).</p>
+    <p>Lo declarativo sobrevive al rediseño; lo imperativo se rompe en cuanto cambia una pantalla.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Cada <em>Entonces</em> debe poder comprobarse: es la semilla de un criterio de aceptación y de una prueba. Escribid Gherkin <strong>declarativo</strong> (intención y comportamiento), no atado a botones.</p>
+    </div>
+  </section>
+
+  <section id="complementan" class="sec--v" aria-labelledby="complementan-h">
+    <h3 id="complementan-h"><span class="num" aria-hidden="true">1.5</span>HTA y Gherkin: dos miradas que se complementan</h3>
+
+    <p>No compiten: responden a preguntas distintas sobre la misma tarea.</p>
+
+    <table class="data">
+      <caption>HTA y Gherkin: qué aporta cada técnica al análisis de tareas.</caption>
+      <thead>
+        <tr><th scope="col">Técnica</th><th scope="col">Responde a</th><th scope="col">Produce</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">HTA</th><td>¿De qué pasos se compone y en qué orden?</td><td>La estructura jerárquica con planes</td></tr>
+        <tr><th scope="row">Gherkin</th><td>¿Cómo se comporta y cómo sé que está bien?</td><td>Criterios de aceptación verificables</td></tr>
+      </tbody>
+    </table>
+
+    <p>La cadena de trabajo es limpia: <strong>escenario → HTA → Gherkin → requisitos</strong>.</p>
+    <p>Primero la historia, luego su estructura, luego su comportamiento verificable y, de ahí, los requisitos de la Actividad B.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Gherkin no es un ejercicio académico: es el lenguaje de herramientas como Cucumber, usadas en la industria para que negocio, diseño y desarrollo compartan los mismos criterios. Lo que escribís aquí es, literalmente, el formato de las pruebas de aceptación reales.</p>
+    </div>
+  </section>
+
+  <section id="info" class="sec--v" aria-labelledby="info-h">
+    <h3 id="info-h"><span class="num" aria-hidden="true">1.6</span>La información de la tarea, puente a los requisitos</h3>
+
+    <p>Analizar una tarea no es solo ordenar pasos: es identificar la <strong>información</strong> que cada paso necesita y produce.</p>
+    <p>Esa información es la materia prima del diseño de la información (Actividad C) y de los requisitos (Actividad B).</p>
+
+    <h4>Qué anotar para cada tarea</h4>
+    <ul>
+      <li><strong>Entradas:</strong> qué datos necesita la persona para hacer el paso.</li>
+      <li><strong>Salidas:</strong> qué produce o qué cambia tras hacerlo.</li>
+      <li><strong>Condiciones:</strong> qué debe cumplirse para poder hacerlo.</li>
+      <li><strong>Errores posibles:</strong> qué puede salir mal (semilla de requisitos de robustez y accesibilidad).</li>
+    </ul>
+    <p>Con esto, el análisis de tareas deja de ser descriptivo y se vuelve <strong>generador de requisitos</strong>.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Cada tarea maneja información: entradas, salidas, condiciones y errores. Ahí están escondidos los requisitos funcionales, de usabilidad y de accesibilidad que especificaréis en la Actividad B.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para estructurar la tarea de vuestro proyecto y cerrar el contexto de uso: del objetivo al HTA, la información, Gherkin y el ensamblaje final.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Elegid el objetivo clave del escenario</h3>
+
+    <p>Partid del escenario de contexto de la Sesión 03 y extraed el objetivo que vais a analizar.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · El objetivo, sin pantallas</span>
+      <p>Escribid el <strong>objetivo</strong> de la tarea clave de vuestra persona primaria en términos de usuario (un estado final deseado). Comprobad que <strong>no menciona ninguna interfaz</strong>.</p>
+    </div>
+
+    <p>Test rápido de un buen objetivo:</p>
+    <ul>
+      <li>Describe un <strong>resultado</strong>, no una acción concreta del sistema.</li>
+      <li>Seguiría teniendo sentido aunque cambiarais por completo la solución.</li>
+      <li>Es el objetivo de la <strong>persona</strong>, no una función que queréis programar.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Construid el HTA con sus planes</h3>
+
+    <p>Descomponed ese objetivo en una jerarquía de subtareas, y no olvidéis lo que distingue a un HTA: los <strong>planes</strong>.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Jerarquía + planes</span>
+      <p>Dibujad el <strong>HTA</strong> del objetivo: numeración por niveles (0; 1; 1.1…), 4–8 subtareas por nivel, operaciones como hojas y, sobre todo, un <strong>plan</strong> por cada tarea con subtareas (secuencia, selección o iteración).</p>
+    </div>
+
+    <p>Comprobaciones antes de dar el HTA por bueno:</p>
+    <ul>
+      <li>¿El nivel 0 es un <strong>objetivo</strong>, no una pantalla?</li>
+      <li>¿Cada tarea con hijos tiene su <strong>plan</strong>?</li>
+      <li>¿El <strong>detalle es coherente</strong> en todas las ramas?</li>
+    </ul>
+    <p>Una jerarquía sin planes no es un HTA: es una lista.</p>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Anotad la información de cada tarea</h3>
+
+    <p>El HTA dice qué pasos hay; ahora añadid qué <strong>información</strong> mueve cada uno.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Entradas, salidas, condiciones</span>
+      <p>Para las operaciones principales del HTA, anotad sus <strong>entradas</strong>, <strong>salidas</strong>, <strong>condiciones</strong> y <strong>errores posibles</strong>. Marcad los errores que afecten a personas con distintas capacidades.</p>
+    </div>
+
+    <p>Esta tabla de información os servirá doblemente:</p>
+    <ul>
+      <li>Para el <strong>diseño de la información</strong> de la Actividad C (qué datos mostrar y pedir).</li>
+      <li>Para los <strong>requisitos</strong> de la Actividad B (qué debe permitir y validar el sistema).</li>
+    </ul>
+    <p>Los errores posibles son, muchas veces, la semilla de los requisitos de accesibilidad (WCAG AA).</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Escribid escenarios Gherkin</h3>
+
+    <p>Convertid las tareas clave en comportamiento verificable. Empezad por el camino feliz y añadid un caso límite.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Dado / Cuando / Entonces</span>
+      <p>Escribid <strong>dos escenarios Gherkin</strong> de una tarea clave: uno de <strong>camino feliz</strong> y uno de <strong>caso límite</strong> (error o accesibilidad). Que cada <em>Entonces</em> sea <strong>observable</strong> y los pasos sean <strong>declarativos</strong>.</p>
+    </div>
+
+    <p>Plantilla para vuestro caso límite (adaptadla):</p>
+    <pre class="code" aria-label="Plantilla Gherkin de caso límite"><code><span class="kw">Escenario:</span> <span class="cm">&lt;qué falla o qué condición especial&gt;</span>
+  <span class="kw">Dado</span> <span class="cm">&lt;contexto/precondición&gt;</span>
+  <span class="kw">Cuando</span> <span class="cm">&lt;acción única&gt;</span>
+  <span class="kw">Entonces</span> <span class="cm">&lt;resultado observable, p. ej. un mensaje de error claro&gt;</span></code></pre>
+    <p>Evitad dos errores: pasos imperativos («pulso el botón azul») y resultados no verificables («es fácil de usar»).</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Ensamblad y revisad el contexto de uso</h3>
+
+    <p>Última tarea de la Actividad A: juntar todas las piezas en un solo documento coherente.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Cierre de la Actividad A</span>
+      <p>Reunid <strong>problema, usuarios, escenarios y tareas</strong> en una única especificación del contexto de uso. Revisad que todo sea <strong>trazable</strong>: cada tarea responde al objetivo, que responde al problema definido en la Sesión 02.</p>
+    </div>
+
+    <p>Lista de comprobación antes de entregar:</p>
+    <ul>
+      <li>¿El <strong>problema</strong> (POV) sigue siendo el mismo o ha evolucionado con la investigación?</li>
+      <li>¿Las <strong>personas</strong> y el <strong>HTA</strong> apuntan al mismo objetivo?</li>
+      <li>¿Hay <strong>evidencia</strong> de la investigación (a quién observasteis, qué preguntasteis)?</li>
+      <li>¿Aparece ya la <strong>accesibilidad</strong> como preocupación (usuarios diversos, errores)?</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid el montaje y haced una revisión conjunta final.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El análisis de tareas es el punto donde el diseño de interacción se da la mano con tu <strong>ingeniería del software</strong> (CG05).</p>
+    <p>El HTA es pariente del análisis de requisitos; Gherkin es, directamente, el formato de las pruebas de aceptación que usarás en proyectos reales.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes programar una funcionalidad a partir de una idea vaga. Si lo haces, descubrirás los huecos cuando ya tengas código escrito.</p>
+    <p>Estructurar la tarea antes —barato, en una pizarra— es lo que separa improvisar pantallas de construir lo que el usuario necesita, con criterios que sabrás verificar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El análisis de tareas enlaza el DCH con la ingeniería del software: HTA estructura como el análisis de requisitos, y Gherkin escribe criterios de aceptación verificables. Diseñas y, de paso, preparas tus pruebas.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: se cierra la Actividad A</h2>
+    <p class="lead">Cómo se ensambla el contexto de uso completo, qué incluye el entregable de la Actividad A y cómo la tarea analizada se convierte en el puente hacia los requisitos de la Actividad B.</p>
+  </div>
+
+  <section id="cierre" class="sec--c" aria-labelledby="cierre-h">
+    <h3 id="cierre-h"><span class="num" aria-hidden="true">3.1</span>Ensamblar las cuatro piezas del contexto de uso</h3>
+
+    <p>Con esta sesión se completa la <strong>Actividad A</strong>, el primer checkpoint obligatorio. Cuatro sesiones, cuatro piezas, un solo entregable.</p>
+
+    <ul class="cycle">
+      <li><b>Problema (Sesión 02)</b>El POV, el mapa de empatía y las preguntas «¿Cómo podríamos…?».</li>
+      <li><b>Usuarios (Sesión 03)</b>Grupos de interés y personas, con su primaria por interfaz.</li>
+      <li><b>Escenarios (Sesión 03)</b>Escenarios de contexto y journey maps.</li>
+      <li><b>Tareas (Sesión 04)</b>HTA con planes, información y escenarios Gherkin.</li>
+    </ul>
+
+    <p>El valor no está solo en las piezas, sino en que encajen: que todo apunte al mismo problema.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>El entregable completo de la Actividad A</h3>
+
+    <p>El entregable de la Actividad A es la <strong>especificación del contexto de uso</strong> con sus cuatro componentes, más la evidencia del proceso.</p>
+
+    <table class="data">
+      <caption>Contenido del entregable completo de la Actividad A y su origen.</caption>
+      <thead>
+        <tr><th scope="col">Componente</th><th scope="col">Qué incluye</th><th scope="col">Técnica</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Definición del problema</th><td>POV, mapa de empatía</td><td>Design Thinking</td></tr>
+        <tr><th scope="row">Usuarios</th><td>Grupos de interés y personas</td><td>Personas (Cooper)</td></tr>
+        <tr><th scope="row">Escenarios</th><td>Escenario de contexto y journey map</td><td>Escenarios</td></tr>
+        <tr><th scope="row">Tareas e información</th><td>HTA con planes, información y Gherkin</td><td>HTA + Gherkin</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad los mínimos del proyecto: la entrega es un <strong>checkpoint obligatorio</strong>, hay que <strong>evidenciar el proceso</strong> y la <strong>accesibilidad</strong> (WCAG AA) ya debe asomar como preocupación.</p>
+  </section>
+
+  <section id="puente" class="sec--c" aria-labelledby="puente-h">
+    <h3 id="puente-h"><span class="num" aria-hidden="true">3.3</span>De la tarea al requisito: el puente a la Actividad B</h3>
+
+    <p>El análisis de tareas no cierra solo la Actividad A: abre la Actividad B. Los requisitos no se inventan, se <strong>derivan</strong> de él.</p>
+
+    <ul>
+      <li>Cada <strong>operación</strong> del HTA sugiere algo que el sistema <strong>debe permitir</strong> (requisito funcional).</li>
+      <li>Cada <strong>plan</strong> (orden, condición) sugiere reglas de comportamiento.</li>
+      <li>Cada <strong>Entonces</strong> de Gherkin es ya un <strong>criterio de aceptación</strong>.</li>
+      <li>Cada <strong>error posible</strong> y cada usuario diverso apuntan a requisitos de accesibilidad (WCAG AA).</li>
+    </ul>
+    <p>Así, lo que producís hoy es la materia prima directa de la especificación de requisitos.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>HTA y Gherkin son el eslabón A → B con forma casi de requisito: operaciones que el sistema debe permitir y «entonces» que ya son criterios de aceptación. Cerráis una actividad y dejáis medio armada la siguiente.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia la Actividad B (requisitos de usuario)</h3>
+
+    <p>Con la Actividad A cerrada, el proyecto entra en su segunda fase: convertir todo ese entendimiento en <strong>requisitos verificables</strong>.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A (cerrada)</b>Entendéis y especificáis el contexto de uso: problema, usuarios, escenarios y tareas.</li>
+      <li><b>Actividad B · Requisitos</b>Traducís el contexto en requisitos funcionales y metas de usabilidad y accesibilidad (WCAG AA).</li>
+      <li><b>Actividad C · Diseño</b>Diseñáis prototipos que cumplen esos requisitos.</li>
+      <li><b>Actividad D · Evaluación</b>Comprobáis con usuarios y verificáis los criterios de aceptación que hoy empezáis a escribir.</li>
+    </ul>
+
+    <p>Fijaos en el detalle: los escenarios Gherkin de hoy reaparecerán en la Actividad D como pruebas. El trabajo se reaprovecha de punta a punta.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Cerrar un análisis de contexto y pasarlo a requisitos es exactamente lo que hace un equipo profesional al terminar la fase de <em>discovery</em>. Habéis recorrido, a escala, la primera mitad de un proyecto de UX real.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué diferencia objetivo, tarea y acción?</summary>
+      <p>El objetivo es el estado final deseado (sin «cómo»); la tarea es la actividad estructurada para lograrlo; la acción u operación es el paso atómico. El diseño sirve al objetivo; las tareas pueden cambiar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cuáles son los elementos del HTA y por qué los planes son esenciales?</summary>
+      <p>Objetivo (nivel 0), tareas/subtareas, operaciones (hojas) y planes. Sin planes (secuencia, selección, iteración) el HTA es solo una lista: los planes capturan el orden y las condiciones, es decir, la lógica de la tarea.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué es Gherkin y qué significa que sea «declarativo»?</summary>
+      <p>Un lenguaje estructurado (Dado/Cuando/Entonces) para describir el comportamiento de una tarea con ejemplos verificables. Declarativo significa que describe la intención («confirmo el pago»), no los clics de una interfaz concreta.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo se complementan HTA y Gherkin?</summary>
+      <p>HTA mapea la estructura de la tarea (pasos y orden); Gherkin especifica su comportamiento verificable (criterios de aceptación). La cadena es escenario → HTA → Gherkin → requisitos.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo conecta el análisis de tareas con la Actividad B?</summary>
+      <p>Las operaciones del HTA sugieren requisitos funcionales, los planes sugieren reglas, cada «Entonces» de Gherkin es un criterio de aceptación y los errores posibles apuntan a requisitos de accesibilidad. Los requisitos se derivan, no se inventan.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Análisis de tareas</dt>
+      <dd>Estudio sistemático de lo que las personas hacen para alcanzar un objetivo: tareas, subtareas, operaciones, información, orden y condiciones.</dd>
+      <dt>Objetivo / Tarea / Acción</dt>
+      <dd>Objetivo: estado final deseado. Tarea: actividad estructurada para lograrlo. Acción u operación: paso atómico.</dd>
+      <dt>HTA (Análisis Jerárquico de Tareas)</dt>
+      <dd>Técnica que descompone un objetivo en una jerarquía de subtareas y operaciones, con planes que fijan el orden y las condiciones.</dd>
+      <dt>Plan (en HTA)</dt>
+      <dd>Indicación de cómo se combinan las subtareas: secuencia, selección (condición) o iteración. Elemento distintivo del HTA.</dd>
+      <dt>Operación</dt>
+      <dd>Hoja del árbol HTA: acción atómica donde se deja de descomponer.</dd>
+      <dt>Regla de parada (P × C)</dt>
+      <dd>Heurística para decidir hasta dónde descomponer: se para cuando la probabilidad de fallo por su coste es baja, o cuando la operación ya es obvia.</dd>
+      <dt>Gherkin</dt>
+      <dd>Lenguaje estructurado y legible para describir el comportamiento de una tarea mediante ejemplos (Dado/Cuando/Entonces). Lenguaje de Cucumber.</dd>
+      <dt>BDD (Desarrollo Guiado por el Comportamiento)</dt>
+      <dd>Enfoque que describe el comportamiento esperado con ejemplos que sirven de especificación y de prueba de aceptación. Origen de Gherkin.</dd>
+      <dt>Dado / Cuando / Entonces</dt>
+      <dd>Dado: contexto o precondición. Cuando: la acción o evento (uno por escenario). Entonces: el resultado esperado, observable y verificable.</dd>
+      <dt>Declarativo / Imperativo</dt>
+      <dd>Declarativo: describe la intención y el comportamiento (correcto). Imperativo: describe clics concretos de la interfaz (frágil ante el rediseño).</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>El <strong>análisis de tareas</strong> convierte la historia del escenario en una estructura manejable y cierra la Actividad A.</li>
+        <li>Distingue <strong>objetivo</strong> (estado final), <strong>tarea</strong> (actividad) y <strong>acción</strong> (paso atómico); el diseño sirve al objetivo.</li>
+        <li><strong>HTA</strong> = objetivo + subtareas + operaciones + <strong>planes</strong> (secuencia, selección, iteración). Sin planes, es una lista.</li>
+        <li>La <strong>regla P × C</strong> dice hasta dónde descomponer; mantened detalle coherente.</li>
+        <li><strong>Gherkin</strong> describe el comportamiento verificable (Dado/Cuando/Entonces); escríbelo <strong>declarativo</strong>.</li>
+        <li>HTA y Gherkin se complementan: <strong>escenario → HTA → Gherkin → requisitos</strong>.</li>
+        <li>La <strong>información</strong> de cada tarea (entradas, salidas, condiciones, errores) esconde los requisitos de la Actividad B.</li>
+        <li>Se cierra la <strong>Actividad A</strong>: problema + usuarios + escenarios + tareas, trazables y con evidencia del proceso.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Análisis de tareas y HTA.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Análisis de tareas y establecimiento de requisitos.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Modelado del trabajo y de las tareas del usuario.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Objetivos frente a tareas.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Tareas y acciones del usuario.)</li>
+    </ol>
+    <p>Normas técnicas:</p>
+    <ol class="refs" start="6">
+      <li>UNE-EN ISO 9241-11. <em>Usabilidad: contexto de uso, usuarios, tareas y entorno</em> (ISO 9241-11:2018).</li>
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em>.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="8">
+      <li>Cucumber. <em lang="en">Gherkin Reference</em> (sintaxis Dado/Cuando/Entonces y BDD).</li>
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a>. Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 04 de laboratorio: <em>Análisis de tareas (HTA y Gherkin) y cierre de la Actividad A · contexto de uso</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

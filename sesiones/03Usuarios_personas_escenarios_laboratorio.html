@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 03 de laboratorio: usuarios, personas y escenarios dentro de la Actividad A (contexto de uso). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 03 · Usuarios, personas y escenarios · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 03 · Material de apoyo · Actividad A</p>
+    <h1>Usuarios, personas y escenarios
+      <span class="sub">Dar nombre y rostro a quién usará el sistema, y ponerlo en movimiento con historias de uso</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>03 · Usuarios y escenarios (Actividad A)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CB04 · CG05 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: del problema a quién y qué historias</a></li>
+          <li class="lvl2"><a href="#usuarios">Identificar usuarios: directos, indirectos y grupos de interés</a></li>
+          <li class="lvl2"><a href="#personas">Personas: el arquetipo que mata al «usuario elástico»</a></li>
+          <li class="lvl2"><a href="#tipos">Tipos y anatomía de una persona</a></li>
+          <li class="lvl2"><a href="#escenarios">Escenarios: la persona en movimiento</a></li>
+          <li class="lvl2"><a href="#vs">Escenario, caso de uso y journey map</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Mapa de grupos de interés</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Construid vuestras personas</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Designad la persona primaria</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Escribid un escenario de contexto</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Trazad el journey map y sus puntos de dolor</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: avanza la Actividad A</a>
+        <ol>
+          <li class="lvl2"><a href="#avance">Qué añade esta sesión a la Actividad A</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega: perfiles y escenarios</a></li>
+          <li class="lvl2"><a href="#puente">El escenario como puente hacia los requisitos</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia el análisis de tareas y el cierre de la Actividad A</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>En la Sesión 02 definisteis <strong>qué problema</strong> resolvéis y empezasteis a empatizar. Esta sesión responde al <strong>«¿quién?»</strong> y pone a esos usuarios en movimiento.</p>
+    <p>Hoy convertís las notas de campo en <strong>personas</strong> concretas y en <strong>escenarios</strong>: historias de uso que harán aflorar las necesidades reales.</p>
+    <p>Léela antes del laboratorio y traed el mapa de empatía y el POV de la sesión anterior: son la materia prima de hoy.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión desarrolla dos componentes del <strong>contexto de uso</strong>: los <strong>usuarios</strong> (con la técnica de las personas de Cooper) y los <strong>escenarios</strong>. Si necesitas repasar el contexto de uso, vuelve a la Sesión 02.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>número de personas y escenarios</strong> exigidos y el <strong>formato del entregable</strong> se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Identificado <strong>usuarios directos, indirectos y grupos de interés</strong> del sistema.</li>
+      <li>Construido una o dos <strong>personas</strong> a partir de datos de investigación, no inventadas.</li>
+      <li>Designado la <strong>persona primaria</strong> por cada interfaz del proyecto.</li>
+      <li>Escrito un <strong>escenario de contexto</strong> por cada personaje primario (sin describir interfaz).</li>
+      <li>Trazado un <strong>journey map</strong> con la curva emocional y los puntos de dolor.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · diseñar para usuarios reales</span>
+        <span class="pill">CB04 · transmitir y alinear al equipo</span>
+        <span class="pill">CG05 · puente con casos de uso</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> conoce los procesos de percepción y el modelo mental de los usuarios, y los aplica al diseño.</li>
+        <li><strong>De método:</strong> sintetiza la investigación en arquetipos e historias compartibles por todo el equipo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: cómo identificar usuarios, qué son (y qué no) las personas, sus tipos y anatomía, qué es un escenario y cómo se relaciona con casos de uso y journey maps.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: del problema a quién y qué historias</h3>
+
+    <p>La Actividad A responde a cuatro preguntas. En la Sesión 02 trabajasteis el problema; hoy abordáis sobre todo el <strong>«¿quién?»</strong> y empezáis con el <strong>«¿para qué?»</strong>.</p>
+    <p>El reto es convertir un montón de notas de campo en algo <strong>manejable y compartible</strong> por todo el equipo.</p>
+
+    <h4>Dos técnicas que se encadenan</h4>
+    <ul>
+      <li><strong>Personas:</strong> destilan la investigación en arquetipos de usuario concretos (el «¿quién?»).</li>
+      <li><strong>Escenarios:</strong> ponen a esas personas a actuar para lograr un objetivo (el principio del «¿para qué?»).</li>
+    </ul>
+    <p>Primero el personaje, luego el guion. Sin personaje no hay a quién meter en la historia; sin historia, el personaje no diseña nada.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Hoy dais dos pasos: sintetizar la investigación en <strong>personas</strong> (quién) y ponerlas en movimiento con <strong>escenarios</strong> (qué pasa cuando usan el sistema). Ambos son piezas del entregable de la Actividad A.</p>
+    </div>
+  </section>
+
+  <section id="usuarios" class="sec--v" aria-labelledby="usuarios-h">
+    <h3 id="usuarios-h"><span class="num" aria-hidden="true">1.2</span>Identificar usuarios: directos, indirectos y grupos de interés</h3>
+
+    <p>«Usuario» no es «la gente» en general. Un sistema afecta a varias clases de personas, y conviene distinguirlas.</p>
+
+    <ul class="pillars">
+      <li><b>Usuario directo.</b> Opera el sistema e interactúa con él de forma inmediata (el médico que introduce datos).</li>
+      <li><b>Usuario indirecto.</b> Usa o recibe los resultados sin manejarlo (el paciente cuyo informe se imprime).</li>
+      <li><b>Grupo de interés (stakeholder).</b> Persona u organización afectada por el sistema aunque no interactúe con él (familiares, gestores, la sociedad).</li>
+    </ul>
+
+    <p>Esta es la mirada del <strong>Diseño Centrado en lo Humano</strong>: no solo el operador directo, sino <strong>todas las personas afectadas</strong>.</p>
+    <p>Mapear los grupos de interés evita un error caro: optimizar para quien teclea y olvidar a quien sufre las consecuencias.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Antes de describir «al usuario», listad <strong>quién opera, quién recibe los resultados y quién resulta afectado</strong>. El DCH amplía el foco del operador directo a todas las personas implicadas.</p>
+    </div>
+  </section>
+
+  <section id="personas" class="sec--v" aria-labelledby="personas-h">
+    <h3 id="personas-h"><span class="num" aria-hidden="true">1.3</span>Personas: el arquetipo que mata al «usuario elástico»</h3>
+
+    <p>Una <strong>persona</strong> (en el sentido de Alan Cooper) es un <strong>arquetipo de usuario</strong>: un personaje ficticio, con nombre y rostro, pero <strong>construido a partir de datos reales</strong> de investigación.</p>
+    <p>Sirve para dejar de diseñar para «todo el mundo» —que es diseñar para nadie— y empezar a diseñar para alguien concreto.</p>
+
+    <h4>El problema que resuelve: el «usuario elástico»</h4>
+    <p>Sin personas, cada miembro del equipo imagina un usuario distinto: el programador piensa en un experto; el de negocio, en quien paga; tú, sin querer, en alguien como tú.</p>
+    <p>Ese «usuario» abstracto se estira para justificar cualquier decisión. La persona lo sustituye por un arquetipo concreto que el equipo entero comparte: en vez de discutir sobre «el usuario», discutís sobre <strong>Marta</strong>.</p>
+
+    <h4>Qué NO es una persona</h4>
+    <ul>
+      <li><strong>No es un usuario real concreto:</strong> es un arquetipo en el que muchos se reconocen.</li>
+      <li><strong>No es un promedio estadístico:</strong> nadie tiene «1,7 hijos»; promediar usuarios distintos da un monstruo que no encaja con nadie.</li>
+      <li><strong>No es un segmento de mercado:</strong> se construye por <strong>comportamiento y objetivos</strong>, no por demografía o poder de compra.</li>
+      <li><strong>No se inventa:</strong> sin datos detrás, una persona es solo un prejuicio con foto de archivo.</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una persona es una <strong>herramienta de síntesis</strong>: convierte las notas crudas de la investigación en unos pocos arquetipos manejables. Es el paso de «el usuario» (vago) a «Marta» (concreta y discutible).</p>
+    </div>
+  </section>
+
+  <section id="tipos" class="sec--v" aria-labelledby="tipos-h">
+    <h3 id="tipos-h"><span class="num" aria-hidden="true">1.4</span>Tipos y anatomía de una persona</h3>
+
+    <p>No todas las personas pesan igual en el diseño. Cooper distingue varios tipos según el papel que juegan.</p>
+    <ul>
+      <li><strong>Primaria:</strong> el foco del diseño. La interfaz se hace <em>para ella</em>. Cooper sostiene que cada interfaz necesita <strong>una sola</strong>.</li>
+      <li><strong>Secundaria:</strong> casi satisfecha por la interfaz de la primaria, con alguna necesidad adicional.</li>
+      <li><strong>Suplementaria:</strong> sus necesidades ya están cubiertas; sirve de comprobación.</li>
+      <li><strong>Cliente:</strong> decide o paga, pero no usa el sistema a diario.</li>
+      <li><strong>Servida:</strong> no lo usa, pero se ve afectada por su uso (como el usuario indirecto).</li>
+      <li><strong>Negativa:</strong> arquetipo para el que <strong>explícitamente NO diseñamos</strong>.</li>
+    </ul>
+
+    <h4>La anatomía: los objetivos son el corazón</h4>
+    <p>Una ficha de persona suele llevar nombre y foto, una breve biografía, su contexto y, sobre todo, sus <strong>objetivos y motivaciones</strong>.</p>
+    <p>Lo decorativo (la foto, el nombre) genera empatía; lo que de verdad guía el diseño son los <strong>objetivos</strong>: qué intenta lograr esa persona.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>La regla de «una sola persona primaria por interfaz» traduce un dicho de diseño: <em>si intentas contentar a todo el mundo, no contentas a nadie</em>. Si dos personas no caben en la misma interfaz, hacen falta dos interfaces.</p>
+    </div>
+  </section>
+
+  <section id="escenarios" class="sec--v" aria-labelledby="escenarios-h">
+    <h3 id="escenarios-h"><span class="num" aria-hidden="true">1.5</span>Escenarios: la persona en movimiento</h3>
+
+    <p>Una persona es una foto fija. El <strong>escenario</strong> es la película: la historia de esa persona usando el sistema para lograr un objetivo en un contexto.</p>
+    <p>Su fórmula encadena todo lo anterior: <strong>persona + objetivo + contexto</strong> = una historia de uso.</p>
+
+    <h4>Los tres tipos de escenario, en orden</h4>
+    <ul class="cycle">
+      <li><b>Escenario de contexto</b>El primero y más importante. Cuenta la experiencia ideal de la persona logrando su objetivo, <strong>sin describir la interfaz</strong>. Sirve para hallar necesidades.</li>
+      <li><b>Escenario de uso diario</b>Las interacciones más frecuentes, ya con un diseño en mente. Pule el recorrido habitual.</li>
+      <li><b>Escenario de validación</b>Pone a prueba lo diseñado: variantes, usos necesarios y casos extremos. Los casos extremos se atienden, pero no deben dirigir el diseño.</li>
+    </ul>
+
+    <p>Empezar por el escenario de contexto <strong>sin interfaz</strong> os obliga a pensar primero en la persona y su objetivo, no en vuestra maqueta favorita.</p>
+    <p>Si describís botones desde el principio, os atáis a una solución antes de entender la necesidad.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La persona responde al «¿quién?»; el escenario, al «¿qué pasa cuando lo usa?». Escribid primero el de <strong>contexto</strong> (sin interfaz): de esa historia se <strong>leen</strong> los requisitos, no se inventan.</p>
+    </div>
+  </section>
+
+  <section id="vs" class="sec--v" aria-labelledby="vs-h">
+    <h3 id="vs-h"><span class="num" aria-hidden="true">1.6</span>Escenario, caso de uso y journey map</h3>
+
+    <p>Como futuro ingeniero o ingeniera del software ya conocéis los <strong>casos de uso</strong>. Conviene situar el escenario junto a ellos.</p>
+
+    <table class="data">
+      <caption>El escenario frente al caso de uso y la historia de usuario. No compiten: se usan en momentos distintos.</caption>
+      <thead>
+        <tr><th scope="col">Artefacto</th><th scope="col">Qué es</th><th scope="col">Estilo</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Escenario</th><td>Una historia concreta de un uso específico</td><td>Narrativo, rico en contexto</td></tr>
+        <tr><th scope="row">Caso de uso</th><td>Interacción actor-sistema con todos los flujos</td><td>Formal, generaliza muchos escenarios</td></tr>
+        <tr><th scope="row">Historia de usuario</th><td>Necesidad mínima en una frase</td><td>«Como… quiero… para…»</td></tr>
+      </tbody>
+    </table>
+
+    <p>Un caso de uso generaliza muchos escenarios; una historia de usuario resume uno. Del relato concreto subes a lo general o lo destilas a una frase.</p>
+
+    <h4>El journey map: la historia con termómetro emocional</h4>
+    <p>El <strong>journey map</strong> (mapa del viaje del usuario) es una visualización estructurada del recorrido por <strong>fases</strong>, que muestra en cada una qué hace, qué piensa, <strong>qué siente</strong> (curva emocional), dónde se frustra (<strong>puntos de dolor</strong>) y qué mejorar (<strong>oportunidades</strong>).</p>
+    <p>Se usa <strong>después</strong> del escenario de contexto: estructura esa historia y hace visible dónde cae la emoción.</p>
+
+    <div class="box curio">
+      <span class="label">Una imagen útil</span>
+      <p>Si el escenario es la película narrada, el journey map es el <strong>storyboard con termómetro emocional</strong>: la misma historia, desplegada en una rejilla donde saltan a la vista los altibajos.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para convertir la investigación en personas y escenarios: de los grupos de interés a un journey map con sus puntos de dolor.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Mapa de grupos de interés</h3>
+
+    <p>Antes de describir a nadie en detalle, haced el censo de a quién afecta vuestro sistema.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Censo de implicados</span>
+      <p>Listad todos los implicados de vuestro proyecto y clasificadlos en <strong>usuarios directos</strong>, <strong>indirectos</strong> y <strong>otros grupos de interés</strong>. Marcad a quién creéis que daréis prioridad.</p>
+    </div>
+
+    <p>Preguntas que ayudan a no olvidar a nadie:</p>
+    <ul>
+      <li>¿Quién <strong>teclea</strong> o maneja el sistema?</li>
+      <li>¿Quién <strong>recibe</strong> sus resultados sin tocarlo?</li>
+      <li>¿Quién se ve <strong>afectado</strong> aunque no lo use (familias, gestores, terceros)?</li>
+    </ul>
+    <p>Este mapa evita el error de diseñar solo para el operador y olvidar al usuario indirecto.</p>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Construid vuestras personas</h3>
+
+    <p>Con el mapa de empatía de la Sesión 02, destilad a vuestros usuarios en una o dos personas.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Fichas de persona</span>
+      <p>Cread <strong>1 o 2 personas</strong> con nombre, foto, breve biografía, contexto y —lo esencial— sus <strong>objetivos y motivaciones</strong>. Cada rasgo debe poder rastrearse a algo que <strong>observasteis</strong>.</p>
+    </div>
+
+    <p>Reglas para que no sea un personaje inventado:</p>
+    <ul>
+      <li>Cada dato relevante (sus dolores, sus objetivos) procede de una <strong>conversación u observación real</strong>.</li>
+      <li>Los <strong>objetivos</strong> son el corazón: qué intenta lograr, no qué edad tiene.</li>
+      <li>Lo decorativo (nombre, foto) ayuda a la empatía, pero no sustituye a los datos.</li>
+    </ul>
+    <p>Si un rasgo no lo podéis justificar con la investigación, marcadlo como <strong>hipótesis a validar</strong>.</p>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Designad la persona primaria</h3>
+
+    <p>Si tenéis dos personas, hay que decidir para quién se optimiza la interfaz. No se puede contentar a todos por igual.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Elegid y justificad</span>
+      <p>Designad vuestra <strong>persona primaria</strong> y justificad por qué. Anotad qué necesidad de la persona secundaria habrá que atender sin estropear la experiencia de la primaria.</p>
+    </div>
+
+    <p>Tomar esta decisión hoy os ahorra discusiones circulares más adelante:</p>
+    <ul>
+      <li>La <strong>primaria</strong> manda cuando dos necesidades chocan.</li>
+      <li>La <strong>secundaria</strong> se atiende sin degradar a la primaria.</li>
+      <li>Si os planteáis una <strong>persona negativa</strong>, dejad claro a quién <em>no</em> diseñáis.</li>
+    </ul>
+    <p>Una persona primaria clara es una brújula para todas las decisiones de la Actividad C.</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Escribid un escenario de contexto</h3>
+
+    <p>Poned a vuestras personas primarias en movimiento. Contad cómo cada una logra su objetivo, en presente y sin nombrar pantallas.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Historia sin interfaz</span>
+      <p>Escribid un <strong>escenario de contexto por cada persona primaria</strong> (uno por cada interfaz): un párrafo donde la persona logra su objetivo en su entorno real. <strong>Prohibido</strong> mencionar botones, pantallas o tecnología.</p>
+    </div>
+
+    <p>Un buen escenario de contexto:</p>
+    <ul>
+      <li>Empieza con la <strong>persona</strong> y su <strong>objetivo</strong>, no con el sistema.</li>
+      <li>Es <strong>concreto</strong>: lugar, momento, recursos, con quién está.</li>
+      <li>Describe la experiencia <strong>ideal</strong> de lograr el objetivo, sin atarse a cómo.</li>
+    </ul>
+    <p>Al releerlo, subrayad cada cosa que el sistema <strong>tendrá que permitir</strong>: esos subrayados son requisitos en germen.</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Trazad el journey map y sus puntos de dolor</h3>
+
+    <p>Convertid el escenario en una rejilla que muestre, fase a fase, cómo se siente la persona.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Mapa del viaje</span>
+      <p>Trocead el escenario en fases (antes, durante, después). Para cada una anotad <strong>acciones, pensamientos y emoción</strong>, marcad los <strong>puntos de dolor</strong> y convertidlos en <strong>oportunidades</strong>.</p>
+    </div>
+
+    <p>El valor del journey map está en hacer visible lo invisible:</p>
+    <ul>
+      <li>La <strong>curva emocional</strong> muestra dónde la persona se frustra o se rinde.</li>
+      <li>Cada <strong>caída</strong> de la curva es un punto de dolor y, por tanto, una oportunidad.</li>
+      <li>Cada oportunidad se traduce, más adelante, en un <strong>requisito</strong>.</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid las fases y montad el mapa entre todos.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El plan docente te pide <strong>diseñar para usuarios reales</strong> (CI17), <strong>comunicar soluciones</strong> (CB04) y conectar con tu formación en <strong>casos de uso</strong> (CG05).</p>
+    <p>Personas y escenarios sirven a las tres a la vez: diseñan para alguien concreto, alinean al equipo con una historia y enlazan con los casos de uso que ya manejáis.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes saltar de la idea a maquetar pantallas. Si lo haces, el «usuario» se estirará para darte la razón y diseñarás, sin notarlo, para alguien como tú.</p>
+    <p>Detenerte a nombrar a quién sirves y a contar su historia —barato, en una servilleta— es lo que separa programar pantallas de resolver el recorrido real de una persona.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Personas y escenarios son, a la vez, herramienta de <strong>diseño</strong> (para usuarios reales, no para uno mismo) y de <strong>comunicación</strong> (alinean al equipo en torno a a quién se sirve y qué recorrido vive).</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: avanza la Actividad A</h2>
+    <p class="lead">Qué añade esta sesión a la Actividad A, qué se entrega, cómo los escenarios se convierten en el puente hacia los requisitos y qué falta para cerrar la actividad.</p>
+  </div>
+
+  <section id="avance" class="sec--c" aria-labelledby="avance-h">
+    <h3 id="avance-h"><span class="num" aria-hidden="true">3.1</span>Qué añade esta sesión a la Actividad A</h3>
+
+    <p>La Actividad A se construye por capas. La Sesión 02 aportó el problema; esta añade los <strong>usuarios</strong> y los <strong>escenarios</strong>.</p>
+
+    <h4>Lo que habéis producido hoy</h4>
+    <ul>
+      <li>Un <strong>mapa de grupos de interés</strong> (directos, indirectos, afectados).</li>
+      <li>Una o dos <strong>personas</strong> basadas en datos, con su primaria designada.</li>
+      <li>Un <strong>escenario de contexto</strong> y su <strong>journey map</strong>.</li>
+    </ul>
+    <p>Guardadlo en la bitácora: la evaluación verifica que se siguió un proceso, así que la <strong>trazabilidad</strong> dato → persona → escenario es parte del valor.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega: perfiles y escenarios</h3>
+
+    <p>Estas piezas se integran en el entregable de la Actividad A, que se completará con el análisis de tareas de la próxima sesión.</p>
+
+    <table class="data">
+      <caption>Estado del entregable de la Actividad A tras esta sesión.</caption>
+      <thead>
+        <tr><th scope="col">Parte de la Actividad A</th><th scope="col">Estado</th><th scope="col">Sesión</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Definición del problema</th><td>Completada (POV, mapa de empatía)</td><td>02</td></tr>
+        <tr><th scope="row">Usuarios</th><td>Personas y grupos de interés</td><td>03 (hoy)</td></tr>
+        <tr><th scope="row">Escenarios</th><td>Escenario de contexto y journey map</td><td>03 (hoy)</td></tr>
+        <tr><th scope="row">Tareas</th><td>Pendiente: análisis de tareas</td><td>04</td></tr>
+      </tbody>
+    </table>
+
+    <p>Documentar con claridad para públicos especializados y no especializados es competencia evaluable (<strong>CB04</strong>): las personas y los escenarios son, también, una herramienta de comunicación.</p>
+  </section>
+
+  <section id="puente" class="sec--c" aria-labelledby="puente-h">
+    <h3 id="puente-h"><span class="num" aria-hidden="true">3.3</span>El escenario como puente hacia los requisitos</h3>
+
+    <p>El escenario de contexto tiene una función que va más allá de la Actividad A: es el <strong>puente hacia los requisitos</strong> (Actividad B).</p>
+    <p>No se inventan los requisitos: se <strong>leen</strong> en la historia de uso de la persona.</p>
+
+    <h4>Cómo se extraen</h4>
+    <ul>
+      <li>Cada cosa que la persona <strong>necesita hacer</strong> en el escenario sugiere un requisito funcional.</li>
+      <li>Cada <strong>punto de dolor</strong> del journey map señala un requisito de usabilidad.</li>
+      <li>Cada <strong>capacidad o entorno</strong> de la persona (baja visión, móvil al sol) apunta a un requisito de accesibilidad (WCAG AA).</li>
+    </ul>
+    <p>Así, el trabajo de hoy no se queda en fichas bonitas: es la materia prima verificable de la próxima actividad.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El escenario es el eslabón A → B: de las personas salen historias, y de las historias salen requisitos trazables. Si el escenario es flojo, los requisitos saldrán inventados.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia el análisis de tareas y el cierre de la Actividad A</h3>
+
+    <p>Falta una pieza para completar el contexto de uso: <strong>qué hace</strong> exactamente la persona, paso a paso.</p>
+
+    <ul class="cycle">
+      <li><b>Sesión 04 · Análisis de tareas</b>Descompondréis la tarea del escenario en pasos e información. Cerraréis así el «¿para qué?» del contexto de uso.</li>
+      <li><b>Cierre de la Actividad A</b>Reuniréis problema, usuarios, escenarios y tareas en una entrega coherente y trazable.</li>
+      <li><b>Actividad B · Requisitos</b>Convertiréis todo ese contexto en requisitos verificables, con sus metas de usabilidad y accesibilidad.</li>
+    </ul>
+
+    <p>El escenario que escribisteis hoy es justo el material que la próxima sesión descompondrá en tareas detalladas.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Personas y escenarios son herramientas estándar en cualquier equipo de producto: alinean a diseño, desarrollo y negocio en torno a a quién se sirve. Saber crearlas con rigor (no inventarlas) es una destreza profesional directa.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué diferencia un usuario directo, uno indirecto y un grupo de interés?</summary>
+      <p>El directo opera el sistema; el indirecto recibe sus resultados sin manejarlo; el grupo de interés se ve afectado aunque no interactúe con él. El DCH obliga a tener en cuenta a los tres.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué es una persona y qué no es?</summary>
+      <p>Es un arquetipo de usuario con objetivos, construido a partir de datos. No es un usuario real concreto, ni un promedio estadístico, ni un segmento de mercado, ni una ficha inventada sin investigación.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué cada interfaz necesita una sola persona primaria?</summary>
+      <p>Porque si se intenta contentar a varias personas con necesidades incompatibles, no se contenta bien a ninguna. La primaria marca a quién se da prioridad cuando dos necesidades chocan.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué el escenario de contexto se escribe sin describir la interfaz?</summary>
+      <p>Para no atarse a una solución antes de entender la necesidad. Sin interfaz, obliga a pensar en la persona y su objetivo; de esa historia se extraen luego los requisitos.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo conectan los escenarios con el resto del proyecto?</summary>
+      <p>Son el puente A → B: de las personas salen escenarios, y de los escenarios (y sus puntos de dolor en el journey map) salen requisitos funcionales, de usabilidad y de accesibilidad.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Usuario directo / indirecto</dt>
+      <dd>El directo opera el sistema; el indirecto usa o recibe sus resultados sin manejarlo.</dd>
+      <dt>Grupo de interés (stakeholder)</dt>
+      <dd>Persona u organización afectada por el sistema, interactúe o no directamente con él.</dd>
+      <dt>Persona</dt>
+      <dd>Arquetipo de usuario con nombre y objetivos, construido a partir de datos de investigación. Técnica de Alan Cooper.</dd>
+      <dt>Usuario elástico</dt>
+      <dd>«Usuario» abstracto que cada miembro del equipo estira para justificar cualquier decisión; las personas lo eliminan.</dd>
+      <dt>Persona primaria</dt>
+      <dd>Aquella para la que se diseña la interfaz; cada interfaz debería tener una sola.</dd>
+      <dt>Persona negativa</dt>
+      <dd>Arquetipo para el que explícitamente NO se diseña.</dd>
+      <dt>Escenario</dt>
+      <dd>Descripción narrativa y concreta de una persona realizando una tarea para lograr un objetivo en un contexto. Historia de uso.</dd>
+      <dt>Escenario de contexto</dt>
+      <dd>Primer escenario, el más importante: cuenta la experiencia ideal de la persona logrando su objetivo, sin describir la interfaz.</dd>
+      <dt>Journey map</dt>
+      <dd>Visualización del viaje de la persona por fases, con acciones, pensamientos, curva emocional, puntos de dolor y oportunidades.</dd>
+      <dt>Caso de uso / historia de usuario</dt>
+      <dd>El caso de uso es la descripción estructurada que generaliza muchos escenarios; la historia de usuario resume uno en una frase.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Identificar usuarios es distinguir <strong>directos, indirectos y grupos de interés</strong>: el DCH mira a todas las personas afectadas.</li>
+        <li>Una <strong>persona</strong> es un arquetipo construido con datos, no inventado; sustituye al «usuario elástico».</li>
+        <li>Sus <strong>objetivos</strong> son el corazón; cada interfaz necesita <strong>una sola persona primaria</strong>.</li>
+        <li>Un <strong>escenario</strong> es persona + objetivo + contexto: la persona en movimiento.</li>
+        <li>Hay tres tipos: <strong>contexto</strong> (sin interfaz), <strong>uso diario</strong> y <strong>validación</strong>.</li>
+        <li>El <strong>journey map</strong> estructura la historia y revela la curva emocional y los puntos de dolor.</li>
+        <li>El escenario es el <strong>puente A → B</strong>: de las historias se leen los requisitos, no se inventan.</li>
+        <li>Falta el <strong>análisis de tareas</strong> (Sesión 04) para cerrar el contexto de uso de la Actividad A.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Técnica de personas, tipos y diseño dirigido por objetivos.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Personas, escenarios y establecimiento de requisitos.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Modelos de usuario, escenarios y journey maps.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Escenarios y análisis.)</li>
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Modelo mental del usuario.)</li>
+    </ol>
+    <p>Normas técnicas:</p>
+    <ol class="refs" start="6">
+      <li>UNE-EN ISO 9241-11. <em>Usabilidad: contexto de uso, usuarios, tareas y entorno</em> (ISO 9241-11:2018).</li>
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em>.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="8">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (personas, escenarios y customer journey maps).</li>
+      <li>Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 03 de laboratorio: <em>Usuarios, personas y escenarios (Actividad A · contexto de uso)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

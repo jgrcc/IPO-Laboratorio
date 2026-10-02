@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 08 de laboratorio: prototipado de baja y media fidelidad (Actividad C). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 08 · Prototipado de baja y media fidelidad · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 08 · Material de apoyo · Actividad C</p>
+    <h1>Prototipado de baja y media fidelidad
+      <span class="sub">Materializar el diseño en papel y wireframes para probar pronto y barato antes de la alta fidelidad</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>08 · Prototipado baja y media (Actividad C)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CG03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: el tercer diseño de la Actividad C</a></li>
+          <li class="lvl2"><a href="#prototipo">Qué es un prototipo: preguntar barato</a></li>
+          <li class="lvl2"><a href="#fidelidad">La fidelidad: baja, media y alta</a></li>
+          <li class="lvl2"><a href="#ancho-profundo">Horizontal o vertical: ancho o profundo</a></li>
+          <li class="lvl2"><a href="#tirar">De usar y tirar o evolutivo</a></li>
+          <li class="lvl2"><a href="#tecnicas">Probar sin programar: papel y Mago de Oz</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Definid la pregunta del prototipo</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Prototipo en papel (baja fidelidad)</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Probadlo con el Mago de Oz</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Wireframe (media fidelidad)</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Probadlo en el móvil</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: la entrega central de la Actividad C</a>
+        <ol>
+          <li class="lvl2"><a href="#central">El prototipo como entrega central</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega en baja y media</a></li>
+          <li class="lvl2"><a href="#iteracion">La evidencia de iteración</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la alta fidelidad (Sesión 09)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>En la Sesión 07 decidisteis el comportamiento (actividad) y la organización (información). Hoy los <strong>materializáis</strong>: empezáis a prototipar.</p>
+    <p>Es la sesión más manual del curso. Traed <strong>papel, rotuladores y tijeras</strong> para la baja fidelidad, y el portátil para los wireframes.</p>
+    <p>Léela antes del laboratorio y traed los flujos y bocetos de pantalla de la Sesión 07: son el plano que hoy convertís en prototipo.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión es el <strong>diseño del prototipo</strong>, tercer diseño de la Actividad C. Hoy cubrís <strong>baja</strong> (papel) y <strong>media</strong> (wireframe); la <strong>alta fidelidad</strong> será la Sesión 09.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>número de pantallas a prototipar</strong> y el <strong>formato de entrega</strong> (fotos del papel, archivo de wireframes) se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Formulado la <strong>pregunta</strong> que cada prototipo debe responder.</li>
+      <li>Construido un <strong>prototipo en papel</strong> (baja fidelidad) del flujo clave.</li>
+      <li>Probado ese prototipo con la técnica del <strong>Mago de Oz</strong>.</li>
+      <li>Convertido lo aprendido en <strong>wireframes</strong> (media fidelidad).</li>
+      <li>Probado el prototipo en el <strong>contexto real</strong> (móvil).</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · diseñar interfaces usables</span>
+        <span class="pill">CG03 · calidad y accesibilidad</span>
+        <span class="pill">CB04 · comunicar el diseño</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, materializando soluciones en prototipos.</li>
+        <li><strong>De método:</strong> itera barato (papel → wireframe) y prueba el diseño en el contexto real antes de invertir en desarrollo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es un prototipo, los niveles de fidelidad, las decisiones horizontal/vertical y usar-y-tirar/evolutivo, y las técnicas para probar sin programar.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: el tercer diseño de la Actividad C</h3>
+
+    <p>El Tema 3 encadena tres diseños. Hechos los dos primeros (actividad e información), llega el tercero: el <strong>diseño del prototipo</strong>.</p>
+    <p>Prototipar materializa todo lo anterior en un artefacto que se puede <strong>ver, tocar y probar</strong>.</p>
+
+    <h4>Por qué es la práctica central del tema</h4>
+    <ul>
+      <li>Convierte decisiones abstractas (flujo, jerarquía) en algo <strong>tangible</strong>.</li>
+      <li>Permite <strong>probar con personas</strong> antes de programar.</li>
+      <li>Es la entrega que después se <strong>evalúa</strong> en el Tema 4 (Actividad D).</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El prototipo es donde el diseño se vuelve <strong>tangible</strong>. Hoy lo construís en baja y media fidelidad: lo barato y flexible, antes de comprometeros con los detalles.</p>
+    </div>
+  </section>
+
+  <section id="prototipo" class="sec--v" aria-labelledby="prototipo-h">
+    <h3 id="prototipo-h"><span class="num" aria-hidden="true">1.2</span>Qué es un prototipo: preguntar barato</h3>
+
+    <p>Un <strong>prototipo</strong> es una versión <strong>provisional e incompleta</strong> del sistema, hecha para representar una idea y poder verla y probarla antes de construir el producto.</p>
+    <p>La mejor forma de entenderlo es como una manera de <strong>hacer preguntas</strong>: cada prototipo plantea «¿esto funciona?» y la respuesta llega antes de gastar lo caro, el desarrollo.</p>
+
+    <h4>La economía del error</h4>
+    <p>Arreglar un problema en papel cuesta una goma; en código ya hecho, cuesta semanas. El prototipo mueve el descubrimiento del error al momento más barato.</p>
+
+    <h4>Una regla antes de prototipar</h4>
+    <p>Antes de empezar, preguntaos: <strong>«¿qué duda quiero resolver?»</strong>. Esa duda decide la fidelidad y el alcance del prototipo.</p>
+    <p>Si no sabéis qué pregunta responde vuestro prototipo, probablemente estéis <strong>programando disfrazado</strong>, no prototipando.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un prototipo es una <strong>pregunta barata</strong>. Antes de hacerlo, definid qué duda resuelve: eso determina su fidelidad y su alcance. Si no responde a ninguna pregunta, no es un prototipo.</p>
+    </div>
+  </section>
+
+  <section id="fidelidad" class="sec--v" aria-labelledby="fidelidad-h">
+    <h3 id="fidelidad-h"><span class="num" aria-hidden="true">1.3</span>La fidelidad: baja, media y alta</h3>
+
+    <p>La <strong>fidelidad</strong> mide el <strong>parecido</strong> del prototipo con el producto final, no su calidad. Cada nivel responde a una pregunta distinta.</p>
+
+    <table class="data">
+      <caption>Los tres niveles de fidelidad: qué son, qué pregunta responden y su coste.</caption>
+      <thead>
+        <tr><th scope="col">Nivel</th><th scope="col">Qué es</th><th scope="col">Responde a</th><th scope="col">Coste</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Baja</th><td>Papel, bocetos a mano</td><td>¿La idea y el flujo tienen sentido?</td><td>Mínimo</td></tr>
+        <tr><th scope="row">Media</th><td>Wireframe digital en gris</td><td>¿La estructura y la navegación funcionan?</td><td>Medio</td></tr>
+        <tr><th scope="row">Alta</th><td>Maqueta interactiva casi real</td><td>¿Los detalles y la apariencia convencen?</td><td>Alto</td></tr>
+      </tbody>
+    </table>
+
+    <p>Regla de oro: se <strong>sube de fidelidad solo cuando lo anterior funciona</strong>. Saltar a la alta fidelidad demasiado pronto es caro y contraproducente.</p>
+    <p>Cuando algo «parece terminado», la gente <strong>critica menos</strong> y se fija en el color en vez del flujo. La baja fidelidad invita a opinar sin miedo.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La fidelidad mide el parecido, no la calidad. <strong>Baja</strong>: la idea y el flujo. <strong>Media</strong>: estructura y navegación. <strong>Alta</strong>: detalles. A más fidelidad, más coste y menos crítica: sube solo cuando toca.</p>
+    </div>
+  </section>
+
+  <section id="ancho-profundo" class="sec--v" aria-labelledby="ancho-profundo-h">
+    <h3 id="ancho-profundo-h"><span class="num" aria-hidden="true">1.4</span>Horizontal o vertical: ancho o profundo</h3>
+
+    <p>Un prototipo casi nunca cubre todo el sistema. Hay que elegir entre cubrir mucho por encima o poco a fondo.</p>
+
+    <ol class="pillars">
+      <li><b>Prototipo horizontal.</b> Cubre <strong>muchas funciones, superficialmente</strong>: muestra todas las pantallas aunque ninguna haga nada de verdad. Valida el alcance y la navegación general.</li>
+      <li><b>Prototipo vertical.</b> Cubre <strong>pocas funciones, a fondo</strong>: una tarea completa y realista, de principio a fin. Valida en detalle una parte crítica.</li>
+    </ol>
+
+    <p>La elección depende de la <strong>pregunta</strong>: si dudáis del mapa general, prototipad ancho; si dudáis de si una tarea funciona, prototipad profundo.</p>
+    <p>Estrategia útil: priorizad <strong>lo más arriesgado</strong>, aquello que si falla hace fracasar todo lo demás.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Para vuestro proyecto, lo más rentable suele ser un prototipo <strong>vertical</strong> de la tarea clave: la que define el éxito del sistema. Así probáis a fondo lo que de verdad importa, en vez de muchas pantallas vacías.</p>
+    </div>
+  </section>
+
+  <section id="tirar" class="sec--v" aria-labelledby="tirar-h">
+    <h3 id="tirar-h"><span class="num" aria-hidden="true">1.5</span>De usar y tirar o evolutivo</h3>
+
+    <p>Como sabéis de Ingeniería del Software, un prototipo puede tener dos destinos, y conviene decidirlo desde el principio.</p>
+
+    <ul>
+      <li><strong>De usar y tirar:</strong> se construye para aprender y luego <strong>se desecha</strong>. Rápido y sucio; su valor es la información que da. La baja fidelidad casi siempre es así.</li>
+      <li><strong>Evolutivo:</strong> se construye con la intención de que <strong>crezca hasta el producto</strong>. Exige más cuidado técnico desde el inicio.</li>
+    </ul>
+
+    <p>El error caro es confundirlos: tratar como evolutivo un prototipo «rápido y sucio» arrastra al producto final todos los atajos.</p>
+    <p>En fases tempranas, lo sano es <strong>de usar y tirar</strong>: si sabéis que vais a tirarlo, no caéis en la tentación de conservar lo provisional.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Decidid el destino antes de prototipar. En baja y media fidelidad, el prototipo es <strong>de usar y tirar</strong>: explora barato y <strong>debe tirarse</strong>. «Aprovechar el código» de un prototipo desechable suele salir caro.</p>
+    </div>
+  </section>
+
+  <section id="tecnicas" class="sec--v" aria-labelledby="tecnicas-h">
+    <h3 id="tecnicas-h"><span class="num" aria-hidden="true">1.6</span>Probar sin programar: papel y Mago de Oz</h3>
+
+    <p>Hay técnicas que permiten probar un diseño <strong>sin escribir una línea de código</strong>. Dos son clásicas y potentes en fases tempranas.</p>
+
+    <ul class="cycle">
+      <li><b>Prototipado en papel</b>Las pantallas se dibujan en papel y una persona del equipo «hace de ordenador»: cuando el usuario «pulsa» un botón, cambia la hoja. Prueba el flujo completo en minutos.</li>
+      <li><b>Mago de Oz</b>El usuario cree interactuar con un sistema real, pero detrás una persona simula las respuestas. Sirve para probar ideas (voz, IA) que aún no existen.</li>
+    </ul>
+
+    <p>Ambas comparten la filosofía del tema: <strong>aprender pronto y barato</strong>. Una hoja de papel ya os dice si el flujo se entiende, antes de programar.</p>
+    <p>Para media y alta fidelidad se usan <strong>herramientas de wireframe y maquetado interactivo</strong> que enlazan pantallas sin código de producción.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Se puede probar sin programar: <strong>prototipado en papel</strong> (una persona hace de ordenador) y <strong>Mago de Oz</strong> (una persona simula el sistema). Para media y alta, herramientas de wireframe y maquetado.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para construir y probar vuestros primeros prototipos: del papel al wireframe, pasando por el Mago de Oz y la prueba en móvil.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Definid la pregunta del prototipo</h3>
+
+    <p>Antes de dibujar nada, decidid qué duda quiere resolver vuestro prototipo. Eso fija todo lo demás.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · La duda primero</span>
+      <p>Escribid en una frase <strong>la pregunta</strong> que vuestro prototipo debe responder (por ejemplo, «¿entiende la persona cómo confirmar la cita?»). Decidid en consecuencia la <strong>fidelidad</strong> (baja, para el flujo) y el <strong>alcance</strong> (vertical, una tarea).</p>
+    </div>
+
+    <p>Para esta sesión, la recomendación es clara:</p>
+    <ul>
+      <li>Empezad por <strong>baja fidelidad</strong>: dudáis del flujo, no de los detalles.</li>
+      <li>Elegid un prototipo <strong>vertical</strong> de vuestra <strong>tarea clave</strong>.</li>
+      <li>Asumid que será <strong>de usar y tirar</strong>: nada de pulir.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Prototipo en papel (baja fidelidad)</h3>
+
+    <p>Coged el flujo de la Sesión 07 y dibujadlo en papel, una hoja por pantalla.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Una hoja por pantalla</span>
+      <p>Dibujad a mano las pantallas del flujo de la tarea clave, una por hoja. Incluid los <strong>elementos esenciales</strong> (qué se ve, qué se pulsa) sin colores ni estilo. Numeradlas según el flujo.</p>
+    </div>
+
+    <p>Consejos para que sea útil y rápido:</p>
+    <ul>
+      <li>Nada de regla ni de «que quede bonito»: cuanto más tosco, más se critica el flujo.</li>
+      <li>Usad recortes para elementos que cambian (un menú que se despliega, un mensaje de error).</li>
+      <li>Respetad lo decidido en la Sesión 07: agrupación, jerarquía, «no solo color».</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Probadlo con el Mago de Oz</h3>
+
+    <p>Un prototipo en papel no sirve de nada en un cajón. Probadlo ya, dentro del propio equipo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Una persona hace de ordenador</span>
+      <p>Un miembro del equipo «hace de ordenador» (cambia las hojas según lo que el usuario pulsa) y otro hace de <strong>usuario</strong> intentando completar la tarea. Anotad dónde duda, se equivoca o se atasca.</p>
+    </div>
+
+    <p>Reglas de la prueba (las mismas del test real):</p>
+    <ul>
+      <li>El «ordenador» <strong>no explica ni guía</strong>: solo reacciona a lo que el usuario hace.</li>
+      <li>El usuario <strong>piensa en voz alta</strong>: dice qué busca y qué espera.</li>
+      <li>Cada atasco es un hallazgo: anotadlo y, si es claro, <strong>corregid el papel</strong> y volved a probar.</li>
+    </ul>
+    <p>Iterar aquí cuesta minutos. Iterar en código costaría días.</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Wireframe (media fidelidad)</h3>
+
+    <p>Cuando el flujo en papel ya convence, subid un escalón: pasad a wireframes digitales.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Estructura en gris</span>
+      <p>Convertid las pantallas clave en <strong>wireframes</strong>: estructura digital <strong>en gris</strong>, sin estilo visual final, con la jerarquía y la navegación ya enlazadas. Mantened lo aprendido en el papel.</p>
+    </div>
+
+    <p>Qué valida el wireframe (y qué no):</p>
+    <ul>
+      <li><strong>Sí:</strong> la estructura de cada pantalla y la navegación entre ellas.</li>
+      <li><strong>Todavía no:</strong> colores, tipografías ni imágenes finales (eso es alta fidelidad).</li>
+      <li>Mantened el <strong>gris</strong> a propósito: evita discutir estética antes de tiempo.</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid las pantallas y montadlas en una herramienta común.</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Probadlo en el móvil</h3>
+
+    <p>No probéis solo en el portátil. Vuestra persona usuaria probablemente usará el móvil.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · En el contexto real</span>
+      <p>Abrid el wireframe en un <strong>móvil</strong> y completad la tarea con el dedo. Comprobad que los controles son <strong>alcanzables y suficientemente grandes</strong> (ley de Fitts) y que se opera con una mano.</p>
+    </div>
+
+    <p>Por qué importa tanto:</p>
+    <ul>
+      <li>La mitad de los hogares en España usa <strong>solo móvil</strong> (INE 2025).</li>
+      <li>El dedo, el tamaño de pantalla y el contexto (de pie, con prisa) cambian todo.</li>
+      <li>Probar solo en portátil <strong>engaña</strong>: una pantalla cómoda con ratón puede ser inservible con el pulgar.</li>
+    </ul>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Diseñar y probar en el dispositivo real es práctica profesional básica. En Extremadura, además, el móvil alcanza a la población dispersa que de otro modo quedaría fuera. Probar en móvil no es un extra: es servir a quien de verdad usará el sistema.</p>
+    </div>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>Prototipar es la habilidad que convierte el diseño en algo que se puede <strong>probar y mejorar</strong> (CI17), comunicar al equipo (CB04) y cuidar en calidad y accesibilidad (CG03).</p>
+    <p>Y es, además, la economía del error llevada a la práctica: equivocarse en papel en vez de en producción.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes ir directo a programar la solución. Si lo haces, cada error que descubras costará el triple de arreglar.</p>
+    <p>Prototipar barato y probarlo pronto —papel, wireframe, móvil— es lo que separa construir a ciegas de construir sobre lo que ya sabes que funciona.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El prototipo te deja <strong>equivocarte barato</strong> y articula el proyecto. Es la práctica donde la ingeniería de la interacción se vuelve tangible y comprobable, antes de gastar lo caro.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: la entrega central de la Actividad C</h2>
+    <p class="lead">Por qué el prototipo es la entrega central, qué se entrega en baja y media fidelidad, cómo se evidencia la iteración y qué falta para cerrar la Actividad C.</p>
+  </div>
+
+  <section id="central" class="sec--c" aria-labelledby="central-h">
+    <h3 id="central-h"><span class="num" aria-hidden="true">3.1</span>El prototipo como entrega central</h3>
+
+    <p>El prototipo es la <strong>entrega característica de la Actividad C</strong> y el núcleo del Tema 3. Hoy producís sus dos primeros niveles.</p>
+
+    <h4>Lo que habéis producido hoy</h4>
+    <ul>
+      <li>La <strong>pregunta</strong> que cada prototipo responde.</li>
+      <li>Un <strong>prototipo en papel</strong> (baja fidelidad), ya probado con el Mago de Oz.</li>
+      <li>Los <strong>wireframes</strong> (media fidelidad) de las pantallas clave.</li>
+      <li>Las <strong>notas</strong> de lo que falló y corregisteis.</li>
+    </ul>
+    <p>Guardadlo todo, también el papel (fotografiado): la evidencia de la iteración es parte de lo que se evalúa.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega en baja y media</h3>
+
+    <p>Estos dos niveles preparan el terreno para la alta fidelidad de la próxima sesión.</p>
+
+    <table class="data">
+      <caption>Lo que se entrega en cada nivel de fidelidad de esta sesión.</caption>
+      <thead>
+        <tr><th scope="col">Nivel</th><th scope="col">Qué entregar</th><th scope="col">Qué valida</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Baja (papel)</th><td>Fotos de las pantallas y notas de la prueba</td><td>La idea y el flujo</td></tr>
+        <tr><th scope="row">Media (wireframe)</th><td>Wireframes enlazados de las pantallas clave</td><td>La estructura y la navegación</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad los mínimos del proyecto: hay que <strong>evidenciar el proceso</strong> (no solo el resultado) y mantener la <strong>accesibilidad</strong> ya desde el wireframe (jerarquía, «no solo color», objetivos táctiles).</p>
+  </section>
+
+  <section id="iteracion" class="sec--c" aria-labelledby="iteracion-h">
+    <h3 id="iteracion-h"><span class="num" aria-hidden="true">3.3</span>La evidencia de iteración</h3>
+
+    <p>Lo que más se valora no es la pantalla final, sino la <strong>prueba de que iterasteis</strong>: que probasteis, descubristeis problemas y mejorasteis.</p>
+
+    <pre class="code" aria-label="Evidencia de iteración de papel a wireframe"><code><span class="cm"># Versión 1 (papel)</span>
+El usuario no encontró cómo confirmar
+→ el botón "Confirmar" estaba abajo, fuera de vista.
+
+<span class="cm"># Cambio (wireframe v2)</span>
+Botón "Confirmar" <span class="kw">fijo y visible</span> al pie,
+con estado claro tras pulsarlo (realimentación).</code></pre>
+
+    <p>Esa traza —problema detectado → cambio realizado— es la prueba de que seguisteis un proceso iterativo de DCH.</p>
+    <p>Un prototipo perfecto sin historia de cambios es sospechoso: o no se probó, o no se cuenta.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Se evalúa la <strong>iteración</strong>, no solo el resultado. Documentad qué falló en el papel y cómo lo arreglasteis en el wireframe: esa traza es la evidencia del proceso de diseño.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia la alta fidelidad (Sesión 09)</h3>
+
+    <p>Con el flujo y la estructura validados, el prototipo está listo para subir al último nivel.</p>
+
+    <ul class="cycle">
+      <li><b>Hoy · Baja y media</b>Validáis idea, flujo, estructura y navegación, barato y desechable.</li>
+      <li><b>Sesión 09 · Alta fidelidad</b>Maqueta interactiva casi real, con estilo visual y detalles, lista para evaluar.</li>
+      <li><b>Cierre de la Actividad C</b>Prototipos en los tres niveles, con evidencia de la iteración entre ellos.</li>
+      <li><b>Actividad D · Evaluación</b>El prototipo de alta fidelidad se prueba con usuarios contra las metas de la Actividad B.</li>
+    </ul>
+
+    <p>Subiréis a alta fidelidad <strong>solo porque</strong> lo de hoy ya funciona: esa es la regla de oro de la fidelidad.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Esta secuencia papel → wireframe → maqueta es exactamente la que sigue un equipo de producto profesional. Avanzar por niveles de fidelidad, probando en cada uno, es lo que evita rehacer una interfaz pulida pero equivocada.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué es un prototipo y para qué sirve?</summary>
+      <p>Una versión provisional e incompleta del sistema, hecha para verla, tocarla y probarla antes de construir el producto. Sirve para pensar mejor, comunicar y, sobre todo, hacer preguntas baratas.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué mide la fidelidad y qué pregunta responde cada nivel?</summary>
+      <p>El parecido con el producto final, no la calidad. Baja (papel): ¿la idea y el flujo? Media (wireframe): ¿estructura y navegación? Alta (interactiva): ¿detalles y apariencia?</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué empezar en baja fidelidad y no en alta?</summary>
+      <p>Porque es barato y flexible, y porque cuando algo «parece terminado» la gente critica menos. La baja fidelidad invita a opinar del flujo sin distraerse con el color. Se sube de nivel solo cuando lo anterior funciona.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué diferencia un prototipo de usar y tirar de uno evolutivo?</summary>
+      <p>El de usar y tirar se construye para aprender y se desecha; el evolutivo se construye para crecer hasta el producto. Confundirlos lleva a arrastrar a producción los atajos de un prototipo «rápido y sucio».</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué hay que probar el prototipo en el móvil?</summary>
+      <p>Porque la mitad de los hogares en España usa solo móvil (INE 2025) y el dedo, el tamaño y el contexto cambian la experiencia. Probar solo en portátil engaña.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Diseño del prototipo</dt>
+      <dd>Tercer diseño de la Actividad C: materializar la actividad y la información en un artefacto provisional para pensarlo y probarlo.</dd>
+      <dt>Prototipo</dt>
+      <dd>Versión provisional e incompleta del sistema, hecha para representar una idea y poder verla, tocarla y probarla antes de construir el producto.</dd>
+      <dt>Fidelidad</dt>
+      <dd>Grado de parecido del prototipo con el producto final, en aspecto y comportamiento. No mide calidad, sino semejanza.</dd>
+      <dt>Baja fidelidad</dt>
+      <dd>Prototipo en papel o bocetos, sin color ni detalle. Responde si la idea y el flujo tienen sentido. Muy barato y flexible.</dd>
+      <dt>Media fidelidad</dt>
+      <dd>Wireframe digital en gris, sin estilo final. Responde si la estructura y la navegación funcionan.</dd>
+      <dt>Alta fidelidad</dt>
+      <dd>Maqueta interactiva, casi como el producto. Responde si los detalles y la apariencia convencen. Cara y poco flexible.</dd>
+      <dt>Wireframe</dt>
+      <dd>Prototipo de media fidelidad: estructura digital de la pantalla sin estilo visual, para validar organización y navegación.</dd>
+      <dt>Prototipo horizontal / vertical</dt>
+      <dd>Horizontal: muchas funciones superficiales (valida alcance y navegación). Vertical: una tarea completa a fondo (valida en detalle).</dd>
+      <dt>De usar y tirar / evolutivo</dt>
+      <dd>De usar y tirar: se desecha tras aprender. Evolutivo: crece hasta el producto final.</dd>
+      <dt>Prototipado en papel</dt>
+      <dd>Técnica en la que las pantallas se dibujan en papel y una persona simula el sistema cambiando las hojas.</dd>
+      <dt>Mago de Oz</dt>
+      <dd>Técnica en la que el usuario cree interactuar con un sistema real, pero una persona simula las respuestas.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>El <strong>prototipo</strong> es el tercer diseño de la Actividad C: materializa actividad e información en un artefacto provisional para pensar y probar.</li>
+        <li>Prototipar es <strong>preguntar barato</strong>: define la duda antes de empezar, porque decide la fidelidad y el alcance.</li>
+        <li>La <strong>fidelidad</strong> mide el parecido, no la calidad: baja (papel, el flujo), media (wireframe, la estructura), alta (interactiva, los detalles).</li>
+        <li>Se <strong>sube de nivel solo cuando lo anterior funciona</strong>; a más fidelidad, más coste y menos crítica.</li>
+        <li>Elige entre <strong>horizontal</strong> (ancho) y <strong>vertical</strong> (profundo); para el proyecto, suele convenir vertical de la tarea clave.</li>
+        <li>En fases tempranas, el prototipo es <strong>de usar y tirar</strong>: explora barato y debe tirarse.</li>
+        <li>Se prueba sin programar con <strong>prototipado en papel</strong> y <strong>Mago de Oz</strong>; iterar en papel cuesta minutos.</li>
+        <li>Prueba en el <strong>móvil</strong> (INE 2025): el contexto real cambia todo. Documenta la <strong>iteración</strong>, no solo el resultado.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Prototipado y niveles de fidelidad.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Prototipos de baja a alta fidelidad.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014.</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Prototipado en el proceso.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+    </ol>
+    <p>Normas técnicas:</p>
+    <ol class="refs" start="6">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (Actividad C: producir soluciones).</li>
+      <li>W3C-WAI, <em>WCAG 2.2</em> (nivel AA): la accesibilidad se cuida desde el wireframe.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="8">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (prototipado en papel, fidelidad, wireframes). Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 08 de laboratorio: <em>Prototipado de baja y media fidelidad (Actividad C)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

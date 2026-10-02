@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 00 de laboratorio: planificación del proyecto de Diseño Centrado en lo Humano (ISO 9241-210). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 00 · Planificación del proyecto · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#mod-s00-contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 00 · Material de apoyo</p>
+    <h1>Cómo haremos el proyecto del curso
+      <span class="sub">Planificar el proceso de Diseño Centrado en lo Humano (ISO 9241-210) que recorrerás en 12 semanas, en equipo</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>00 · Planificación del proyecto (ABP)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CG01 · CG09 · CI17 · CT09 · CB04</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#mod-s00-como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#mod-s00-objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#mod-s00-parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#mod-s00-planificar">La actividad olvidada: planificar el proceso DCH</a></li>
+          <li class="lvl2"><a href="#mod-s00-abp">El proyecto ES el método: Aprendizaje Basado en Proyectos</a></li>
+          <li class="lvl2"><a href="#mod-s00-actividades">Las cuatro actividades del DCH son tus cuatro actividades del proyecto</a></li>
+          <li class="lvl2"><a href="#mod-s00-iterar">Qué significa «iterar» y por qué hay checkpoints</a></li>
+          <li class="lvl2"><a href="#mod-s00-minimos">Usabilidad y accesibilidad: requisitos, no adornos</a></li>
+          <li class="lvl2"><a href="#mod-s00-equipo">El equipo de cinco como unidad de trabajo</a></li>
+        </ol>
+      </li>
+      <li><a href="#mod-s00-parte2">Parte 2 · Transferencia curricular: retos de esta semana</a>
+        <ol>
+          <li class="lvl2"><a href="#mod-s00-reto1">Reto 1 · Constituid el equipo y firmad un acuerdo</a></li>
+          <li class="lvl2"><a href="#mod-s00-reto2">Reto 2 · Montad el espacio de trabajo</a></li>
+          <li class="lvl2"><a href="#mod-s00-reto3">Reto 3 · Redactad el plan del proceso DCH</a></li>
+          <li class="lvl2"><a href="#mod-s00-reto4">Reto 4 · Enmarcad el problema, no la solución</a></li>
+          <li class="lvl2"><a href="#mod-s00-reto5">Reto 5 · Repartid roles y fijad la cadencia semanal</a></li>
+          <li class="lvl2"><a href="#mod-s00-entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#mod-s00-parte3">Parte 3 · El proyecto, paso a paso durante el curso</a>
+        <ol>
+          <li class="lvl2"><a href="#mod-s00-ruta">La hoja de ruta de 12 semanas</a></li>
+          <li class="lvl2"><a href="#mod-s00-actividadA">Actividad A · Contexto de uso</a></li>
+          <li class="lvl2"><a href="#mod-s00-actividadB">Actividad B · Requisitos de usuario</a></li>
+          <li class="lvl2"><a href="#mod-s00-actividadC">Actividad C · Soluciones de diseño</a></li>
+          <li class="lvl2"><a href="#mod-s00-actividadD">Actividad D · Evaluación</a></li>
+          <li class="lvl2"><a href="#mod-s00-final">Entrega final y presentación oral</a></li>
+          <li class="lvl2"><a href="#mod-s00-nota">Cómo se califica el proyecto</a></li>
+          <li class="lvl2"><a href="#mod-s00-nonegociable">Los mínimos que no se negocian</a></li>
+        </ol>
+      </li>
+      <li><a href="#mod-s00-comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#mod-s00-glosario">Glosario rápido</a></li>
+      <li><a href="#mod-s00-resumen">Resumen: ideas clave</a></li>
+      <li><a href="#mod-s00-refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="mod-s00-contenido" class="wrap" tabindex="-1">
+
+  <section id="mod-s00-como-usar" class="sec--n" aria-labelledby="mod-s00-como-usar-h">
+    <h2 id="mod-s00-como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Esta es la <strong>primera sesión de laboratorio</strong> del curso y la más distinta de todas. No vas a programar ni a diseñar todavía: vas a <strong>planificar</strong>.</p>
+    <p>Es la sesión donde tu equipo decide cómo va a trabajar durante las doce semanas siguientes, qué problema va a resolver y con qué reglas.</p>
+    <p>Léela antes de venir al laboratorio. Trae el navegador de tu equipo formado o, al menos, ganas de formarlo en los primeros quince minutos.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión enlaza con el concepto de <strong>Diseño Centrado en lo Humano</strong> del bloque de conceptos básicos. Si aún no lo has visto en clase, aquí te basta con una idea: el proyecto del curso <strong>es</strong> un proceso DCH en miniatura, y hoy lo planificamos.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>Las <strong>fechas concretas de cada entrega</strong>, el formato exacto de los entregables y la composición definitiva de los equipos se publicarán en el <strong>aula virtual</strong>. En este documento aparecen como plantillas a completar.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-objetivos" class="sec--n" aria-labelledby="mod-s00-objetivos-h">
+    <h2 id="mod-s00-objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Constituido un <strong>equipo de cinco personas</strong> con roles y un acuerdo de trabajo escrito.</li>
+      <li>Redactado un <strong>plan del proceso DCH</strong> del proyecto, con sus cuatro actividades y su cadencia semanal.</li>
+      <li>Enmarcado un <strong>problema de diseño</strong> realista, expresado como necesidad y no como solución.</li>
+      <li>Montado el <strong>espacio de trabajo</strong> compartido (presencial y no presencial).</li>
+      <li>Comprendido cómo se <strong>evalúa</strong> el proyecto y qué mínimos son irrenunciables.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG01 · planificar proyectos</span>
+        <span class="pill">CG09 · iniciativa y decisión</span>
+        <span class="pill">CI17 · accesibilidad y usabilidad</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+        <span class="pill">CB04 · transmitir soluciones</span>
+        <span class="pill">CB02 · aplicar conocimientos</span>
+      </p>
+      <h3>Resultados de aprendizaje asociados</h3>
+      <ul>
+        <li><strong>Específicos:</strong> conoce los conceptos básicos del diseño de sistemas de información, con atención a la interacción persona-ordenador.</li>
+        <li><strong>Transversales (nivel medio):</strong> conoce las normas básicas de trabajo en equipo, colaboración, compromiso y responsabilidad; conoce y aplica técnicas y herramientas de trabajo en equipos presenciales o virtuales.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="mod-s00-parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">De qué teoría sale esta sesión: la planificación del proceso de Diseño Centrado en lo Humano, el aprendizaje basado en proyectos y el papel del equipo.</p>
+  </div>
+
+  <section id="mod-s00-planificar" class="sec--v" aria-labelledby="mod-s00-planificar-h">
+    <h3 id="mod-s00-planificar-h"><span class="num" aria-hidden="true">1.1</span>La actividad olvidada: planificar el proceso DCH</h3>
+    <p>La norma <strong>ISO 9241-210</strong> describe el Diseño Centrado en lo Humano como un ciclo de cuatro actividades: entender el contexto, especificar requisitos, producir soluciones y evaluar.</p>
+    <p>Pero antes de girar esa rueda, la norma añade una actividad <strong>transversal</strong> que suele pasarse por alto: <strong>planificar</strong> el proceso de diseño centrado en lo humano.</p>
+    <p>Planificar significa decidir, por adelantado, <strong>qué actividades</strong> se harán, <strong>con qué recursos</strong>, <strong>en qué plazos</strong> y <strong>con qué actividades</strong> se integrarán en el proyecto.</p>
+    <p>No es burocracia. Es lo que separa un equipo que improvisa cada semana de uno que sabe dónde está y qué viene después.</p>
+    <p>Por eso la Sesión 00 existe: hoy redactas tu plan, y ese plan será tu mapa durante el resto del curso.</p>
+
+    <h4>Por qué empezar planificando y no diseñando</h4>
+    <p>La tentación del ingeniero novel es abrir el editor y maquetar pantallas el primer día. El DCH lo desaconseja expresamente.</p>
+    <p>Sin un plan y sin entender el contexto, dedicas un esfuerzo enorme a construir una <strong>solución preciosa para el problema equivocado</strong>.</p>
+    <p>Planificar primero te da un seguro barato contra ese error caro.</p>
+    <ul>
+      <li><strong>Decides el alcance:</strong> qué vais a abordar y qué dejáis fuera, para no morir de ambición en la semana tres.</li>
+      <li><strong>Repartes el trabajo:</strong> cinco personas necesitan saber quién hace qué y cuándo.</li>
+      <li><strong>Fijas actividades:</strong> momentos concretos en los que comprobar que vais por buen camino.</li>
+      <li><strong>Anticipas riesgos:</strong> si la entrega de requisitos depende de hablar con usuarios, lo organizas con tiempo.</li>
+    </ul>
+    <p>Hartson y Pyla, en <em>The UX Book</em>, insisten en que el proceso de UX es <strong>iterativo y planificado</strong>, no un acto de inspiración improvisada.</p>
+    <p>Esa idea es la que vas a aplicar literalmente hoy: tratar tu propio proyecto como un proceso que se diseña antes de ejecutarse.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Antes de las cuatro actividades del DCH hay una quinta, transversal: <strong>planificar el proceso</strong>. La Sesión 00 es esa planificación puesta en práctica sobre tu propio proyecto.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-abp" class="sec--v" aria-labelledby="mod-s00-abp-h">
+    <h3 id="mod-s00-abp-h"><span class="num" aria-hidden="true">1.2</span>El proyecto ES el método: Aprendizaje Basado en Proyectos</h3>
+    <p>Esta asignatura no se aprende solo escuchando. El plan docente declara que se desarrollará un <strong>Aprendizaje Basado en Proyectos (ABP)</strong>.</p>
+    <p>En el ABP, el conocimiento no se memoriza para un examen y se olvida: se <strong>aplica</strong> a un problema real que recorre todo el curso.</p>
+    <p>El proyecto es, por tanto, la columna vertebral de la materia, no un añadido al final.</p>
+
+    <h4>Qué implica que el proyecto sea el método</h4>
+    <ul>
+      <li>Cada concepto teórico que veas en clase tendrá su <strong>traducción inmediata</strong> en una tarea del proyecto.</li>
+      <li>El orden y la profundidad de algunos contenidos <strong>pueden variar</strong> según lo que tu proyecto necesite en cada momento.</li>
+      <li>El proyecto se desarrolla <strong>en equipo</strong> y a lo largo del cuatrimestre, con entregas escalonadas.</li>
+      <li>Lo que se evalúa no es solo el producto final, sino <strong>el proceso</strong> con el que llegaste a él.</li>
+    </ul>
+    <p>Esto cambia tu forma de estudiar. No estudias para reproducir definiciones, sino para <strong>tomar decisiones de diseño</strong> que puedas justificar.</p>
+    <p>El examen comprobará que dominas los conceptos; el proyecto comprobará que sabes usarlos cuando importa.</p>
+
+    <h4>El proyecto es un proceso ISO 9241-210 en miniatura</h4>
+    <p>El plan docente lo dice con claridad: el proyecto evalúa la capacidad de <strong>realizar un proyecto siguiendo el proceso definido en la ISO 9241-210</strong>.</p>
+    <p>Es decir, tu equipo recorrerá, a pequeña escala, exactamente el mismo proceso que usan los equipos profesionales de diseño de interacción.</p>
+    <p>Planificar, entender el contexto, especificar requisitos, prototipar y evaluar, iterando hasta que el sistema cumpla los requisitos de usuario.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>El proceso que vas a seguir no es académico: es el estándar internacional vigente para el diseño de sistemas interactivos centrados en las personas. La <strong>UNE-EN ISO 9241-210:2019</strong> es la norma que aplican empresas y administraciones cuando quieren productos que la gente pueda usar de verdad.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-actividades" class="sec--v" aria-labelledby="mod-s00-actividades-h">
+    <h3 id="mod-s00-actividades-h"><span class="num" aria-hidden="true">1.3</span>Las cuatro actividades del DCH son tus cuatro actividades del proyecto</h3>
+    <p>Tu proyecto tendrá <strong>cuatro actividades principales</strong>, y no son arbitrarias: coinciden, una a una, con las cuatro actividades del proceso DCH.</p>
+    <p>Cada actividad del proyecto cierra una fase y produce un <strong>resultado tangible</strong>, que será tu entrega de esa fase.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A · Contexto de uso</b>Entender quiénes son los usuarios, qué tareas hacen y qué información manejan. Se trabaja en el Tema 2.</li>
+      <li><b>Actividad B · Requisitos de usuario</b>Convertir ese contexto en necesidades y requisitos verificables, incluidas las metas de usabilidad y accesibilidad. También en el Tema 2.</li>
+      <li><b>Actividad C · Soluciones de diseño</b>Producir prototipos de baja, media y alta fidelidad. Es el corazón del Tema 3.</li>
+      <li><b>Actividad D · Evaluación</b>Comprobar que la solución funciona de verdad mediante indagación, inspección y test. Es la materia del Tema 4.</li>
+    </ul>
+
+    <p>La cadena es lógica: no puedes especificar requisitos (B) si no entiendes el contexto (A), ni evaluar (D) lo que no has diseñado (C).</p>
+    <p>El orden <strong>A → B → C → D</strong> es ese seguro contra construir, con todo el esfuerzo del mundo, algo que nadie necesita o nadie puede usar.</p>
+
+    <div class="table-scroll" tabindex="0">
+      <table class="data">
+        <caption>Correspondencia entre las actividades del DCH (ISO 9241-210), las actividades de tu proyecto y los temas de la asignatura.</caption>
+        <thead>
+          <tr><th scope="col">Actividad DCH</th><th scope="col">Actividad del proyecto</th><th scope="col">Entregable típico</th><th scope="col">Tema</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Planificación</th><td>Sesión 00</td><td>Plan del proceso DCH del equipo</td><td>1</td></tr>
+          <tr><th scope="row">A · Contexto de uso</th><td>Actividad A</td><td>Perfiles de usuario, escenarios, análisis de tareas</td><td>2</td></tr>
+          <tr><th scope="row">B · Requisitos</th><td>Actividad B</td><td>Especificación de requisitos (usabilidad y accesibilidad)</td><td>2</td></tr>
+          <tr><th scope="row">C · Soluciones</th><td>Actividad C</td><td>Prototipos de baja, media y alta fidelidad</td><td>3</td></tr>
+          <tr><th scope="row">D · Evaluación</th><td>Actividad D</td><td>Informe de evaluación de usabilidad y accesibilidad</td><td>4</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Cuatro actividades principales, cuatro actividades del DCH, una rueda que itera. Cada actividad es un <strong>checkpoint del proceso</strong>: demuestra que has hecho la actividad DCH correspondiente, no solo que tienes «pantallas bonitas».</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-iterar" class="sec--v" aria-labelledby="mod-s00-iterar-h">
+    <h3 id="mod-s00-iterar-h"><span class="num" aria-hidden="true">1.4</span>Qué significa «iterar» y por qué hay checkpoints</h3>
+    <p>El proceso DCH no es una línea recta. Es un <strong>bucle</strong>: tras evaluar (D) casi siempre se vuelve atrás.</p>
+    <p>A veces a rediseñar (C), a veces a reformular requisitos (B) e incluso a entender mejor el contexto (A).</p>
+    <p>El ciclo termina solo cuando el sistema <strong>satisface los requisitos de usuario</strong> que fijaste.</p>
+
+    <h4>Las entregas parciales son checkpoints, no exámenes</h4>
+    <p>Según el plan docente, las entregas parciales de tu proyecto tienen carácter de <strong>checkpoint formativo</strong>.</p>
+    <p>Eso significa dos cosas que conviene tener claras desde hoy:</p>
+    <ul>
+      <li><strong>No se califican una a una.</strong> Su función es darte realimentación a tiempo para corregir el rumbo.</li>
+      <li><strong>Son obligatorias.</strong> No presentarlas en plazo supone no superar los requisitos mínimos del bloque del proyecto.</li>
+    </ul>
+    <p>Es la lógica del proceso iterativo aplicada a tu aprendizaje: prefieres descubrir un error en la semana cuatro que en la entrega final.</p>
+    <p>Un checkpoint es una oportunidad barata de equivocarte y rectificar, no una nota que te penaliza.</p>
+
+    <h4>El proceso debe ser visible y demostrable</h4>
+    <p>La evaluación del proyecto verifica que <strong>se ha seguido un proceso de DCH</strong>, no solo que el resultado luce bien.</p>
+    <p>Tendrás que <strong>evidenciar</strong> el contexto de uso, los requisitos, las iteraciones y la evaluación.</p>
+    <p>Por eso guardar el rastro de tu trabajo (borradores, versiones, notas de las decisiones) no es opcional: es parte del entregable.</p>
+
+    <div class="box curio">
+      <span class="label">Conexión con el software</span>
+      <p>El ciclo iterativo del DCH encaja de forma natural con los modelos de ciclo de vida del software que ya conoces, sobre todo con los enfoques <strong>iterativos y ágiles</strong>. Diseñar a iteraciones cortas con evaluación frecuente es, también, ingeniería del software de calidad (CG05).</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-minimos" class="sec--v" aria-labelledby="mod-s00-minimos-h">
+    <h3 id="mod-s00-minimos-h"><span class="num" aria-hidden="true">1.5</span>Usabilidad y accesibilidad: requisitos, no adornos</h3>
+    <p>Hay una decisión que conviene asumir hoy mismo, antes de tener una sola pantalla: en este proyecto, usabilidad y accesibilidad son <strong>requisitos</strong>.</p>
+    <p>No son una capa de pintura que se añade al final si sobra tiempo. Son condiciones que el producto debe cumplir.</p>
+    <p>La competencia <strong>CI17</strong> de tu titulación lo dice de forma directa: capacidad para diseñar y evaluar interfaces persona-computador que <strong>garanticen la accesibilidad y la usabilidad</strong>.</p>
+    <p>Y la competencia <strong>CG03</strong> añade asegurar la accesibilidad, ergonomía, usabilidad y seguridad de los sistemas.</p>
+
+    <h4>La accesibilidad es el mínimo no negociable</h4>
+    <p>El plan docente fija un umbral claro: si el prototipo no supera una revisión rápida conforme a los criterios <strong>AA de las WCAG</strong>, no se superan los mínimos del bloque del proyecto.</p>
+    <p>No es un capricho del profesorado. Es la línea que marca la <strong>EN 301 549</strong>, la norma europea que remite a las WCAG nivel AA.</p>
+    <p>Y detrás de ella está la <strong>Directiva (UE) 2019/882</strong> sobre requisitos de accesibilidad de productos y servicios.</p>
+
+    <ul>
+      <li><strong>Usabilidad</strong> (ISO 9241-11): que tus usuarios logren sus objetivos con eficacia, eficiencia y satisfacción.</li>
+      <li><strong>Accesibilidad</strong> (WCAG AA): que puedan usarlo personas con distintas capacidades, sin barreras evitables.</li>
+      <li><strong>Diseño para todos:</strong> uno de los resultados de aprendizaje pide adoptar soluciones concretas a las discapacidades de los usuarios.</li>
+    </ul>
+
+    <p>Tenerlo presente desde la planificación cambia cómo diseñas: el contraste, el orden de lectura o el tamaño de los controles dejan de ser una sorpresa final.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>En tu proyecto, la accesibilidad <strong>WCAG nivel AA</strong> es un requisito mínimo de superación, no un extra. Plánificala desde la Actividad B (como requisito) y compruébala en la Actividad D (como criterio de evaluación).</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-equipo" class="sec--v" aria-labelledby="mod-s00-equipo-h">
+    <h3 id="mod-s00-equipo-h"><span class="num" aria-hidden="true">1.6</span>El equipo de cinco como unidad de trabajo</h3>
+    <p>El proyecto se realiza en <strong>equipos de cinco personas</strong>. No es un detalle organizativo: el trabajo en equipo es una competencia evaluable.</p>
+    <p>La competencia transversal <strong>CT09</strong> (capacidad de trabajo en equipo) y sus resultados de aprendizaje se desarrollan precisamente aquí.</p>
+
+    <h4>Qué se espera de un equipo, según el plan docente</h4>
+    <ul>
+      <li>Todos los integrantes asisten al <strong>mismo horario de laboratorio</strong>.</li>
+      <li>Cada miembro debe cumplir con sus obligaciones; quien no lo haga <strong>puede ser expulsado</strong> del equipo.</li>
+      <li>El miembro expulsado realiza una entrega individual completa y obtiene un <strong>0 en Trabajo en Equipo</strong>.</li>
+      <li>El trabajo en equipo se evalúa por <strong>observación del docente</strong> y <strong>coevaluación</strong> entre integrantes.</li>
+      <li>El bloque de Trabajo en Equipo <strong>no es recuperable</strong>.</li>
+    </ul>
+
+    <p>Traducción práctica: el reparto justo del trabajo y la responsabilidad individual no son cuestiones «blandas». Tienen consecuencias en la nota.</p>
+    <p>Por eso uno de los retos de hoy será firmar un acuerdo de equipo que ponga las reglas por escrito.</p>
+
+    <h4>Un equipo trabaja presencial y virtualmente</h4>
+    <p>Los resultados de aprendizaje transversales piden conocer y aplicar <strong>herramientas de trabajo en equipos presenciales o virtuales</strong>.</p>
+    <p>Tu equipo necesitará un canal de comunicación, un repositorio común y un sitio donde guardar versiones y decisiones.</p>
+    <p>Montar eso bien hoy te ahorrará horas de caos a partir de la semana tres.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>En la industria, un equipo de cinco personas trabajando sobre un proceso UX común es un tamaño habitual de célula de producto. Aprender a coordinaros con roles claros y herramientas compartidas es, literalmente, una destreza profesional que se mide en este curso (CT09) y se ejerce el resto de tu carrera.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="mod-s00-parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta semana</h2>
+    <p class="lead">Cinco retos prácticos para hacer en el laboratorio y completar en el trabajo no presencial. Al final de la semana tu equipo tendrá su plan listo.</p>
+  </div>
+
+  <section id="mod-s00-reto1" class="sec--p" aria-labelledby="mod-s00-reto1-h">
+    <h3 id="mod-s00-reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Constituid el equipo y firmad un acuerdo</h3>
+    <p>El primer paso es ser un equipo de verdad, no cinco personas que comparten una nota.</p>
+    <p>Si el profesorado os asigna los equipos, dedicad los primeros minutos a presentaros; si los formáis vosotros, hacedlo rápido para no perder tiempo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Acuerdo de equipo</span>
+      <p>Redactad un <strong>acuerdo de equipo</strong> de una página que recoja, como mínimo: cómo tomaréis decisiones, cómo os comunicaréis, qué pasa si alguien no entrega su parte y cómo resolveréis los desacuerdos.</p>
+    </div>
+
+    <p>Un buen acuerdo es corto y concreto. Mejor cinco reglas que de verdad vais a cumplir que veinte que nadie recordará.</p>
+    <ul>
+      <li><strong>Comunicación:</strong> qué canal usáis y en cuánto tiempo se espera respuesta.</li>
+      <li><strong>Decisiones:</strong> por consenso, por mayoría o quién desempata.</li>
+      <li><strong>Compromiso:</strong> qué se considera «no cumplir» y qué consecuencias tendrá dentro del equipo.</li>
+      <li><strong>Disponibilidad:</strong> franjas de trabajo no presencial que respetáis todos.</li>
+    </ul>
+    <p>Guardad este documento: alimenta directamente la coevaluación y la observación del trabajo en equipo (CT09).</p>
+  </section>
+
+  <section id="mod-s00-reto2" class="sec--p" aria-labelledby="mod-s00-reto2-h">
+    <h3 id="mod-s00-reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Montad el espacio de trabajo</h3>
+    <p>Un equipo necesita una «sala» donde vivir su proyecto, aunque sea virtual. Montadla hoy.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Infraestructura mínima</span>
+      <p>Cread y compartid entre los cinco: un <strong>canal de comunicación</strong>, un <strong>repositorio de documentos</strong> con control de versiones y un <strong>tablero de tareas</strong> sencillo. Dejad escrito en vuestro plan dónde está cada cosa.</p>
+    </div>
+
+    <p>No necesitáis herramientas sofisticadas. Lo importante es que todos sepan dónde está la última versión y quién está haciendo qué.</p>
+    <ul>
+      <li><strong>Comunicación:</strong> un grupo o canal único, no cinco conversaciones sueltas.</li>
+      <li><strong>Documentos:</strong> una carpeta o repositorio común, con una convención de nombres acordada.</li>
+      <li><strong>Tareas:</strong> un tablero con columnas «por hacer / haciendo / hecho» basta para empezar.</li>
+      <li><strong>Bitácora:</strong> un documento donde anotáis las decisiones importantes y por qué las tomasteis.</li>
+    </ul>
+    <p>Esa bitácora será oro en la entrega final: es la evidencia de que seguisteis un proceso, que es justo lo que se evalúa.</p>
+  </section>
+
+  <section id="mod-s00-reto3" class="sec--p" aria-labelledby="mod-s00-reto3-h">
+    <h3 id="mod-s00-reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Redactad el plan del proceso DCH</h3>
+    <p>Este es el entregable central de la Sesión 00. Es vuestra versión de la actividad de planificación de la ISO 9241-210.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Plan del proceso (1–2 páginas)</span>
+      <p>Escribid un <strong>plan del proceso DCH</strong> que recoja, para cada una de las cuatro actividades: qué actividad cubre, qué vais a producir, quién lidera, qué recursos necesitáis y en qué semana lo abordáis.</p>
+    </div>
+
+    <p>Pensadlo como un contrato del equipo con su futuro. Cuando lleguéis a la semana siete y dudéis qué toca, este plan os responderá.</p>
+    <ul>
+      <li><strong>Alcance:</strong> una frase con lo que vais a hacer y, muy importante, lo que <strong>no</strong>.</li>
+      <li><strong>Actividades:</strong> A, B, C y D, cada una con su entregable y su semana objetivo.</li>
+      <li><strong>Recursos:</strong> con qué herramientas, con qué usuarios podréis hablar, qué datos necesitáis.</li>
+      <li><strong>Riesgos:</strong> qué puede salir mal (no encontrar usuarios para el test, por ejemplo) y un plan B.</li>
+    </ul>
+    <p>No persigáis la perfección. El plan se revisará: es un documento vivo que iteraréis igual que el propio diseño.</p>
+  </section>
+
+  <section id="mod-s00-reto4" class="sec--p" aria-labelledby="mod-s00-reto4-h">
+    <h3 id="mod-s00-reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Enmarcad el problema, no la solución</h3>
+    <p>El error más común al empezar es elegir una solución («una app de citas médicas») antes de entender el problema.</p>
+    <p>En el DCH se hace al revés: primero se enmarca una <strong>necesidad</strong>, y la solución llega al final del proceso.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Enunciado del problema</span>
+      <p>Escribid el problema de vuestro proyecto en una frase con esta forma: «<strong>[un tipo de persona]</strong> necesita <strong>[lograr algo]</strong> porque <strong>[motivo]</strong>». Sin nombrar todavía ninguna pantalla ni tecnología.</p>
+    </div>
+
+    <p>Comparad estas dos formas de empezar y veréis la diferencia:</p>
+    <ul>
+      <li><strong>Centrado en la solución (evitar):</strong> «Vamos a hacer una web con un calendario y notificaciones».</li>
+      <li><strong>Centrado en la persona (correcto):</strong> «Las personas mayores del medio rural necesitan pedir cita con su médico sin desplazarse, porque el transporte es escaso».</li>
+    </ul>
+    <p>La segunda formulación deja el diseño abierto. Quizá la mejor solución no sea una web; eso lo dirá el contexto de uso (Actividad A).</p>
+    <p>Este reto conecta con el <strong>Design Thinking</strong> que aplicaréis en el Tema 2 para definir bien el problema antes de resolverlo.</p>
+
+    <div class="box curio">
+      <span class="label">Pista de Norman</span>
+      <p>Donald Norman recuerda que un buen diseño empieza por entender de verdad lo que la gente intenta hacer. Un problema bien enmarcado es medio diseño resuelto; un problema mal enmarcado garantiza una solución inútil por muy bonita que sea.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-reto5" class="sec--p" aria-labelledby="mod-s00-reto5-h">
+    <h3 id="mod-s00-reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Repartid roles y fijad la cadencia semanal</h3>
+    <p>Cinco personas sin roles acaban pisándose o, peor, esperando a que «alguien» haga las cosas.</p>
+    <p>Repartid responsabilidades sabiendo que los roles pueden <strong>rotar</strong> entre actividades para que todos toquéis todo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Roles y ritmo</span>
+      <p>Asignad a cada persona una responsabilidad principal y acordad una <strong>cadencia semanal</strong>: una reunión corta para revisar el tablero y decidir el trabajo no presencial de la semana.</p>
+    </div>
+
+    <p>Un reparto de roles posible (adaptadlo a vuestro proyecto):</p>
+    <ul>
+      <li><strong>Coordinación:</strong> vela por el plan, los plazos y que las reuniones sean útiles.</li>
+      <li><strong>Investigación:</strong> lidera el contacto con usuarios y el contexto de uso (Actividad A).</li>
+      <li><strong>Requisitos:</strong> mantiene la lista de requisitos y sus metas de usabilidad y accesibilidad (Actividad B).</li>
+      <li><strong>Prototipado:</strong> coordina el diseño y las versiones del prototipo (Actividad C).</li>
+      <li><strong>Evaluación y accesibilidad:</strong> prepara las pruebas y la revisión WCAG AA (Actividad D).</li>
+    </ul>
+    <p>Recordad: aprovecháis dos tiempos cada semana. <strong>1,5 h presenciales</strong> en el laboratorio para avanzar juntos y resolver dudas, y <strong>1,5 h no presenciales</strong> para el trabajo individual o en subgrupos que cada reunión planifica.</p>
+  </section>
+
+  <section id="mod-s00-entorno" class="sec--p" aria-labelledby="mod-s00-entorno-h">
+    <h3 id="mod-s00-entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+    <p>El plan docente pide <strong>concebir, planificar y desarrollar proyectos</strong> de informática (CG01) y resolver problemas con iniciativa y autonomía (CG09).</p>
+    <p>La Sesión 00 es donde esas competencias dejan de ser un enunciado y se convierten en una decisión tuya y de tu equipo.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Cuando un equipo empieza a programar sin plan, sin entender a quién sirve y sin acordar reglas, no ahorra tiempo: lo gasta por adelantado en el caos que vendrá.</p>
+    <p>Planificar bien no es perder una sesión: es comprar tranquilidad para las once siguientes.</p>
+    <p>El método, la norma ISO y la organización del equipo te dan el respaldo. Decidir empezar planificando, en cada proyecto que firmes, será tuyo.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un proyecto bien planificado en equipo, con el problema bien enmarcado, es ya media nota del bloque del proyecto asegurada en proceso. Lo que se evalúa nace hoy.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="mod-s00-parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto, paso a paso durante el curso</h2>
+    <p class="lead">La hoja de ruta completa: qué entregar en cada actividad, cómo se cierra el proyecto y cómo se calcula la nota, según el plan docente.</p>
+  </div>
+
+  <section id="mod-s00-ruta" class="sec--c" aria-labelledby="mod-s00-ruta-h">
+    <h3 id="mod-s00-ruta-h"><span class="num" aria-hidden="true">3.1</span>La hoja de ruta de 12 semanas</h3>
+    <p>El proyecto se reparte en <strong>doce sesiones semanales</strong> de laboratorio, cada una con su parte presencial y su trabajo no presencial.</p>
+    <p>La tabla siguiente es una <strong>propuesta de distribución</strong> alineada con las cuatro actividades. Las fechas exactas se publicarán en el aula virtual.</p>
+
+    <div class="table-scroll" tabindex="0">
+      <table class="data">
+        <caption>Propuesta de distribución de las 12 sesiones por actividad y tema. Las fechas concretas las fijará el profesorado en el aula virtual.</caption>
+        <thead>
+          <tr><th scope="col">Semana</th><th scope="col">Foco de la sesión</th><th scope="col">Actividad / Tema</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">00</th><td>Planificación del proyecto y presentación del problema</td><td>Planificación · T1</td></tr>
+          <tr><th scope="row">01</th><td>Evaluación de accesibilidad de un sistema existente</td><td>T1</td></tr>
+          <tr><th scope="row">02</th><td>Design Thinking: definir bien el problema</td><td>Actividad A · T2</td></tr>
+          <tr><th scope="row">03</th><td>Usuarios, escenarios y contexto de uso</td><td>Actividad A · T2</td></tr>
+          <tr><th scope="row">04</th><td>Análisis de tareas del usuario · cierre Actividad A</td><td>Actividad A · T2</td></tr>
+          <tr><th scope="row">05</th><td>Especificación de requisitos de usuario</td><td>Actividad B · T2</td></tr>
+          <tr><th scope="row">06</th><td>Metas de usabilidad y accesibilidad · cierre Actividad B</td><td>Actividad B · T2</td></tr>
+          <tr><th scope="row">07</th><td>Diseño de la actividad y de la información</td><td>Actividad C · T3</td></tr>
+          <tr><th scope="row">08</th><td>Prototipado de baja y media fidelidad</td><td>Actividad C · T3</td></tr>
+          <tr><th scope="row">09</th><td>Prototipo de alta fidelidad · cierre Actividad C</td><td>Actividad C · T3</td></tr>
+          <tr><th scope="row">10</th><td>Evaluación: inspección y revisión WCAG AA</td><td>Actividad D · T4</td></tr>
+          <tr><th scope="row">11</th><td>Test con usuarios · cierre Actividad D</td><td>Actividad D · T4</td></tr>
+          <tr><th scope="row">12</th><td>Entrega final y presentación oral del proyecto</td><td>Cierre</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box curio">
+      <span class="label">A completar por el profesorado</span>
+      <p>El número de sesiones por actividad puede ajustarse según el ritmo de los proyectos (es propio del ABP). Las <strong>fechas de cada entrega parcial y la entrega final</strong> se publicarán en el aula virtual y en la convocatoria oficial.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-actividadA" class="sec--c" aria-labelledby="mod-s00-actividadA-h">
+    <h3 id="mod-s00-actividadA-h"><span class="num" aria-hidden="true">3.2</span>Actividad A · Contexto de uso</h3>
+    <p>En la Actividad A respondéis a la pregunta «¿para quién y en qué situación?». Es la actividad A del DCH.</p>
+    <p>Aún no se diseña nada: se <strong>entiende</strong>. Quiénes son los usuarios, qué tareas realizan y qué información manejan.</p>
+
+    <h4>Qué entregar</h4>
+    <ul>
+      <li><strong>Definición del problema</strong> trabajada con Design Thinking, partiendo del enunciado del Reto 4.</li>
+      <li><strong>Grupos de interés y perfiles de usuario:</strong> a quién afecta el sistema y cómo es.</li>
+      <li><strong>Escenarios:</strong> historias concretas de personas logrando sus metas.</li>
+      <li><strong>Análisis de tareas:</strong> los pasos, el orden y las condiciones de lo que el usuario hace.</li>
+    </ul>
+    <p>Esta actividad alimenta directamente a la siguiente: sin contexto no hay requisitos que tengan sentido.</p>
+  </section>
+
+  <section id="mod-s00-actividadB" class="sec--c" aria-labelledby="mod-s00-actividadB-h">
+    <h3 id="mod-s00-actividadB-h"><span class="num" aria-hidden="true">3.3</span>Actividad B · Requisitos de usuario</h3>
+    <p>En la Actividad B convertís lo que entendisteis en la A en <strong>requisitos verificables</strong>. Es la actividad B del DCH.</p>
+    <p>Un requisito de usuario describe qué debe permitir el sistema, expresado de forma que luego se pueda <strong>comprobar</strong>.</p>
+
+    <h4>Qué entregar</h4>
+    <ul>
+      <li><strong>Especificación de necesidades y requisitos</strong> derivada del contexto de uso.</li>
+      <li><strong>Metas de usabilidad:</strong> qué nivel de eficacia, eficiencia y satisfacción buscáis.</li>
+      <li><strong>Requisitos de accesibilidad:</strong> el compromiso explícito con el nivel <strong>WCAG AA</strong>.</li>
+    </ul>
+    <p>Aquí es donde la accesibilidad entra como requisito formal, no como añadido. Lo que escribas en B se comprobará en D.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Las actividades A y B son la base de todo el Tema 2. Si están bien hechas, el diseño del Tema 3 fluye; si están flojas, arrastraréis el error hasta la entrega final.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-actividadC" class="sec--c" aria-labelledby="mod-s00-actividadC-h">
+    <h3 id="mod-s00-actividadC-h"><span class="num" aria-hidden="true">3.4</span>Actividad C · Soluciones de diseño</h3>
+    <p>La Actividad C es donde por fin diseñáis. Es la actividad C del DCH y el corazón del Tema 3.</p>
+    <p>Pero no se salta a la pantalla final: se progresa por <strong>niveles de fidelidad</strong>.</p>
+
+    <ul class="cycle">
+      <li><b>Baja fidelidad</b>Bocetos en papel o esquemas rápidos. Baratos de hacer y de tirar; sirven para discutir ideas.</li>
+      <li><b>Media fidelidad</b>Estructura y flujo definidos, sin acabado visual. Se prueba la organización y la navegación.</li>
+      <li><b>Alta fidelidad</b>El prototipo se parece al producto real. Es el que llevaréis a evaluación.</li>
+    </ul>
+
+    <h4>Qué entregar</h4>
+    <ul>
+      <li><strong>Prototipos</strong> en los tres niveles de fidelidad, con evidencia de la <strong>iteración</strong> entre ellos.</li>
+      <li>Las <strong>decisiones de diseño</strong> justificadas: por qué esta organización, por qué este flujo.</li>
+    </ul>
+    <p>Se valora la evidencia de que iterasteis, no solo el resultado final pulido.</p>
+  </section>
+
+  <section id="mod-s00-actividadD" class="sec--c" aria-labelledby="mod-s00-actividadD-h">
+    <h3 id="mod-s00-actividadD-h"><span class="num" aria-hidden="true">3.5</span>Actividad D · Evaluación</h3>
+    <p>La Actividad D cierra el ciclo: comprobáis que vuestra solución <strong>funciona de verdad</strong>. Es la actividad D del DCH y el Tema 4.</p>
+    <p>El proyecto pide aplicar <strong>al menos un método de cada familia</strong> de evaluación.</p>
+
+    <ul>
+      <li><strong>Indagación:</strong> preguntar a los usuarios (entrevistas, cuestionarios, observación).</li>
+      <li><strong>Inspección:</strong> revisar la interfaz con criterios expertos, incluida la <strong>inspección de accesibilidad WCAG AA</strong>.</li>
+      <li><strong>Test con usuarios:</strong> ver a personas reales intentando completar tareas con el prototipo.</li>
+    </ul>
+
+    <h4>Qué entregar</h4>
+    <ul>
+      <li>Un <strong>informe de evaluación</strong> de usabilidad y accesibilidad con los hallazgos priorizados.</li>
+      <li>Las <strong>recomendaciones</strong> de mejora derivadas de esos hallazgos.</li>
+      <li>La <strong>revisión de accesibilidad</strong> que demuestre el cumplimiento del nivel AA.</li>
+    </ul>
+    <p>Recuerda la receta mínima viable del test: 3–4 tareas con criterio de éxito, unas cinco personas del perfil real, sesiones de «pensar en voz alta» sin guiar, y medir éxito, tiempo y satisfaction.</p>
+  </section>
+
+  <section id="mod-s00-final" class="sec--c" aria-labelledby="mod-s00-final-h">
+    <h3 id="mod-s00-final-h"><span class="num" aria-hidden="true">3.6</span>Entrega final y presentación oral</h3>
+    <p>El proyecto se cierra con dos piezas: la <strong>entrega final</strong> y la <strong>presentación oral</strong>.</p>
+
+    <h4>La entrega final</h4>
+    <p>Es la <strong>única que se califica</strong> en cuanto a producto. Reúne el resultado de las cuatro actividades y la evidencia del proceso seguido.</p>
+    <p>Se evalúa el cumplimiento de los requisitos funcionales, la usabilidad, la accesibilidad y que se haya seguido de verdad un proceso de DCH.</p>
+
+    <h4>La presentación oral</h4>
+    <ul>
+      <li>Se evalúa el <strong>dominio técnico</strong> de los conceptos, la presentación del proyecto y la expresión verbal y no verbal.</li>
+      <li>Las <strong>ayudas y documentos</strong> de la presentación deben ser <strong>accesibles</strong>.</li>
+      <li>La presentación será <strong>grabada en vídeo</strong>.</li>
+      <li>Es <strong>obligatorio</strong> presentar y asistir al resto de presentaciones del grupo asignado. No hacerlo supone no superar los mínimos del bloque.</li>
+      <li><strong>No es recuperable.</strong></li>
+    </ul>
+    <p>La presentación oral desarrolla la competencia transversal <strong>CT05</strong> (comunicación oral efectiva) y la básica <strong>CB04</strong> (transmitir información y soluciones).</p>
+  </section>
+
+  <section id="mod-s00-nota" class="sec--c" aria-labelledby="mod-s00-nota-h">
+    <h3 id="mod-s00-nota-h"><span class="num" aria-hidden="true">3.7</span>Cómo se califica el proyecto</h3>
+    <p>Conviene tener claro el peso de cada bloque desde el principio. Estos son los porcentajes del plan docente.</p>
+
+    <div class="table-scroll" tabindex="0">
+      <table class="data">
+        <caption>Cálculo de la nota final de la asignatura y desglose del bloque del proyecto, según el plan docente.</caption>
+        <thead>
+          <tr><th scope="col">Bloque</th><th scope="col">Peso en la nota final</th><th scope="col">Detalle</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Examen</th><td>45 %</td><td>Pruebas escritas (test, preguntas cortas, problemas)</td></tr>
+          <tr><th scope="row">Proyecto</th><td>50 %</td><td>25 % Producto + 15 % Presentación + 10 % Trabajo en Equipo</td></tr>
+          <tr><th scope="row">Participación</th><td>5 %</td><td>Asistencia y actividades puntuales en clase</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>La fórmula completa es: <strong>Nota DISI = 0,45 · Examen + 0,5 · Proyecto + 0,05 · Participación</strong>.</p>
+
+    <h4>Reglas que conviene memorizar</h4>
+    <ul>
+      <li>Hay que obtener un <strong>mínimo de 5 sobre 10</strong> en cada bloque para hacer media.</li>
+      <li>Si no se hace media, la nota del acta será la <strong>mínima</strong> entre las obtenidas en los bloques.</li>
+      <li>Dentro del proyecto, también hay un <strong>mínimo de 5</strong> en cada apartado (Producto, Presentación, Trabajo en Equipo).</li>
+      <li>La <strong>Presentación</strong> y el <strong>Trabajo en Equipo</strong> no son recuperables.</li>
+    </ul>
+
+    <div class="box curio">
+      <span class="label">Evaluación global (individual)</span>
+      <p>Quien siga la evaluación global realiza el proyecto de forma individual y entrega, además, un informe sobre dinámicas de equipo. Las fechas de entrega y presentación se publican en la convocatoria oficial. Consulta el aula virtual para los detalles que se completarán manualmente.</p>
+    </div>
+  </section>
+
+  <section id="mod-s00-nonegociable" class="sec--c" aria-labelledby="mod-s00-nonegociable-h">
+    <h3 id="mod-s00-nonegociable-h"><span class="num" aria-hidden="true">3.8</span>Los mínimos que no se negocian</h3>
+    <p>Hay tres condiciones que, si fallan, hacen que el bloque del proyecto no se supere por bien que esté el resto.</p>
+
+    <ul class="pillars">
+      <li><b>Entregas parciales en plazo.</b> Son checkpoints obligatorios. No presentarlas a tiempo supone no superar el bloque del proyecto, aunque la final sea buena.</li>
+      <li><b>Accesibilidad WCAG AA.</b> Si el prototipo no pasa una revisión rápida conforme a los criterios AA, no se superan los mínimos.</li>
+      <li><b>Requisitos funcionales mínimos.</b> El producto debe hacer lo esencial para lo que fue diseñado.</li>
+    </ul>
+
+    <p>Añade a esto la asistencia obligatoria a las presentaciones y el cumplimiento de tus obligaciones en el equipo.</p>
+    <p>Ninguno de estos mínimos es una sorpresa: están todos en el plan docente, y por eso los planificamos hoy.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El proyecto se aprueba demostrando <strong>proceso</strong> (DCH visible y evidenciado), <strong>accesibilidad</strong> (WCAG AA) y <strong>equipo</strong> (cumplimiento y coevaluación), no solo con un producto vistoso.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="mod-s00-comprueba" class="sec--n" aria-labelledby="mod-s00-comprueba-h">
+    <h2 id="mod-s00-comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Por qué la Sesión 00 no consiste en empezar a diseñar?</summary>
+      <p>Porque el DCH añade, antes del ciclo de cuatro actividades, una actividad transversal de <strong>planificación</strong>. Empezar a diseñar sin plan ni contexto lleva a construir una buena solución para el problema equivocado.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Con qué coinciden las cuatro actividades del proyecto?</summary>
+      <p>Con las cuatro actividades del DCH: A (contexto de uso), B (requisitos de usuario), C (soluciones de diseño) y D (evaluación). Cada actividad del proyecto produce un entregable.</p>
+    </details>
+
+    <details class="check">
+      <summary>Las entregas parciales no se califican una a una. ¿Significa que son opcionales?</summary>
+      <p>No. Son <strong>checkpoints formativos obligatorios</strong>. No se puntúan individualmente, pero no presentarlas en plazo supone no superar los requisitos mínimos del bloque del proyecto.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué nivel de accesibilidad es el mínimo del proyecto y por qué importa?</summary>
+      <p>El nivel <strong>AA de las WCAG</strong>. Si el prototipo no lo supera en una revisión rápida, no se superan los mínimos del bloque. Es la línea que fija la EN 301 549 y la Directiva (UE) 2019/882.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo se desglosa el 50 % del proyecto en la nota final?</summary>
+      <p>En 25 % Producto, 15 % Presentación y 10 % Trabajo en Equipo, con un mínimo de 5 sobre 10 en cada apartado para hacer media.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="mod-s00-glosario" class="sec--n" aria-labelledby="mod-s00-glosario-h">
+    <h2 id="mod-s00-glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Planificación del proceso DCH</dt>
+      <dd>Actividad transversal de la ISO 9241-210: decidir qué actividades, recursos, plazos e hitos integrará el proyecto antes de ejecutarlo.</dd>
+      <dt>ABP (Aprendizaje Basado en Proyectos)</dt>
+      <dd>Metodología en la que el conocimiento se adquiere aplicándolo a un proyecto real que vertebra todo el curso.</dd>
+      <dt>Actividad</dt>
+      <dd>Fase del proyecto alineada con el DCH donde se produce un entregable. Aquí hay cuatro: A, B, C y D.</dd>
+      <dt>Checkpoint formativo</dt>
+      <dd>Entrega parcial obligatoria que no se califica individualmente, pero cuya omisión impide superar el bloque del proyecto.</dd>
+      <dt>Iteración</dt>
+      <dd>Repetición del ciclo de diseño volviendo atrás tras evaluar, hasta que el sistema cumple los requisitos de usuario.</dd>
+      <dt>WCAG AA</dt>
+      <dd>Nivel de conformidad de las pautas de accesibilidad para contenido web exigido como mínimo en el proyecto (vía EN 301 549).</dd>
+      <dt>Coevaluación</dt>
+      <dd>Valoración que los integrantes de un equipo hacen del trabajo de los demás; junto con la observación docente, evalúa el trabajo en equipo (CT09).</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="mod-s00-resumen" class="sec--n" aria-labelledby="mod-s00-resumen-h">
+    <h2 id="mod-s00-resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>La Sesión 00 es la <strong>planificación del proceso DCH</strong>: la actividad transversal de la ISO 9241-210 aplicada a tu propio proyecto.</li>
+        <li>La asignatura usa <strong>ABP</strong>: el proyecto es la columna vertebral y un proceso ISO 9241-210 en miniatura.</li>
+        <li>El proyecto tiene <strong>cuatro actividades</strong> que coinciden con las actividades del DCH: contexto (A), requisitos (B), soluciones (C) y evaluación (D).</li>
+        <li>Las <strong>entregas parciales</strong> son checkpoints obligatorios; lo que se evalúa es el <strong>proceso visible</strong>, no solo el producto.</li>
+        <li><strong>Usabilidad y accesibilidad</strong> son requisitos; la <strong>WCAG AA</strong> es un mínimo de superación.</li>
+        <li>Se trabaja en <strong>equipos de cinco</strong>; el trabajo en equipo (CT09) se evalúa por observación y coevaluación, y no es recuperable.</li>
+        <li>El proyecto pesa el <strong>50 %</strong> (25 % Producto + 15 % Presentación + 10 % Equipo); el examen el 45 % y la participación el 5 %.</li>
+        <li>Hoy nacen tu <strong>equipo</strong>, tu <strong>plan</strong> y tu <strong>problema bien enmarcado</strong>: las tres piezas que sostendrán las once semanas siguientes.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="mod-s00-refs" class="sec--n" aria-labelledby="mod-s00-refs-h">
+    <h2 id="mod-s00-refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Proceso de UX, ciclo de vida iterativo y planificación del trabajo de diseño.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (El proceso de diseño de interacción y el establecimiento de requisitos.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (El proceso de diseño y su lugar en el desarrollo de software.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Diseño dirigido por objetivos: enmarcar la necesidad antes que la solución.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+      <li>Krug, S. <em lang="en">Rocket Surgery Made Easy: The Do-It-Yourself Guide to Finding and Fixing Usability Problems</em>. New Riders, 2010. (Tests de usabilidad sencillos y de bajo coste.)</li>
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Entender lo que la gente intenta hacer antes de diseñar.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="9">
+      <li>UNE-EN ISO 9241-210:2019. <em>Ergonomía de la interacción persona-sistema. Parte 210: Diseño centrado en el operador humano para sistemas interactivos</em> (ISO 9241-210:2019).</li>
+      <li>UNE-EN 301&nbsp;549. <em>Requisitos de accesibilidad para productos y servicios TIC</em> (remite a las WCAG nivel AA).</li>
+      <li>Directiva (UE) 2019/882 del Parlamento Europeo y del Consejo, sobre los requisitos de accesibilidad de los productos y servicios.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="12">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a>.</li>
+      <li>World Wide Web Consortium (W3C). <a href="http://www.w3.org">w3.org</a> · Web Accessibility Initiative (WAI). <a href="http://www.w3.org/wai">w3.org/wai</a>.</li>
+      <li>Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a> · HCI Bibliography. <a href="http://www.hcibib.org">hcibib.org</a>.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 00 de laboratorio: <em>Planificación del proyecto (actividad transversal del DCH, ISO 9241-210)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

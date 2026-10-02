@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 01 de laboratorio: evaluación de accesibilidad de un sistema existente con las WCAG (nivel AA). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 01 · Evaluación de accesibilidad · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 01 · Material de apoyo</p>
+    <h1>Evaluar la accesibilidad de un sistema
+      <span class="sub">Diagnosticar barreras reales con las WCAG (nivel AA): de la revisión rápida al informe técnico</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>01 · Evaluación de accesibilidad</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CG03 · CI17 · CB03 · CB04</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#que-evaluamos">Qué evaluamos cuando evaluamos accesibilidad</a></li>
+          <li class="lvl2"><a href="#pour">POUR: las cuatro preguntas de toda evaluación</a></li>
+          <li class="lvl2"><a href="#niveles">Por qué se evalúa contra el nivel AA</a></li>
+          <li class="lvl2"><a href="#rigor">Tres niveles de rigor: rápida, automática y WCAG-EM</a></li>
+          <li class="lvl2"><a href="#limite">El gran límite: lo que las herramientas no ven</a></li>
+          <li class="lvl2"><a href="#legal">Evaluar no es opcional: el marco legal</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Elegid el sistema y fijad el alcance</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Revisión rápida sin herramientas</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Pasad las herramientas automáticas</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Comprobación manual: teclado, contraste y zoom</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Escuchad la página con un lector de pantalla</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: del diagnóstico al requisito propio</a>
+        <ol>
+          <li class="lvl2"><a href="#entregable">El entregable: informe de evaluación de accesibilidad</a></li>
+          <li class="lvl2"><a href="#estructura">Cómo estructurar el informe</a></li>
+          <li class="lvl2"><a href="#liston">Esta evaluación fija el listón de tu proyecto</a></li>
+          <li class="lvl2"><a href="#hilo">El hilo hacia las actividades B y D</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>En la Sesión 00 planificasteis el proyecto. En esta segunda sesión hacéis vuestra <strong>primera evaluación real</strong>: diagnosticar la accesibilidad de un sistema que ya existe.</p>
+    <p>Es una sesión de manos a la obra. Trae tu portátil, un navegador actualizado y, si puedes, auriculares para probar un lector de pantalla.</p>
+    <p>Léela antes de venir al laboratorio. Las herramientas que se citan son gratuitas y se instalan en minutos.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión aplica el bloque de <strong>accesibilidad</strong> de los conceptos básicos. Si necesitas repasar las WCAG, los principios <strong>POUR</strong> y los niveles A/AA/AAA, vuelve a los apuntes de teoría: aquí los usamos como herramienta de diagnóstico.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>sistema concreto a evaluar</strong> y el <strong>formato de entrega</strong> del informe se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, deberías ser capaz de:</p>
+    <ul>
+      <li>Acotar el <strong>alcance</strong> de una evaluación de accesibilidad (qué páginas y qué tareas).</li>
+      <li>Aplicar una <strong>revisión rápida</strong> y herramientas automáticas (WAVE, axe, Lighthouse) a un sistema real.</li>
+      <li>Hacer <strong>comprobaciones manuales</strong> de teclado, contraste, zoom y lectura por voz.</li>
+      <li>Distinguir lo que una herramienta detecta de lo que <strong>solo ve una persona</strong>.</li>
+      <li>Redactar un <strong>informe técnico</strong> con hallazgos priorizados y referidos a criterios WCAG.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG03 · asegurar accesibilidad</span>
+        <span class="pill">CI17 · evaluar interfaces accesibles</span>
+        <span class="pill">CB03 · interpretar datos, juicio ético</span>
+        <span class="pill">CB04 · transmitir soluciones</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> conoce y aplica selectivamente los métodos de evaluación, y <strong>elabora informes técnicos de evaluación y asesoramiento</strong> de la interfaz del sistema.</li>
+        <li><strong>De diseño para todos:</strong> identifica barreras concretas para usuarios con discapacidad como paso previo a adoptar soluciones.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene esta práctica: qué es evaluar accesibilidad, los principios POUR como guía, los niveles de conformidad, los métodos de evaluación y su marco legal.</p>
+  </div>
+
+  <section id="que-evaluamos" class="sec--v" aria-labelledby="que-evaluamos-h">
+    <h3 id="que-evaluamos-h"><span class="num" aria-hidden="true">1.1</span>Qué evaluamos cuando evaluamos accesibilidad</h3>
+
+    <p>Evaluar la accesibilidad es comprobar si un sistema puede ser <strong>percibido, manejado, comprendido y utilizado</strong> por el mayor número posible de personas, incluidas las que tienen discapacidad.</p>
+    <p>No es una opinión de gusto («me parece clara»). Es una comprobación contra <strong>requisitos verificables</strong>: los criterios de las WCAG.</p>
+
+    <h4>Accesibilidad no es lo mismo que usabilidad</h4>
+    <p>La usabilidad mide la calidad de uso para los <em>usuarios previstos</em>. La accesibilidad amplía el foco a <em>toda la diversidad humana</em>.</p>
+    <p>Una web puede ser muy usable para una persona vidente y, a la vez, <strong>inaccesible</strong> para quien navega con lector de pantalla si las imágenes no tienen texto alternativo.</p>
+    <p>Por eso una evaluación de accesibilidad mira cosas que una prueba de usabilidad «normal» puede pasar por alto.</p>
+
+    <h4>El estándar de referencia: las WCAG</h4>
+    <p>Las <strong>WCAG</strong> (Pautas de Accesibilidad para el Contenido Web) del W3C-WAI son la base mundial. La versión vigente es la <strong>WCAG 2.2</strong> (Recomendación del W3C de octubre de 2023).</p>
+    <p>Son retrocompatibles: cumplir 2.2 implica cumplir 2.1 y 2.0. Su arquitectura conviene tenerla a mano durante toda la evaluación.</p>
+    <ul>
+      <li><strong>4 principios</strong> (POUR): los pilares.</li>
+      <li><strong>13 pautas:</strong> objetivos generales.</li>
+      <li><strong>86 criterios de conformidad:</strong> los requisitos comprobables, con nivel A, AA o AAA.</li>
+      <li><strong>Técnicas:</strong> formas documentadas de cumplir cada criterio (informativas, no obligatorias).</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Evaluar accesibilidad es contrastar un sistema real contra una lista de <strong>criterios comprobables</strong>. La pregunta no es «¿se ve bien?», sino «¿qué criterios WCAG cumple y cuáles no, y a quién deja fuera cada incumplimiento?».</p>
+    </div>
+  </section>
+
+  <section id="pour" class="sec--v" aria-labelledby="pour-h">
+    <h3 id="pour-h"><span class="num" aria-hidden="true">1.2</span>POUR: las cuatro preguntas de toda evaluación</h3>
+
+    <p>Toda evaluación de accesibilidad puede organizarse alrededor de los cuatro principios <strong>POUR</strong>. Cada uno encarna una pregunta que te haces sobre la página.</p>
+
+    <ul class="pillars">
+      <li><b>P · Perceptible — «¿lo capto?»</b> ¿La información llega por más de un canal? Imágenes con texto alternativo, vídeos con subtítulos, contraste suficiente, estructura marcada en el código.</li>
+      <li><b>O · Operable — «¿lo manejo?»</b> ¿Todo funciona solo con teclado? ¿Sin trampas de foco, sin exigir rapidez imposible, con objetivos táctiles suficientes?</li>
+      <li><b>C · Comprensible — «¿lo entiendo?»</b> ¿El lenguaje es claro, el comportamiento predecible, los errores se explican y los formularios llevan etiquetas?</li>
+      <li><b>R · Robusto — «¿lo lee mi tecnología de apoyo?»</b> ¿Los componentes exponen su nombre, función y estado para que un lector de pantalla los anuncie bien?</li>
+    </ul>
+
+    <p>Estas cuatro preguntas son tu guion. Si en cualquiera de ellas la respuesta es «no» para algún grupo de personas, hay una barrera que documentar.</p>
+
+    <h4>Criterios que más se incumplen (y que mirarás hoy)</h4>
+    <ul>
+      <li><strong>1.1.1 Contenido no textual (A):</strong> imágenes con significado sin <code>alt</code>, o iconos decorativos que no se ocultan.</li>
+      <li><strong>1.4.3 Contraste mínimo (AA):</strong> texto que no alcanza <strong>4,5:1</strong> (3:1 para texto grande).</li>
+      <li><strong>1.3.1 Información y relaciones (A):</strong> títulos que «parecen» títulos pero no son <code>&lt;h1&gt;…&lt;h2&gt;</code>.</li>
+      <li><strong>2.1.1 Teclado (A):</strong> funciones que solo responden al ratón.</li>
+      <li><strong>3.3.2 Etiquetas o instrucciones (A):</strong> campos de formulario sin <code>&lt;label&gt;</code> asociado.</li>
+      <li><strong>4.1.2 Nombre, función, valor (A):</strong> controles personalizados que el lector no sabe nombrar.</li>
+    </ul>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>El umbral de contraste <strong>4,5:1</strong> no es un capricho: sale de estudios sobre cómo cae la sensibilidad al contraste con la edad y la baja visión. Por eso muchas interfaces «preciosas» en gris claro fallan este criterio.</p>
+    </div>
+  </section>
+
+  <section id="niveles" class="sec--v" aria-labelledby="niveles-h">
+    <h3 id="niveles-h"><span class="num" aria-hidden="true">1.3</span>Por qué se evalúa contra el nivel AA</h3>
+
+    <p>Cada criterio WCAG tiene un nivel de exigencia. Saber contra cuál evalúas es la mitad del trabajo.</p>
+    <ul>
+      <li><strong>Nivel A:</strong> lo mínimo imprescindible. Si falla, hay barreras graves que impiden el uso.</li>
+      <li><strong>Nivel AA:</strong> el estándar de referencia profesional y, sobre todo, <strong>el que exige la ley</strong>. Incluye los criterios A más los AA.</li>
+      <li><strong>Nivel AAA:</strong> excelencia. Deseable, pero no exigible para todo el contenido.</li>
+    </ul>
+
+    <p>En esta asignatura y en tu proyecto, el objetivo es siempre el <strong>nivel AA</strong>. Por eso evaluamos contra A + AA y dejamos AAA como mejora opcional.</p>
+    <p>Cuando alguien diga «esta web es accesible», la pregunta correcta es: «¿conforme a qué versión y a qué nivel?».</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El listón de toda evaluación de esta asignatura es <strong>WCAG nivel AA</strong>. No es el máximo posible (AAA), sino el mínimo profesional y legal. Es exactamente el mismo umbral que tu proyecto deberá superar.</p>
+    </div>
+  </section>
+
+  <section id="rigor" class="sec--v" aria-labelledby="rigor-h">
+    <h3 id="rigor-h"><span class="num" aria-hidden="true">1.4</span>Tres niveles de rigor: rápida, automática y WCAG-EM</h3>
+
+    <p>No todas las evaluaciones tienen el mismo alcance ni el mismo coste. Hay tres niveles de rigor, de menor a mayor.</p>
+
+    <ul class="cycle">
+      <li><b>Revisión rápida (Easy Checks de la WAI)</b>Un primer vistazo orientativo que cualquiera puede hacer sin instalar nada: título de página, contraste a ojo, imágenes, teclado, zoom. Detecta lo evidente, no certifica nada.</li>
+      <li><b>Herramientas automáticas</b>Programas que escanean la página y señalan parte de los fallos: WAVE (WebAIM), axe DevTools (Deque), Lighthouse, TAW. Rápidas y útiles, pero parciales.</li>
+      <li><b>Metodología WCAG-EM</b>El procedimiento formal de la WAI para declarar conformidad de un sitio completo, en cinco pasos: alcance, exploración, muestra representativa, evaluación y informe. Es el rigor de una auditoría profesional.</li>
+    </ul>
+
+    <p>Hoy combinaréis los dos primeros niveles y os asomaréis a la lógica del tercero (definir alcance y muestra), que es la que usaréis en la Actividad D del proyecto.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Una auditoría profesional de accesibilidad sigue justo esta secuencia: acota un <strong>alcance</strong>, elige una <strong>muestra</strong> de páginas, pasa herramientas, comprueba a mano y redacta un <strong>informe</strong>. Lo que practicáis hoy es el método real de la WAI (<strong>WCAG-EM</strong>), a escala de laboratorio.</p>
+    </div>
+  </section>
+
+  <section id="limite" class="sec--v" aria-labelledby="limite-h">
+    <h3 id="limite-h"><span class="num" aria-hidden="true">1.5</span>El gran límite: lo que las herramientas no ven</h3>
+
+    <p>Es el error más común y conviene asumirlo desde hoy: ninguna herramienta automática «aprueba» o «suspende» una web por sí sola.</p>
+    <p>Las herramientas automáticas detectan, según los estudios, solo en torno al <strong>30–55 %</strong> de los problemas reales.</p>
+
+    <h4>Lo que una máquina comprueba… y lo que no</h4>
+    <ul>
+      <li>Una herramienta detecta si una imagen <strong>tiene</strong> atributo <code>alt</code>; no si ese texto <strong>describe bien</strong> la imagen.</li>
+      <li>Detecta si hay un <code>&lt;label&gt;</code>; no si la etiqueta tiene <strong>sentido</strong> para la persona.</li>
+      <li>Mide el contraste de un texto; no si el <strong>orden de lectura</strong> es lógico al navegar con teclado.</li>
+      <li>No sabe si el lenguaje es claro, si una animación marea o si un proceso se entiende.</li>
+    </ul>
+
+    <p>Por eso la evaluación seria combina tres fuentes: herramientas, <strong>revisión manual experta</strong> y, cuando es posible, <strong>pruebas con usuarios reales</strong>.</p>
+    <p>La máquina te ahorra tiempo en lo mecánico; el juicio sobre la experiencia es tuyo.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una herramienta automática es un detector de humo, no un bombero. Señala dónde mirar, pero <strong>la evaluación la haces tú</strong>: comprobando a mano y poniéndote en el lugar de quien usa una tecnología de apoyo.</p>
+    </div>
+  </section>
+
+  <section id="legal" class="sec--v" aria-labelledby="legal-h">
+    <h3 id="legal-h"><span class="num" aria-hidden="true">1.6</span>Evaluar no es opcional: el marco legal</h3>
+
+    <p>La accesibilidad digital es una obligación legal, no una buena intención. Y la evaluación es la forma de demostrar que se cumple.</p>
+
+    <ul>
+      <li><strong>EN 301 549:</strong> la norma técnica europea armonizada que fija los requisitos de accesibilidad TIC; es el puente entre la ley y las WCAG (nivel AA).</li>
+      <li><strong>RD 1112/2018:</strong> obliga al sector público a ser accesible y a publicar una <strong>Declaración de Accesibilidad</strong>.</li>
+      <li><strong>Directiva (UE) 2019/882</strong> (Acta Europea de Accesibilidad), traspuesta en España por la <strong>Ley 11/2023</strong>: extiende la obligación al sector privado (aplicable desde el 28/06/2025).</li>
+    </ul>
+
+    <p>Recuerda la dimensión humana: en España hay <strong>4,32 millones</strong> de personas con discapacidad (INE) y la mayoría de la población usa la administración electrónica.</p>
+    <p>Una evaluación de accesibilidad es, a la vez, una comprobación técnica y un juicio con reflexión social y ética (competencia <strong>CB03</strong>).</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Las Declaraciones de Accesibilidad que ves al pie de las webs públicas («conforme parcialmente con la EN 301 549… revisada el…») son el resultado de una evaluación como la que harás hoy. Saber producir ese diagnóstico es una competencia laboral concreta.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos encadenados para evaluar un sistema real: del alcance al informe, pasando por herramientas, comprobación manual y lector de pantalla.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Elegid el sistema y fijad el alcance</h3>
+
+    <p>No se evalúa «una web» entera de golpe. Se elige una <strong>muestra representativa</strong> de páginas y tareas, como en una auditoría real.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Alcance y muestra</span>
+      <p>Elegid un sistema web público (una sede electrónica, una tienda, un portal del campus) y definid el <strong>alcance</strong>: 3–5 páginas que cubran una <strong>tarea completa</strong> (por ejemplo, buscar algo, rellenar un formulario y confirmar).</p>
+    </div>
+
+    <p>Una buena muestra incluye páginas distintas entre sí, no cinco variantes de lo mismo.</p>
+    <ul>
+      <li>Una <strong>página de inicio</strong> o de entrada.</li>
+      <li>Una <strong>página de listado</strong> o de búsqueda.</li>
+      <li>Una página con <strong>formulario</strong> (lo que más falla).</li>
+      <li>Una página de <strong>contenido</strong> (texto largo, imágenes, quizá un vídeo).</li>
+      <li>La página de <strong>confirmación</strong> o resultado de la tarea.</li>
+    </ul>
+    <p>Anotad el sistema, las URL y la tarea elegida: es el primer apartado de vuestro informe.</p>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Revisión rápida sin herramientas</h3>
+
+    <p>Antes de instalar nada, haced la <strong>revisión rápida</strong> de la WAI. Son comprobaciones que cualquiera puede hacer y que ya revelan mucho.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Easy Checks</span>
+      <p>Sobre vuestra muestra, comprobad: ¿la pestaña del navegador muestra un <strong>título descriptivo</strong>? ¿Las <strong>imágenes</strong> importantes tienen alternativa? ¿Se distingue el texto del fondo? ¿Hay un <strong>orden de titulares</strong> lógico?</p>
+    </div>
+
+    <p>Trucos rápidos que no necesitan herramientas:</p>
+    <ul>
+      <li><strong>Título de página:</strong> mirad la pestaña del navegador; debe decir de qué va la página.</li>
+      <li><strong>Imágenes:</strong> desactivad la carga de imágenes o pasad el ratón para ver si hay texto alternativo con sentido.</li>
+      <li><strong>Estructura:</strong> ¿los titulares siguen un orden (h1 → h2 → h3) o son solo texto grande?</li>
+      <li><strong>Color:</strong> ¿se entiende la información sin depender solo del color (por ejemplo, errores marcados solo en rojo)?</li>
+    </ul>
+    <p>Apuntad cada sospecha. Las confirmaréis o descartaréis en los retos siguientes.</p>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Pasad las herramientas automáticas</h3>
+
+    <p>Ahora sí, dejad que la máquina haga el trabajo mecánico. Usad <strong>al menos dos</strong> herramientas y comparad.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · WAVE + axe + Lighthouse</span>
+      <p>Pasad sobre cada página de la muestra dos o tres herramientas (por ejemplo <strong>WAVE</strong>, <strong>axe DevTools</strong> y <strong>Lighthouse</strong>) y recoged los errores que señalan, indicando el <strong>criterio WCAG</strong> al que corresponden.</p>
+    </div>
+
+    <p>Qué esperar de cada una:</p>
+    <ul>
+      <li><strong>WAVE</strong> (WebAIM): superpone iconos sobre la página; muy visual para ver errores de estructura y contraste.</li>
+      <li><strong>axe DevTools</strong> (Deque): se integra en las herramientas del navegador; preciso y con pocos falsos positivos.</li>
+      <li><strong>Lighthouse</strong> (en el navegador): da una puntuación de accesibilidad; útil como termómetro, no como veredicto.</li>
+    </ul>
+    <p>Fijaos en algo importante: dos herramientas pueden <strong>no coincidir</strong>. Eso ya os enseña que ninguna es la verdad absoluta.</p>
+
+    <div class="box curio">
+      <span class="label">Ojo con el número</span>
+      <p>Una puntuación de «95/100» en Lighthouse <strong>no significa</strong> que la web sea accesible. Solo mide lo automatizable. Una página puede sacar buena nota y ser inutilizable con teclado.</p>
+    </div>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Comprobación manual: teclado, contraste y zoom</h3>
+
+    <p>Aquí empieza la evaluación que ninguna herramienta hace por vosotros. Es la parte que de verdad mide la experiencia.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Pruebas a mano</span>
+      <p>Completad la tarea elegida usando <strong>solo el teclado</strong>; medid el <strong>contraste</strong> de los textos dudosos; y ampliad la página al <strong>200 %</strong>. Anotad cada barrera con el criterio WCAG correspondiente.</p>
+    </div>
+
+    <p>Las tres pruebas manuales más reveladoras:</p>
+    <ul>
+      <li><strong>Solo teclado (2.1.1):</strong> navegad con Tab, Mayús+Tab, Intro y flechas. ¿Llegáis a todo? ¿Se ve siempre <strong>dónde está el foco</strong>? ¿Hay trampas?</li>
+      <li><strong>Contraste (1.4.3):</strong> usad un medidor de contraste sobre los textos sospechosos; el mínimo AA es 4,5:1 (3:1 si es texto grande).</li>
+      <li><strong>Zoom 200 % (1.4.4):</strong> ampliad con el navegador; el contenido debe reorganizarse sin perderse ni solaparse.</li>
+    </ul>
+    <p>La prueba de teclado suele ser la más demoledora: muchas webs «bonitas» son imposibles de usar sin ratón.</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Escuchad la página con un lector de pantalla</h3>
+
+    <p>La prueba que más cambia la mirada de un ingeniero: <strong>cerrar los ojos</strong> y dejar que el sistema os lea la página.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Lector de pantalla</span>
+      <p>Con un lector de pantalla (<strong>NVDA</strong> en Windows, <strong>VoiceOver</strong> en Mac, <strong>TalkBack</strong> en Android), intentad completar la tarea sin mirar. Anotad dónde os perdéis y por qué.</p>
+    </div>
+
+    <p>Qué escuchar con atención:</p>
+    <ul>
+      <li>¿El lector <strong>anuncia</strong> los titulares, enlaces y botones por lo que son (criterio 4.1.2)?</li>
+      <li>¿Las <strong>imágenes</strong> se leen con una descripción útil o solo dicen «imagen» o el nombre del archivo?</li>
+      <li>¿Los <strong>formularios</strong> anuncian la etiqueta de cada campo y los errores?</li>
+      <li>¿El <strong>orden</strong> en que se lee la página tiene sentido?</li>
+    </ul>
+    <p>Bastan diez minutos para que entendáis, de golpe, por qué el texto alternativo o un buen <code>&lt;label&gt;</code> no son un detalle.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>NVDA es gratuito y lo usan a diario millones de personas ciegas en todo el mundo. Probar tu propio sistema con él, aunque sea unos minutos, es la práctica de empatía más eficaz que existe en diseño de interacción.</p>
+    </div>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El plan docente te pide <strong>diseñar, evaluar y asegurar la accesibilidad</strong> de los sistemas (CG03) y <strong>evaluar interfaces</strong> que la garanticen (CI17).</p>
+    <p>Evaluar es la mitad de esa competencia: no se puede asegurar lo que no se sabe medir.</p>
+
+    <h4>De detectar a decidir</h4>
+    <p>Cuando entregues software, la accesibilidad recaerá sobre personas reales y sobre tu responsabilidad legal.</p>
+    <p>Saber pasar una evaluación rigurosa te da dos cosas: un diagnóstico que defender con datos y la autoridad técnica para exigir las correcciones.</p>
+    <p>Quien sabe evaluar deja de depender de la frase «parece accesible» y empieza a decir «cumple AA salvo en estos tres criterios, y así se arregla».</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Evaluar accesibilidad transforma una intuición en un <strong>informe técnico con evidencias</strong>. Esa es justo la destreza que el plan docente nombra como «elaborar informes de evaluación y asesoramiento de la interfaz».</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: del diagnóstico ajeno al requisito propio</h2>
+    <p class="lead">Qué entregar tras esta sesión, cómo estructurar el informe y cómo esta evaluación fija el listón de accesibilidad de tu propio proyecto.</p>
+  </div>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.1</span>El entregable: informe de evaluación de accesibilidad</h3>
+
+    <p>Esta sesión produce el <strong>segundo entregable del Tema 1</strong> (tras la planificación y presentación del problema de la Sesión 00).</p>
+    <p>Es un <strong>informe de evaluación de accesibilidad</strong> de un sistema existente, elaborado en equipo.</p>
+
+    <h4>Qué debe contener, como mínimo</h4>
+    <ul>
+      <li><strong>Alcance:</strong> sistema evaluado, URL, tarea y muestra de páginas (del Reto 1).</li>
+      <li><strong>Método:</strong> qué herramientas usasteis y qué comprobasteis a mano.</li>
+      <li><strong>Hallazgos:</strong> cada barrera con su criterio WCAG, su nivel (A/AA) y a quién afecta.</li>
+      <li><strong>Priorización:</strong> qué problemas son graves (impiden el uso) y cuáles menores.</li>
+      <li><strong>Recomendaciones:</strong> cómo se corregiría cada hallazgo importante.</li>
+    </ul>
+    <p>Es un documento corto pero técnico: cada afirmación va respaldada por un criterio y una evidencia (captura, descripción del paso que falla).</p>
+  </section>
+
+  <section id="estructura" class="sec--c" aria-labelledby="estructura-h">
+    <h3 id="estructura-h"><span class="num" aria-hidden="true">3.2</span>Cómo estructurar el informe</h3>
+
+    <p>Una tabla de hallazgos hace el informe legible y comparable. Esta es una plantilla mínima que podéis adoptar.</p>
+
+    <table class="data">
+      <caption>Plantilla de tabla de hallazgos para el informe de accesibilidad. Una fila por barrera detectada.</caption>
+      <thead>
+        <tr><th scope="col">Página</th><th scope="col">Barrera observada</th><th scope="col">Criterio WCAG</th><th scope="col">Nivel</th><th scope="col">Gravedad</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Formulario</th><td>Campos sin etiqueta asociada</td><td>3.3.2</td><td>A</td><td>Alta</td></tr>
+        <tr><th scope="row">Inicio</th><td>Texto gris sobre blanco (3,1:1)</td><td>1.4.3</td><td>AA</td><td>Media</td></tr>
+        <tr><th scope="row">Listado</th><td>Filtro no accesible con teclado</td><td>2.1.1</td><td>A</td><td>Alta</td></tr>
+      </tbody>
+    </table>
+
+    <p>Acompañad la tabla de una breve conclusión: «el sistema <strong>no</strong> alcanza el nivel AA por los criterios X, Y, Z», y una lista de recomendaciones priorizadas.</p>
+    <p>Documentar bien es competencia evaluable (<strong>CB04</strong>): un buen informe sirve tanto a un técnico como a un responsable no especializado.</p>
+
+    <div class="box curio">
+      <span class="label">Apoyo de la WAI</span>
+      <p>La WAI ofrece la <strong>WCAG-EM Report Tool</strong>, que ayuda a organizar y redactar el informe siguiendo los cinco pasos de la metodología. Recordad: ayuda a <strong>documentar</strong>, no realiza la comprobación por vosotros.</p>
+    </div>
+  </section>
+
+  <section id="liston" class="sec--c" aria-labelledby="liston-h">
+    <h3 id="liston-h"><span class="num" aria-hidden="true">3.3</span>Esta evaluación fija el listón de tu proyecto</h3>
+
+    <p>Evaluar un sistema ajeno tiene un objetivo que va más allá de la nota de hoy: <strong>calibrar el listón</strong> que tu propio proyecto deberá superar.</p>
+    <p>Al ver cuántas cosas fallan en webs reales, entiendes por qué el plan docente exige el <strong>nivel AA como mínimo</strong>.</p>
+
+    <h4>El mismo umbral, ahora aplicado a ti</h4>
+    <ul>
+      <li>Lo que hoy detectas como barrera en otro sistema, mañana es un <strong>requisito</strong> que tu proyecto debe cumplir.</li>
+      <li>La lista de criterios que más se incumplen es tu <strong>lista de control</strong> para no repetir esos errores.</li>
+      <li>El método (alcance, herramientas, comprobación manual, informe) es el que aplicarás a tu prototipo en la <strong>Actividad D</strong>.</li>
+    </ul>
+    <p>Recuerda el mínimo no negociable del proyecto: si el prototipo no supera una revisión conforme a los criterios AA, no se superan los mínimos del bloque.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Hoy evalúas el trabajo de otros; en la Actividad D evaluarás el tuyo con el mismo rasero. Aprender a detectar barreras es aprender a <strong>no construirlas</strong>.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>El hilo hacia las actividades B y D</h3>
+
+    <p>Esta sesión no es una isla: es el primer eslabón de la accesibilidad en tu proyecto, que recorrerá todo el curso.</p>
+
+    <ul class="cycle">
+      <li><b>Ahora (Tema 1)</b>Aprendes a <strong>detectar</strong> barreras evaluando un sistema existente. Resultado: el informe de hoy.</li>
+      <li><b>Actividad B · Requisitos</b>Conviertes ese conocimiento en <strong>requisitos de accesibilidad</strong> de tu proyecto: el compromiso explícito con WCAG AA.</li>
+      <li><b>Actividad C · Diseño</b>Diseñas el prototipo <strong>teniendo en cuenta</strong> esos criterios desde el principio (contraste, foco, etiquetas, estructura).</li>
+      <li><b>Actividad D · Evaluación</b>Vuelves a evaluar, ahora <strong>tu propio prototipo</strong>, con el método que practicas hoy, e incluyes la revisión AA en el informe final.</li>
+    </ul>
+
+    <p>Así, la evaluación de accesibilidad deja de ser un ejercicio aislado y se convierte en una competencia que atraviesa el proyecto entero.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Este es exactamente el ciclo del Diseño Centrado en lo Humano (ISO 9241-210): se evalúa, se descubren barreras, se vuelve a requisitos y diseño, y se reevalúa. La accesibilidad no se «añade al final»; se planifica, se especifica, se diseña y se comprueba.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Contra qué versión y nivel de las WCAG evaluamos en esta asignatura?</summary>
+      <p>Contra las WCAG vigentes (2.2, retrocompatibles con 2.1 y 2.0) y, sobre todo, contra el <strong>nivel AA</strong>: el estándar profesional y legal, y el mínimo que tu proyecto debe superar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué no basta con una herramienta automática para certificar accesibilidad?</summary>
+      <p>Porque solo detectan entre el 30 y el 55 % de los problemas. Comprueban si existe un <code>alt</code> o un <code>label</code>, pero no si son correctos o tienen sentido. Hace falta revisión manual y, a ser posible, usuarios reales.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué tres comprobaciones manuales son las más reveladoras?</summary>
+      <p>Navegar solo con teclado (2.1.1), medir el contraste de los textos dudosos (1.4.3) y ampliar la página al 200 % (1.4.4). La de teclado suele descubrir las barreras más graves.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué encarna cada principio POUR durante una evaluación?</summary>
+      <p>Perceptible: «¿lo capto?»; Operable: «¿lo manejo?»; Comprensible: «¿lo entiendo?»; Robusto: «¿lo lee mi tecnología de apoyo?». Si alguna respuesta es «no» para algún grupo, hay barrera.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo conecta esta evaluación con tu proyecto?</summary>
+      <p>El método de hoy (alcance, herramientas, comprobación manual, informe) es el que aplicarás a tu prototipo en la Actividad D. Además, fija el listón AA que tu proyecto deberá cumplir desde la Actividad B.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>WCAG</dt>
+      <dd>Pautas de Accesibilidad para el Contenido Web del W3C-WAI. Versión vigente: 2.2 (2023). Organizan la accesibilidad en principios, pautas y criterios.</dd>
+      <dt>POUR</dt>
+      <dd>Los cuatro principios de las WCAG: Perceptible, Operable, Comprensible y Robusto.</dd>
+      <dt>Niveles A / AA / AAA</dt>
+      <dd>Grados de exigencia: A (mínimo), AA (estándar legal y profesional) y AAA (excelencia, no exigible para todo).</dd>
+      <dt>Revisión rápida (Easy Checks)</dt>
+      <dd>Comprobaciones sencillas de la WAI que cualquiera puede hacer para una primera valoración; es orientativa, no definitiva.</dd>
+      <dt>Herramienta automática</dt>
+      <dd>Programa que escanea una página y señala parte de los fallos (WAVE, axe, Lighthouse, TAW). Detecta solo lo automatizable.</dd>
+      <dt>WCAG-EM</dt>
+      <dd>Metodología de la WAI para evaluar la conformidad de un sitio en cinco pasos: alcance, exploración, muestra, evaluación e informe.</dd>
+      <dt>Lector de pantalla</dt>
+      <dd>Tecnología de apoyo que convierte el contenido en voz o braille (NVDA, VoiceOver, TalkBack).</dd>
+      <dt>Contraste</dt>
+      <dd>Relación de luminancia entre texto y fondo; el criterio AA exige al menos 4,5:1 (3:1 para texto grande).</dd>
+      <dt>EN 301 549</dt>
+      <dd>Norma técnica europea que fija los requisitos de accesibilidad TIC; el puente entre la ley y las WCAG.</dd>
+      <dt>Declaración de Accesibilidad</dt>
+      <dd>Documento (RD 1112/2018) que informa del nivel de conformidad de una web pública, sus carencias y el canal de reclamación.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Evaluar accesibilidad es contrastar un sistema contra los <strong>criterios comprobables</strong> de las WCAG, no dar una opinión de gusto.</li>
+        <li>Organiza la evaluación con <strong>POUR</strong>: ¿lo capto, lo manejo, lo entiendo, lo lee mi tecnología de apoyo?</li>
+        <li>El listón es el <strong>nivel AA</strong>: estándar legal y profesional, y el mínimo de tu proyecto.</li>
+        <li>Hay <strong>tres niveles de rigor</strong>: revisión rápida (Easy Checks), herramientas automáticas (WAVE, axe, Lighthouse) y la metodología completa WCAG-EM.</li>
+        <li>Ninguna herramienta automática basta: solo ven el <strong>30–55 %</strong> de los problemas. La comprobación manual y el lector de pantalla son imprescindibles.</li>
+        <li>La accesibilidad es <strong>obligación legal</strong> (EN 301 549, RD 1112/2018, Ley 11/2023) y afecta a millones de personas.</li>
+        <li>El entregable es un <strong>informe técnico</strong> con alcance, método, hallazgos por criterio, priorización y recomendaciones.</li>
+        <li>Lo que hoy detectas en otros se convierte en <strong>requisito propio</strong> (Actividad B) y en <strong>autoevaluación</strong> de tu prototipo (Actividad D).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Métodos de evaluación dentro del ciclo de UX.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Evaluación e inspección de interfaces.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Accesibilidad y diseño universal.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015. (Capítulo sobre accesibilidad y usabilidad.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Diversidad de usuarios.)</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="6">
+      <li>W3C-WAI. <em lang="en">Web Content Accessibility Guidelines (WCAG) 2.2</em>. Recomendación del W3C, 2023.</li>
+      <li>UNE-EN 301&nbsp;549. <em>Requisitos de accesibilidad para productos y servicios TIC</em> (remite a las WCAG nivel AA).</li>
+      <li>Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones del sector público.</li>
+      <li>Directiva (UE) 2019/882 (Acta Europea de Accesibilidad), traspuesta por la Ley 11/2023.</li>
+    </ol>
+    <p>Herramientas y recursos en línea (formato APA 7):</p>
+    <ol class="refs" start="10">
+      <li>Asociación Interacción Persona-Ordenador (AIPO). (s.&nbsp;f.). <em>AIPO</em>. <a href="https://aipo.es/">https://aipo.es/</a></li>
+      <li>de Vries, H., Hulscher, J., y Faulkner, S. (Eds.). (2026, 23 de julio). <em lang="en">WCAG Evaluation Methodology (WCAG-EM) 2.0</em> (W3C Group Note). World Wide Web Consortium. <a href="https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/">https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/</a></li>
+      <li>Deque Systems, Inc. (s.&nbsp;f.). <em lang="en">axe DevTools</em>. <a href="https://www.deque.com/axe/devtools/">https://www.deque.com/axe/devtools/</a></li>
+      <li>Nielsen Norman Group. (s.&nbsp;f.). <em lang="en">Nielsen Norman Group: Evidence-based user experience research, training, and consulting</em>. <a href="https://www.nngroup.com/">https://www.nngroup.com/</a></li>
+      <li>NV Access. (s.&nbsp;f.). <em lang="en">About NVDA</em>. <a href="https://www.nvaccess.org/about-nvda/">https://www.nvaccess.org/about-nvda/</a></li>
+      <li>WebAIM. (s.&nbsp;f.). <em lang="en">WAVE Web Accessibility Evaluation Tools</em>. Utah State University. <a href="https://wave.webaim.org/">https://wave.webaim.org/</a></li>
+      <li>World Wide Web Consortium. Web Accessibility Initiative. (2024, 21 de marzo). <em lang="en">Easy Checks – A first review of web accessibility</em>. <a href="https://www.w3.org/WAI/test-evaluate/easy-checks/">https://www.w3.org/WAI/test-evaluate/easy-checks/</a></li>
+      <li>World Wide Web Consortium. Web Accessibility Initiative. (2026, 11 de agosto). <em lang="en">WCAG-EM Report Tool</em> (versión 4.1.0) [Software]. <a href="https://www.w3.org/WAI/eval/report-tool/">https://www.w3.org/WAI/eval/report-tool/</a></li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 01 de laboratorio: <em>Evaluación de accesibilidad de un sistema existente (WCAG nivel AA)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

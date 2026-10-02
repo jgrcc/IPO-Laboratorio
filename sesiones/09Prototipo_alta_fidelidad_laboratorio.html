@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 09 de laboratorio: prototipo de alta fidelidad y cierre de la Actividad C. Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 09 · Prototipo de alta fidelidad · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 09 · Material de apoyo · Cierre de la Actividad C</p>
+    <h1>Prototipo de alta fidelidad
+      <span class="sub">Llevar el diseño a una maqueta interactiva casi real, accesible y lista para evaluar</span>
+    </h1>
+    <ul class="meta-grid" role="list">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>09 · Alta fidelidad (cierre Actividad C)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CG03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: cierre de la Actividad C</a></li>
+          <li class="lvl2"><a href="#alta">Qué es la alta fidelidad y qué responde</a></li>
+          <li class="lvl2"><a href="#cuando">Cuándo subir a alta (y la trampa del pulido)</a></li>
+          <li class="lvl2"><a href="#visual">El diseño visual al servicio de la jerarquía</a></li>
+          <li class="lvl2"><a href="#interactividad">Estados y realimentación: la maqueta que responde</a></li>
+          <li class="lvl2"><a href="#accesible">Accesibilidad real antes de evaluar</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Del wireframe a la alta fidelidad</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Diseño visual accesible</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Diseñad los estados y la realimentación</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Enlazad la maqueta interactiva</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Autocomprobación pre-evaluación</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: se cierra la Actividad C</a>
+        <ol>
+          <li class="lvl2"><a href="#cierre">Los tres niveles de fidelidad, completos</a></li>
+          <li class="lvl2"><a href="#entregable">El entregable completo de la Actividad C</a></li>
+          <li class="lvl2"><a href="#listo">El prototipo listo para evaluar</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia el Tema 4 (evaluación)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>En la Sesión 08 validasteis idea, flujo y estructura en papel y wireframe. Hoy subís al último nivel: la <strong>alta fidelidad</strong>.</p>
+    <p>El resultado de hoy es la <strong>maqueta interactiva</strong> que llevaréis al test del Tema 4. Con ella se cierra la Actividad C.</p>
+    <p>Léela antes del laboratorio y traed los wireframes de la Sesión 08, la tabla de metas de la Actividad B y la lista de criterios WCAG AA.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Subir a alta fidelidad <strong>solo está justificado porque</strong> la baja y la media ya funcionan. Hoy no se rediseña el flujo: se le da forma, estilo, interactividad y se comprueba que es accesible.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>La <strong>herramienta de maquetado</strong>, el <strong>alcance</strong> de la alta fidelidad y el <strong>formato de entrega</strong> de la Actividad C se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Convertido los wireframes en una <strong>maqueta de alta fidelidad</strong> con estilo visual.</li>
+      <li>Aplicado un <strong>diseño visual accesible</strong> (contraste real, no solo color, foco visible).</li>
+      <li>Diseñado los <strong>estados</strong> y la <strong>realimentación</strong> de la interacción.</li>
+      <li>Enlazado las pantallas en una <strong>maqueta interactiva</strong> navegable.</li>
+      <li>Pasado una <strong>autocomprobación</strong> contra requisitos y WCAG AA antes de evaluar.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · interfaces usables y accesibles</span>
+        <span class="pill">CG03 · calidad y accesibilidad</span>
+        <span class="pill">CB04 · comunicar el diseño</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, materializando una solución accesible y usable.</li>
+        <li><strong>De método:</strong> verifica el diseño contra requisitos y criterios de accesibilidad antes de la evaluación.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es la alta fidelidad, cuándo subir a ella, el diseño visual al servicio de la jerarquía, los estados y la realimentación, y la accesibilidad real.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: cierre de la Actividad C</h3>
+
+    <p>El prototipo se construye por niveles. Validados papel y wireframe, llega el último: la <strong>alta fidelidad</strong>, que cierra la Actividad C.</p>
+    <p>Es el prototipo que se parece al producto real y el que pondréis delante de usuarios en la evaluación.</p>
+
+    <h4>Qué falta para cerrar la Actividad C</h4>
+    <ul>
+      <li>Dar <strong>estilo visual</strong> a los wireframes (color, tipografía, espacio).</li>
+      <li>Diseñar los <strong>estados</strong> y la <strong>realimentación</strong> de cada interacción.</li>
+      <li>Enlazar todo en una <strong>maqueta interactiva</strong> navegable.</li>
+      <li>Comprobar que cumple <strong>requisitos y WCAG AA</strong> antes de evaluar.</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La alta fidelidad cierra la Actividad C: convierte el wireframe validado en una <strong>maqueta interactiva, pulida y accesible</strong>, lista para el test del Tema 4. No se rediseña el flujo: se le da forma.</p>
+    </div>
+  </section>
+
+  <section id="alta" class="sec--v" aria-labelledby="alta-h">
+    <h3 id="alta-h"><span class="num" aria-hidden="true">1.2</span>Qué es la alta fidelidad y qué responde</h3>
+
+    <p>Un prototipo de <strong>alta fidelidad</strong> es una <strong>maqueta interactiva</strong> casi como el producto: con estilo visual, contenido realista y pantallas enlazadas que simulan la interacción <strong>sin código de producción</strong>.</p>
+    <p>Responde a una pregunta distinta de la del papel o el wireframe: ya no «¿el flujo tiene sentido?», sino «<strong>¿los detalles y la apariencia convencen?</strong>».</p>
+
+    <h4>Qué valida que los niveles anteriores no</h4>
+    <ul>
+      <li>El <strong>aspecto</strong> real: si el estilo comunica y agrada.</li>
+      <li>Los <strong>detalles</strong> de interacción: estados, transiciones, mensajes.</li>
+      <li>La <strong>accesibilidad real</strong>: contraste de los colores definitivos, foco, tamaño de los controles.</li>
+      <li>La <strong>experiencia completa</strong> en el dispositivo real, casi como será.</li>
+    </ul>
+
+    <p>Sigue siendo un prototipo: provisional y sin el código final. Pero es el más cercano al producto, y por eso el adecuado para el test.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La alta fidelidad responde a «¿convencen los detalles y la apariencia?». Es una <strong>maqueta interactiva</strong> que parece real pero no lo es: simula la interacción sin código de producción.</p>
+    </div>
+  </section>
+
+  <section id="cuando" class="sec--v" aria-labelledby="cuando-h">
+    <h3 id="cuando-h"><span class="num" aria-hidden="true">1.3</span>Cuándo subir a alta (y la trampa del pulido)</h3>
+
+    <p>La regla de oro de la fidelidad manda aquí más que nunca: se sube a alta <strong>solo cuando lo anterior funciona</strong>.</p>
+    <p>Llegar a esta sesión con el flujo validado en papel y la estructura en wireframe es lo que justifica invertir ahora en el detalle.</p>
+
+    <h4>Dos riesgos del pulido prematuro</h4>
+    <ul>
+      <li><strong>Coste:</strong> la alta fidelidad es cara y poco flexible. Rehacer un flujo aquí cuesta mucho más que en papel.</li>
+      <li><strong>Menos crítica:</strong> cuando algo «parece terminado», la gente critica menos y se fija en el color en vez del flujo. Por eso el flujo se valida <strong>antes</strong>, en baja fidelidad.</li>
+    </ul>
+
+    <p>El error caro es enamorarse del pulido: invertir horas en una pantalla preciosa cuyo flujo aún no se ha probado.</p>
+    <p>Si en esta sesión descubrís un problema de flujo, volved a baja fidelidad para resolverlo: es más barato que parchearlo en la maqueta.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Muchos equipos noveles empiezan por la alta fidelidad porque es lo más vistoso, y acaban defendiendo flujos malos solo porque «ya están bonitos». La disciplina de subir de fidelidad por pasos evita justamente ese apego.</p>
+    </div>
+  </section>
+
+  <section id="visual" class="sec--v" aria-labelledby="visual-h">
+    <h3 id="visual-h"><span class="num" aria-hidden="true">1.4</span>El diseño visual al servicio de la jerarquía</h3>
+
+    <p>En alta fidelidad por fin entran color, tipografía y espacio. Pero no como adorno: como herramientas para reforzar la <strong>jerarquía visual</strong> que diseñasteis en la Sesión 07.</p>
+
+    <ul>
+      <li><strong>Color:</strong> destaca lo importante y agrupa lo relacionado, sin ser el único portador de información.</li>
+      <li><strong>Tipografía:</strong> tamaños y pesos que marcan qué se lee primero, segundo, tercero.</li>
+      <li><strong>Espacio:</strong> el aire entre elementos agrupa (proximidad, Gestalt) y reduce la carga cognitiva.</li>
+    </ul>
+
+    <p>La pregunta de control sigue siendo la misma: al entrecerrar los ojos, ¿destaca lo que debe destacar?</p>
+    <p>El estilo visual está al servicio de la persona, no del lucimiento del equipo: si una decisión bonita estorba a la jerarquía, sobra.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El diseño visual de la alta fidelidad <strong>refuerza la jerarquía</strong>, no la sustituye. Color, tipografía y espacio sirven para guiar la mirada; lo que no ayuda a la persona, estorba.</p>
+    </div>
+  </section>
+
+  <section id="interactividad" class="sec--v" aria-labelledby="interactividad-h">
+    <h3 id="interactividad-h"><span class="num" aria-hidden="true">1.5</span>Estados y realimentación: la maqueta que responde</h3>
+
+    <p>Lo que distingue una maqueta de alta fidelidad de un dibujo bonito es que <strong>responde</strong>. Y responder bien es cerrar el <strong>abismo de evaluación</strong> de Norman.</p>
+
+    <h4>Diseñar los estados, no solo la pantalla «feliz»</h4>
+    <p>Cada pantalla tiene más de un estado, y el novel solo dibuja el ideal. Una maqueta seria contempla:</p>
+    <ul>
+      <li><strong>Vacío:</strong> qué se ve cuando aún no hay datos.</li>
+      <li><strong>Cargando:</strong> qué indica que el sistema está trabajando (recuerda los tiempos de respuesta).</li>
+      <li><strong>Error:</strong> qué mensaje, claro y útil, aparece cuando algo falla.</li>
+      <li><strong>Éxito:</strong> qué confirma que la acción se completó.</li>
+    </ul>
+
+    <p>La realimentación es lo que evita que la persona se quede con la duda de «¿ha pasado algo?». Cada acción importante debe tener una respuesta visible.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una maqueta de alta fidelidad diseña <strong>todos los estados</strong> (vacío, cargando, error, éxito), no solo el ideal. La realimentación clara cierra el abismo de evaluación: la persona siempre sabe qué pasó.</p>
+    </div>
+  </section>
+
+  <section id="accesible" class="sec--v" aria-labelledby="accesible-h">
+    <h3 id="accesible-h"><span class="num" aria-hidden="true">1.6</span>Accesibilidad real antes de evaluar</h3>
+
+    <p>En baja y media fidelidad la accesibilidad era una intención; en alta, con los colores y los controles definitivos, ya se puede <strong>comprobar de verdad</strong>.</p>
+    <p>Es el momento de verificar las metas de accesibilidad de la Actividad B con el método de la Sesión 01.</p>
+
+    <ul>
+      <li><strong>Contraste (1.4.3):</strong> medid los colores reales; deben alcanzar el mínimo AA.</li>
+      <li><strong>No solo color (1.4.1):</strong> los estados (error, éxito) no pueden distinguirse únicamente por el color.</li>
+      <li><strong>Foco visible (2.4.7):</strong> al navegar con teclado, debe verse siempre dónde está el foco.</li>
+      <li><strong>Objetivos táctiles (Fitts):</strong> los controles, lo bastante grandes y separados para el dedo.</li>
+    </ul>
+
+    <p>Hacerlo <strong>ahora</strong>, sobre la maqueta, es más barato que descubrir las barreras en el test de la Actividad D, y evita llegar a la evaluación con un suspenso anunciado.</p>
+    <p>Recordad el mínimo del proyecto: si el prototipo no supera la revisión AA, no se superan los mínimos del bloque.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Comprobar la accesibilidad sobre el prototipo de alta fidelidad, antes de programar, es práctica profesional: corregir un contraste o un foco invisible en la maqueta cuesta minutos; hacerlo en producción, con usuarios afectados, cuesta mucho más.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para convertir los wireframes en una maqueta interactiva accesible y dejarla lista para el test del Tema 4.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Del wireframe a la alta fidelidad</h3>
+
+    <p>Partid de los wireframes validados y aplicadles estilo visual, sin tocar el flujo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Dar forma, no rediseñar</span>
+      <p>Convertid las pantallas clave en <strong>alta fidelidad</strong>: añadid color, tipografía, contenido realista e imágenes. Respetad la <strong>estructura y jerarquía</strong> validadas; si sentís la tentación de cambiar el flujo, paradlo y volved a baja fidelidad.</p>
+    </div>
+
+    <p>Para no perder el rumbo:</p>
+    <ul>
+      <li>Usad <strong>contenido realista</strong>, no «texto de relleno»: revela problemas que el relleno oculta.</li>
+      <li>Mantened una <strong>coherencia</strong> visual entre pantallas (mismos estilos, mismos patrones).</li>
+      <li>Si aparece un problema de flujo, es un hallazgo: resolvedlo barato, no lo maquilléis.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Diseño visual accesible</h3>
+
+    <p>Que el estilo refuerce la jerarquía y, a la vez, sea accesible para todo el mundo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Estilo con contraste</span>
+      <p>Definid la paleta y la tipografía comprobando que <strong>todo el texto cumple el contraste AA</strong> y que la información <strong>no depende solo del color</strong>. Verificad que, al entrecerrar los ojos, sigue destacando lo importante.</p>
+    </div>
+
+    <p>Comprobaciones mientras dais estilo:</p>
+    <ul>
+      <li>Medid el <strong>contraste</strong> de cada combinación texto/fondo (mínimo 4,5:1; 3:1 si es grande).</li>
+      <li>Añadid <strong>texto o icono</strong> a lo que comuniquéis por color (errores, estados).</li>
+      <li>Elegid tipografías <strong>legibles</strong> y tamaños suficientes.</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Diseñad los estados y la realimentación</h3>
+
+    <p>No os quedéis en la pantalla «feliz». Diseñad qué ve la persona cuando las cosas no son ideales.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Más allá del caso ideal</span>
+      <p>Para la tarea clave, diseñad los estados <strong>vacío, cargando, error y éxito</strong>. Aseguraos de que cada acción importante tiene <strong>realimentación visible</strong> que confirme qué ha pasado.</p>
+    </div>
+
+    <p>Preguntas guía para cada paso:</p>
+    <ul>
+      <li>¿Qué ve la persona <strong>antes</strong> de tener datos (estado vacío)?</li>
+      <li>¿Cómo sabe que el sistema <strong>está trabajando</strong> (cargando)?</li>
+      <li>Si algo falla, ¿el <strong>mensaje de error</strong> es claro y dice cómo seguir?</li>
+      <li>Al completar la tarea, ¿hay una <strong>confirmación</strong> inequívoca de éxito?</li>
+    </ul>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Enlazad la maqueta interactiva</h3>
+
+    <p>Una maqueta de alta fidelidad se navega. Enlazad las pantallas para poder recorrer la tarea entera.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Que se pueda recorrer</span>
+      <p>Enlazad las pantallas en una <strong>maqueta interactiva</strong> que permita completar la tarea clave de principio a fin, sin que un facilitador tenga que explicar. Probadla dentro del equipo antes de darla por lista.</p>
+    </div>
+
+    <p>Para que sirva en el test de la Actividad D:</p>
+    <ul>
+      <li>El <strong>camino feliz</strong> debe poder completarse pulsando, sin ayuda externa.</li>
+      <li>Conviene enlazar también algún <strong>error</strong> previsible, para poder observarlo.</li>
+      <li>No hace falta que <em>todo</em> funcione: basta con la <strong>tarea clave</strong> (prototipo vertical).</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid pantallas y enlaces y montadlo en la herramienta común.</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Autocomprobación pre-evaluación</h3>
+
+    <p>Antes de llevar la maqueta al test, pasadle vosotros mismos una revisión. Evita llegar a la evaluación con fallos evitables.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Lista de control</span>
+      <p>Comprobad que la maqueta <strong>cumple los requisitos de la Actividad B</strong>, <strong>pasa una revisión WCAG AA</strong> (con las herramientas de la Sesión 01) y permite <strong>completar la tarea en el móvil</strong>. Anotad lo que falte para corregirlo hoy.</p>
+    </div>
+
+    <p>Lista mínima antes de dar la Actividad C por cerrada:</p>
+    <ul>
+      <li>¿Se cumplen los <strong>requisitos funcionales</strong> de la tarea clave?</li>
+      <li>¿Pasa el <strong>contraste, el teclado y el foco</strong> (WCAG AA)?</li>
+      <li>¿Se completa la tarea <strong>en el móvil</strong>, con una mano?</li>
+      <li>¿Están diseñados los <strong>estados</strong> (vacío, error, éxito)?</li>
+    </ul>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>La alta fidelidad es donde el diseño se vuelve indistinguible, a ojos del usuario, de un producto: aquí se juega la usabilidad y la accesibilidad (CI17, CG03) que sabrás defender (CB04).</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes presentar una maqueta vistosa sin estados ni accesibilidad y confiar en que «ya se verá». Si lo haces, el test de la Actividad D lo destapará delante de usuarios reales.</p>
+    <p>Diseñar los estados, comprobar la accesibilidad y probar en móvil —antes de evaluar— es lo que separa una demo bonita de un prototipo que aguanta el contacto con personas reales.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una maqueta de alta fidelidad bien hecha no es la más bonita, sino la más <strong>completa</strong>: con estados, realimentación y accesibilidad comprobada. Es la que sobrevive a un test con usuarios.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: se cierra la Actividad C</h2>
+    <p class="lead">Cómo quedan los tres niveles de fidelidad, qué se entrega, por qué el prototipo ya está listo para evaluar y cómo enlaza con el Tema 4.</p>
+  </div>
+
+  <section id="cierre" class="sec--c" aria-labelledby="cierre-h">
+    <h3 id="cierre-h"><span class="num" aria-hidden="true">3.1</span>Los tres niveles de fidelidad, completos</h3>
+
+    <p>Con esta sesión se cierra la <strong>Actividad C</strong>, el tercer checkpoint obligatorio. El prototipo existe ya en sus tres niveles.</p>
+
+    <ul class="cycle" role="list">
+      <li><b>Baja (Sesión 08)</b>Papel: validó la idea y el flujo.</li>
+      <li><b>Media (Sesión 08)</b>Wireframe: validó la estructura y la navegación.</li>
+      <li><b>Alta (hoy)</b>Maqueta interactiva: estilo, estados, interactividad y accesibilidad.</li>
+    </ul>
+
+    <p>El valor está en la <strong>progresión</strong>: cada nivel resolvió sus dudas antes de pasar al siguiente.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>El entregable completo de la Actividad C</h3>
+
+    <p>El entregable reúne los tres niveles y, sobre todo, la evidencia de cómo se pasó de uno a otro.</p>
+
+    <div class="table-scroll">
+    <table class="data">
+      <caption>Contenido del entregable completo de la Actividad C.</caption>
+      <thead>
+        <tr><th scope="col">Nivel</th><th scope="col">Qué entregar</th><th scope="col">Qué demuestra</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Baja</th><td>Fotos del papel y notas de prueba</td><td>Exploración del flujo</td></tr>
+        <tr><th scope="row">Media</th><td>Wireframes enlazados</td><td>Estructura y navegación</td></tr>
+        <tr><th scope="row">Alta</th><td>Maqueta interactiva accesible</td><td>Solución casi real, lista para test</td></tr>
+        <tr><th scope="row">Iteración</th><td>Registro de problema → cambio</td><td>Proceso iterativo de DCH</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>Recordad: es un <strong>checkpoint obligatorio</strong>, se evalúa la <strong>iteración</strong> (no solo el resultado) y la <strong>accesibilidad AA</strong> es un mínimo irrenunciable.</p>
+  </section>
+
+  <section id="listo" class="sec--c" aria-labelledby="listo-h">
+    <h3 id="listo-h"><span class="num" aria-hidden="true">3.3</span>El prototipo listo para evaluar</h3>
+
+    <p>El prototipo de alta fidelidad no es el final: es lo que se pone a prueba. Y se prueba contra las metas que fijasteis en la Actividad B.</p>
+
+    <figure class="codefig">
+    <pre class="code"><code><span class="cm"># Meta de la Actividad B</span>
+Tasa de éxito "validar billete" <span class="kw">≥ 90 %</span>
+
+<span class="cm"># Prototipo de alta fidelidad (Actividad C)</span>
+Maqueta navegable de la tarea, accesible
+
+<span class="cm"># Test de la Actividad D</span>
+~5 usuarios completan la tarea en la maqueta
+→ medir % de éxito → comparar con ≥ 90 %</code></pre>
+    <figcaption>Del prototipo a la prueba de la Actividad D.</figcaption>
+    </figure>
+
+    <p>Por eso la autocomprobación de hoy es clave: llegar al test con la maqueta verificada hace que la evaluación mida el diseño, no fallos evitables.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El prototipo de alta fidelidad es el <strong>sujeto del test</strong> de la Actividad D. Cuanto mejor lo dejéis hoy (estados, accesibilidad, tarea completa), más útil será la evaluación que viene.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia el Tema 4 (evaluación)</h3>
+
+    <p>Cerrada la Actividad C, termina el Tema 3 y el diseño. El proyecto entra en su última fase: comprobar si el diseño funciona de verdad.</p>
+
+    <ul class="cycle" role="list">
+      <li><b>Actividad C (cerrada hoy)</b>Prototipos en tres niveles, con la maqueta de alta fidelidad lista.</li>
+      <li><b>Actividad D · Indagación e inspección</b>Métodos sin usuarios o con expertos: revisión heurística y de accesibilidad.</li>
+      <li><b>Actividad D · Test con usuarios</b>La maqueta se prueba con ~5 personas, midiendo contra las metas de la Actividad B.</li>
+      <li><b>Cierre del proyecto</b>Informe de evaluación y propuestas de mejora; se cierra el ciclo del DCH.</li>
+    </ul>
+
+    <p>La maqueta de hoy es el puente: el ciclo del DCH vuelve a girar, ahora para evaluar lo que habéis diseñado.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Llegar a la evaluación con un prototipo de alta fidelidad accesible y completo es exactamente el punto en que, en la industria, un equipo valida su diseño antes de comprometer el desarrollo. Habéis recorrido, a escala, el diseño completo de un producto centrado en las personas.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué pregunta responde la alta fidelidad que no respondían los niveles anteriores?</summary>
+      <p>Si los detalles y la apariencia convencen: aspecto real, estados, microinteracciones y accesibilidad de los colores y controles definitivos, en el dispositivo real.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué no conviene empezar por la alta fidelidad?</summary>
+      <p>Porque es cara y poco flexible, y porque cuando algo «parece terminado» la gente critica menos. El flujo se valida antes, barato, en baja fidelidad; se sube a alta solo cuando lo anterior funciona.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué estados hay que diseñar además de la pantalla «feliz»?</summary>
+      <p>Al menos vacío, cargando, error y éxito. La realimentación clara en cada uno cierra el abismo de evaluación: la persona siempre sabe qué ha pasado.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué se comprueba de accesibilidad en alta fidelidad?</summary>
+      <p>Lo que antes era intención: contraste de los colores reales (1.4.3), no depender solo del color (1.4.1), foco visible al navegar con teclado (2.4.7) y objetivos táctiles suficientes.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué hacer una autocomprobación antes del test de la Actividad D?</summary>
+      <p>Para que la evaluación mida el diseño y no fallos evitables. Llegar con la maqueta verificada contra requisitos y WCAG AA evita un suspenso anunciado y aprovecha mejor el test.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Alta fidelidad</dt>
+      <dd>Prototipo casi como el producto, con estilo visual y detalles. Responde si la apariencia y los detalles convencen. Caro y poco flexible.</dd>
+      <dt>Maqueta interactiva</dt>
+      <dd>Prototipo de alta fidelidad con pantallas enlazadas que simulan la interacción sin código de producción.</dd>
+      <dt>Estado de la interfaz</dt>
+      <dd>Situación en que puede encontrarse una pantalla: vacío, cargando, error, éxito. Una maqueta seria diseña todos, no solo el ideal.</dd>
+      <dt>Realimentación</dt>
+      <dd>Respuesta visible del sistema a una acción; cierra el abismo de evaluación de Norman al informar de qué ha pasado.</dd>
+      <dt>Jerarquía visual</dt>
+      <dd>Organización por importancia mediante tamaño, peso, color y espacio; el diseño visual de alta fidelidad la refuerza, no la sustituye.</dd>
+      <dt>Contraste (WCAG 1.4.3)</dt>
+      <dd>Relación de luminancia entre texto y fondo; mínimo AA de 4,5:1 (3:1 para texto grande).</dd>
+      <dt>Foco visible (WCAG 2.4.7)</dt>
+      <dd>Indicación clara de qué elemento tiene el foco al navegar con teclado.</dd>
+      <dt>Trampa del pulido</dt>
+      <dd>Riesgo de invertir en el detalle visual de un flujo aún no validado y de defenderlo solo porque «ya está bonito».</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>La <strong>alta fidelidad</strong> cierra la Actividad C: una maqueta interactiva casi real, lista para el test.</li>
+        <li>Responde a «¿convencen los detalles y la apariencia?»; se sube a ella <strong>solo cuando lo anterior funciona</strong>.</li>
+        <li>Cuidado con la <strong>trampa del pulido</strong>: es cara, poco flexible y atrae menos crítica del flujo.</li>
+        <li>El <strong>diseño visual</strong> (color, tipografía, espacio) refuerza la jerarquía; no es adorno.</li>
+        <li>Diseña <strong>todos los estados</strong> (vacío, cargando, error, éxito) y da <strong>realimentación</strong> visible.</li>
+        <li>Comprueba la <strong>accesibilidad real</strong> (contraste, no solo color, foco, objetivos táctiles): WCAG AA es un mínimo.</li>
+        <li>Pasa una <strong>autocomprobación</strong> contra requisitos y WCAG AA, y prueba en <strong>móvil</strong>, antes del test.</li>
+        <li>Se cierra la <strong>Actividad C</strong> con los tres niveles y la evidencia de iteración; el prototipo pasa a evaluarse en el Tema 4.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Prototipos de alta fidelidad e iteración.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Diseño visual y prototipos interactivos.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014.</li>
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Realimentación y abismo de evaluación.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="7">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (Actividad C).</li>
+      <li>W3C-WAI, <em>WCAG 2.2</em> (nivel AA: contraste, no solo color, foco visible); UNE-EN 301&nbsp;549.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="9">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (alta fidelidad, estados de interfaz, diseño visual). Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 09 de laboratorio: <em>Prototipo de alta fidelidad y cierre de la Actividad C</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

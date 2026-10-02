@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 05 de laboratorio: especificación de requisitos de usuario (inicio de la Actividad B). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 05 · Requisitos de usuario · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 05 · Material de apoyo · Inicio de la Actividad B</p>
+    <h1>Especificar los requisitos de usuario
+      <span class="sub">Convertir el contexto de uso en requisitos verificables: funcionales, de usabilidad y de accesibilidad</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>05 · Requisitos de usuario (Actividad B)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CG03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: arranca la Actividad B</a></li>
+          <li class="lvl2"><a href="#niveles">Necesidad, requisito y solución: tres niveles</a></li>
+          <li class="lvl2"><a href="#tipos">Tipos de requisitos: funcionales y no funcionales</a></li>
+          <li class="lvl2"><a href="#derivacion">De dónde salen: derivación y trazabilidad</a></li>
+          <li class="lvl2"><a href="#redaccion">Cómo se redacta un buen requisito</a></li>
+          <li class="lvl2"><a href="#gherkin">Del «Entonces» de Gherkin al criterio de aceptación</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · De la queja a la necesidad</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Escribid los requisitos funcionales</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Fijad metas de usabilidad medibles</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Copiad requisitos de accesibilidad de las WCAG</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Montad la tabla de trazabilidad</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: arranca la Actividad B</a>
+        <ol>
+          <li class="lvl2"><a href="#actividad">La especificación de requisitos como entrega</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega en la Actividad B</a></li>
+          <li class="lvl2"><a href="#vara">Los requisitos como vara de medir</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la Actividad C (soluciones de diseño)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Con la Actividad A cerrada, empieza la <strong>Actividad B</strong>: convertir todo lo que entendisteis del contexto en <strong>requisitos verificables</strong>.</p>
+    <p>Hoy no investigáis ni diseñáis: <strong>especificáis</strong>. Escribís qué debe cumplir el sistema, de forma que luego se pueda comprobar.</p>
+    <p>Léela antes del laboratorio y traed el entregable de la Actividad A: personas, escenarios, journey maps y, sobre todo, el HTA y los Gherkin de la Sesión 04.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión es la <strong>Actividad B del DCH</strong>: «especificar los requisitos de usuario». No se inventan: se <strong>derivan</strong> del contexto de uso de la Actividad A.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>número de requisitos exigidos</strong>, las <strong>metas de usabilidad</strong> concretas y el <strong>formato del entregable</strong> se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Distinguido <strong>necesidad, requisito y solución</strong> en casos reales.</li>
+      <li>Escrito <strong>requisitos funcionales</strong> derivados del análisis de tareas.</li>
+      <li>Fijado <strong>metas de usabilidad medibles</strong> (eficacia, eficiencia, satisfacción).</li>
+      <li>Especificado <strong>requisitos de accesibilidad</strong> tomando las WCAG AA como fuente.</li>
+      <li>Montado una <strong>tabla de trazabilidad</strong> que conecta cada requisito con el contexto.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · garantizar usabilidad y accesibilidad</span>
+        <span class="pill">CG03 · calidad del sistema</span>
+        <span class="pill">CB04 · comunicar con precisión</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, especificando requisitos de usabilidad y accesibilidad.</li>
+        <li><strong>De método:</strong> redacta requisitos verificables y trazables al contexto, base de la evaluación posterior.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es la Actividad B, la diferencia entre necesidad, requisito y solución, los tipos de requisitos, su derivación trazable y cómo se redacta un requisito verificable.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: arranca la Actividad B</h3>
+
+    <p>El proyecto es un proceso DCH con cuatro actividades. Cerrado el contexto de uso (A), llega la segunda: <strong>especificar los requisitos de usuario (B)</strong>.</p>
+    <p>Es la bisagra del proyecto: conecta el análisis (Tema 2) con el diseño (Tema 3).</p>
+
+    <h4>Qué hace la Actividad B</h4>
+    <ul>
+      <li><strong>Toma</strong> el contexto de uso documentado en la Actividad A.</li>
+      <li><strong>Lo convierte</strong> en una lista de lo que el sistema debe cumplir.</li>
+      <li><strong>Lo deja verificable</strong>, para poder comprobarlo en la evaluación (Actividad D).</li>
+    </ul>
+
+    <p>Sin esta actividad, el diseño no tendría contra qué medirse y la evaluación no sabría qué comprobar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La Actividad B es la <strong>bisagra</strong> A → C: transforma «entender a las personas» en «qué debe cumplir el sistema». Los requisitos que escribís hoy serán la vara de medir del resto del proyecto.</p>
+    </div>
+  </section>
+
+  <section id="niveles" class="sec--v" aria-labelledby="niveles-h">
+    <h3 id="niveles-h"><span class="num" aria-hidden="true">1.2</span>Necesidad, requisito y solución: tres niveles</h3>
+
+    <p>Tres palabras que se confunden y que aquí son niveles distintos. Separarlas es la mitad del trabajo de especificar.</p>
+    <ul>
+      <li><strong>Necesidad:</strong> lo que la persona quiere lograr o el problema que tiene. Es el punto de partida.</li>
+      <li><strong>Requisito:</strong> lo que el sistema debe cumplir para satisfacer esa necesidad, escrito de forma verificable.</li>
+      <li><strong>Solución:</strong> la forma concreta de cumplir el requisito. Esto ya es diseño (Actividad C) y <strong>no</strong> va en el requisito.</li>
+    </ul>
+
+    <h4>La regla de oro: el requisito dice «qué», no «cómo»</h4>
+    <p>El error más común del principiante es colar la solución dentro del requisito. «El sistema tendrá un menú desplegable azul» no es un requisito: es una decisión de diseño disfrazada.</p>
+    <p>Un buen requisito describe el <strong>resultado</strong> que la persona necesita y deja libertad al diseño para encontrar la mejor forma de lograrlo.</p>
+    <p>Mezclar el «qué» con el «cómo» cierra puertas antes de tiempo y, además, hace que el requisito no se pueda evaluar con limpieza.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Necesidad → Requisito → Solución son tres niveles. El requisito vive en el intermedio: expresa <strong>qué debe lograr</strong> el sistema de forma verificable, no <strong>cómo</strong> lo hará. El «cómo» es diseño.</p>
+    </div>
+  </section>
+
+  <section id="tipos" class="sec--v" aria-labelledby="tipos-h">
+    <h3 id="tipos-h"><span class="num" aria-hidden="true">1.3</span>Tipos de requisitos: funcionales y no funcionales</h3>
+
+    <p>No todos los requisitos hablan de lo mismo. Dos grandes familias y, dentro de la segunda, los dos tipos que más importan aquí.</p>
+
+    <ol class="pillars">
+      <li><b>Funcionales — qué hace el sistema.</b> Las funciones o capacidades que debe ofrecer: «debe permitir cancelar una reserva», «debe enviar un comprobante».</li>
+      <li><b>No funcionales — cómo se comporta.</b> Cualidades de cómo se prestan esas funciones: rendimiento, seguridad, fiabilidad y, sobre todo, <strong>usabilidad</strong> y <strong>accesibilidad</strong>.</li>
+    </ol>
+
+    <p>De los no funcionales, dos son el corazón del DCH y de tu proyecto:</p>
+    <ul>
+      <li><strong>De usabilidad:</strong> metas medibles de eficacia, eficiencia y satisfacción. Ej.: «el 90 % de los usuarios completa el alta sin ayuda al primer intento». Con <strong>métricas</strong>, no adjetivos.</li>
+      <li><strong>De accesibilidad:</strong> condiciones para que el mayor número de personas pueda usar el sistema. Fuente clara y exigible: las <strong>WCAG nivel AA</strong>. Ej.: «todo el texto cumple el contraste mínimo de WCAG 2.1 AA».</li>
+    </ul>
+
+    <p>Contraste claro: «que sea fácil de usar» <strong>no es un requisito</strong> (no se puede comprobar); «que un usuario nuevo complete la compra en menos de tres pasos» <strong>sí</strong> lo es.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>En la familia ISO 9241, la usabilidad es eficacia, eficiencia y satisfacción <em>en un contexto de uso especificado</em>. Por eso un requisito de usabilidad casi se escribe solo a partir del contexto de la Actividad A: cada componente se vuelve una meta medible.</p>
+    </div>
+  </section>
+
+  <section id="derivacion" class="sec--v" aria-labelledby="derivacion-h">
+    <h3 id="derivacion-h"><span class="num" aria-hidden="true">1.4</span>De dónde salen: derivación y trazabilidad</h3>
+
+    <p>Un requisito no se inventa: se <strong>deriva</strong> del contexto de uso de la Actividad A. Esa cadena es lo que da rigor a la Actividad B.</p>
+
+    <ul class="cycle">
+      <li><b>Contexto de uso (Actividad A)</b>Usuarios, tareas, recursos y entorno: el material de partida.</li>
+      <li><b>Necesidad</b>Qué quiere lograr la persona y qué se lo impide.</li>
+      <li><b>Requisito</b>Enunciado concreto y verificable de lo que el sistema debe cumplir.</li>
+      <li><b>Criterio de evaluación (Actividad D)</b>Con qué se comprobará el sistema más adelante.</li>
+    </ul>
+
+    <p>La <strong>trazabilidad</strong> es que cada requisito pueda rastrearse hasta un dato real del contexto. Es lo que demuestra que no se lo inventó el equipo.</p>
+    <p>Si te preguntan «¿de dónde sale este requisito?», la respuesta debe estar en tu Actividad A. Requisitos sin origen son una bandera roja en la evaluación.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La cadena es <strong>contexto → necesidad → requisito → criterio de evaluación</strong>. Cada requisito trazable a un dato de la Actividad A demuestra rigor; un requisito huérfano delata que se improvisó.</p>
+    </div>
+  </section>
+
+  <section id="redaccion" class="sec--v" aria-labelledby="redaccion-h">
+    <h3 id="redaccion-h"><span class="num" aria-hidden="true">1.5</span>Cómo se redacta un buen requisito</h3>
+
+    <p>Un requisito bien escrito cumple cuatro cualidades. Si falla una, no sirve.</p>
+    <ul>
+      <li><strong>Verificable:</strong> se puede comprobar objetivamente si se cumple o no.</li>
+      <li><strong>No ambiguo:</strong> significa lo mismo para cualquiera que lo lea.</li>
+      <li><strong>Necesario (trazable):</strong> responde a una necesidad real del contexto.</li>
+      <li><strong>Alcanzable:</strong> es realista con los recursos del proyecto.</li>
+    </ul>
+
+    <h4>La cura de los adjetivos vagos: una métrica</h4>
+    <p>Cada adjetivo vago («rápido», «fácil», «intuitivo») debe sustituirse por una <strong>métrica</strong>. Comparad el mismo requisito sobre la app de transporte:</p>
+    <pre class="code" aria-label="Requisito mal y bien redactado"><code><span class="cm"># Requisito MAL (no verificable)</span>
+La app debe ser rápida y fácil de usar.
+
+<span class="cm"># Requisito BIEN (verificable y trazable)</span>
+<span class="kw">El sistema debe permitir</span> a un usuario nuevo
+comprar y validar un billete <span class="kw">en menos de 30 s</span>,
+operable <span class="kw">con una sola mano</span>.</code></pre>
+
+    <p>La plantilla de partida que conviene memorizar: «<strong>El sistema debe permitir a [usuario] [tarea] [en condiciones medibles]</strong>».</p>
+    <p>Fíjate en el verbo: un requisito se redacta con «<strong>debe</strong>». Si tu frase dice «sería bonito que…», todavía no es un requisito.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un buen requisito es <strong>verificable, no ambiguo, necesario y alcanzable</strong>. La técnica práctica es cambiar cada adjetivo por una métrica y usar el verbo «debe». Si no se puede comprobar, no es un requisito.</p>
+    </div>
+  </section>
+
+  <section id="gherkin" class="sec--v" aria-labelledby="gherkin-h">
+    <h3 id="gherkin-h"><span class="num" aria-hidden="true">1.6</span>Del «Entonces» de Gherkin al criterio de aceptación</h3>
+
+    <p>Buena noticia: parte del trabajo de hoy ya lo hicisteis en la Sesión 04. Cada <strong>Entonces</strong> de un escenario Gherkin es, casi tal cual, un <strong>criterio de aceptación</strong>.</p>
+    <p>Y un criterio de aceptación es la forma comprobable de un requisito.</p>
+
+    <pre class="code" aria-label="De Gherkin a requisito"><code><span class="cm"># Del Gherkin de la Sesión 04…</span>
+<span class="kw">Entonces</span> el sistema muestra el estado "Validado"
+<span class="kw">Y</span> descuenta un viaje del saldo
+
+<span class="cm"># …al requisito funcional de la Actividad B</span>
+<span class="kw">El sistema debe</span> confirmar la validación con un
+estado visible "Validado" y descontar un viaje del saldo.</code></pre>
+
+    <p>Así, el análisis de tareas no solo cerró la Actividad A: dejó <strong>medio escritos</strong> los requisitos de la Actividad B.</p>
+    <p>La cadena completa que recorréis es: <strong>escenario → HTA → Gherkin → requisito → criterio de evaluación</strong>.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>En la industria, los criterios de aceptación escritos en Gherkin acompañan a cada historia de usuario y se convierten en pruebas automatizadas. Lo que aquí enlazáis a mano —comportamiento verificable → requisito— es el flujo real de un equipo ágil.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para convertir el contexto de la Actividad A en una especificación de requisitos: de la queja a la necesidad, y de ahí a requisitos funcionales, de usabilidad, de accesibilidad y trazables.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · De la queja a la necesidad</h3>
+
+    <p>Antes de escribir requisitos, repasad qué necesidades reveló vuestra investigación.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Lista de necesidades</span>
+      <p>Recuperad el journey map y el HTA de la Actividad A. Extraed una lista de <strong>necesidades</strong> de la persona primaria (qué quiere lograr y qué se lo impide), una por cada punto de dolor detectado.</p>
+    </div>
+
+    <p>Recordad la distinción de niveles al hacerlo:</p>
+    <ul>
+      <li>Una <strong>necesidad</strong> describe lo que la persona quiere, no una función.</li>
+      <li>Cada <strong>punto de dolor</strong> del journey map suele esconder una necesidad.</li>
+      <li>Aún <strong>no</strong> escribís soluciones ni pantallas: solo necesidades.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Escribid los requisitos funcionales</h3>
+
+    <p>Pasad de las necesidades (y de las operaciones del HTA) a lo que el sistema debe permitir.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Qué hace el sistema</span>
+      <p>Escribid los <strong>requisitos funcionales</strong> con la plantilla «El sistema debe permitir a [usuario] [tarea]». Apoyaos en las operaciones del HTA y en los «Entonces» de vuestros Gherkin.</p>
+    </div>
+
+    <p>Comprobaciones de cada requisito funcional:</p>
+    <ul>
+      <li>¿Describe <strong>qué</strong> hace el sistema, no <strong>cómo</strong> (sin pantallas ni botones)?</li>
+      <li>¿Usa el verbo <strong>«debe»</strong>?</li>
+      <li>¿Se puede <strong>rastrear</strong> a una tarea o necesidad de la Actividad A?</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Fijad metas de usabilidad medibles</h3>
+
+    <p>Ahora lo más exigente: convertir «que sea fácil» en números que se puedan comprobar.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Métricas, no adjetivos</span>
+      <p>Escribid 2–3 <strong>metas de usabilidad</strong> de la tarea clave, con métricas de <strong>eficacia</strong> (¿lo logran?), <strong>eficiencia</strong> (¿en cuánto tiempo/pasos?) y <strong>satisfacción</strong> (¿cómo lo valoran?).</p>
+    </div>
+
+    <p>Plantillas por pilar (rellenad los valores con vuestro contexto):</p>
+    <ul>
+      <li><strong>Eficacia:</strong> «el __ % de los usuarios completa [tarea] al primer intento».</li>
+      <li><strong>Eficiencia:</strong> «la tarea se completa en menos de __ segundos / __ pasos».</li>
+      <li><strong>Satisfacción:</strong> «la valoración media de facilidad es ≥ __ sobre 5».</li>
+    </ul>
+    <p>Estas metas serán literalmente lo que mediréis en el test de la Actividad D.</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Copiad requisitos de accesibilidad de las WCAG</h3>
+
+    <p>Aquí tenéis una ventaja: no hay que inventar nada. Las WCAG ya están escritas como requisitos verificables.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · WCAG como fuente</span>
+      <p>Seleccionad 4–5 <strong>criterios WCAG nivel AA</strong> relevantes para vuestras tareas (contraste, teclado, etiquetas, errores) y conviértelos en requisitos de accesibilidad del proyecto, citando el criterio.</p>
+    </div>
+
+    <p>Recordad la Sesión 01: ya sabéis detectar estas barreras. Ahora las fijáis como requisitos antes de diseñar:</p>
+    <ul>
+      <li><strong>Contraste:</strong> «todo el texto cumple un contraste mínimo conforme a WCAG 2.1 AA (1.4.3)».</li>
+      <li><strong>Teclado:</strong> «toda función es operable solo con teclado (2.1.1)».</li>
+      <li><strong>Etiquetas:</strong> «todo campo de formulario tiene etiqueta asociada (3.3.2)».</li>
+    </ul>
+    <p>El nivel AA no es opcional: es un requisito mínimo del bloque del proyecto.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Cada criterio de conformidad WCAG ya está redactado de forma verificable, y en la UE lo respaldan la Directiva 2019/882 y la EN 301 549. Por eso las WCAG son una auténtica «fábrica de requisitos» de accesibilidad lista para usar.</p>
+    </div>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Montad la tabla de trazabilidad</h3>
+
+    <p>Última tarea: demostrar que ningún requisito se inventó, conectándolo con su origen.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Cada requisito a su origen</span>
+      <p>Construid una <strong>tabla de trazabilidad</strong> con una fila por requisito: identificador, tipo, enunciado, dato de la Actividad A del que sale y cómo se verificará. Marcad cualquier requisito sin origen claro.</p>
+    </div>
+
+    <p>Una plantilla mínima de la tabla:</p>
+    <pre class="code" aria-label="Plantilla de tabla de trazabilidad"><code>ID    | Tipo          | Requisito           | Origen (Actividad A) | Verificación
+RF-01 | Funcional     | El sistema debe...  | Tarea 2.2 (HTA)     | Test de tarea
+RU-01 | Usabilidad    | El 90% completa...  | Journey: dolor X    | Métrica en test
+RA-01 | Accesibilidad | Contraste WCAG AA   | Usuario c/ baja     | Inspección AA
+                                                 visión</code></pre>
+    <p>Si una fila no tiene origen, o falta el requisito, o sobra: en ambos casos, a revisar.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>Escribir requisitos es ejercer a la vez varias competencias del plan docente: garantizar usabilidad y accesibilidad (CI17), asegurar la calidad (CG03) y comunicar con precisión (CB04).</p>
+    <p>Un requisito verificable es la forma profesional de poder <strong>demostrar</strong> después que el sistema sirve a las personas, no solo de afirmarlo.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes pasar del análisis al código con requisitos vagos en la cabeza. Si lo haces, descubrirás los desacuerdos cuando ya esté construido.</p>
+    <p>Escribir requisitos verificables y trazables —barato, en una lista— es lo que separa «creo que esto va bien» de «esto cumple estas condiciones, y puedo probarlo».</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Decidir escribir requisitos <strong>verificables y accesibles</strong>, en cada proyecto que firmes, será tuyo. Es la diferencia entre afirmar que un sistema es bueno y poder demostrarlo.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: arranca la Actividad B</h2>
+    <p class="lead">Qué produce la Actividad B en tu proyecto, qué se entrega, por qué los requisitos son la vara de medir de la evaluación y cómo enlazan con el diseño de la Actividad C.</p>
+  </div>
+
+  <section id="actividad" class="sec--c" aria-labelledby="actividad-h">
+    <h3 id="actividad-h"><span class="num" aria-hidden="true">3.1</span>La especificación de requisitos como entrega</h3>
+
+    <p>La Actividad B se materializa en una <strong>especificación de requisitos de usuario</strong>: la lista de lo que el sistema debe cumplir, con sus metas de usabilidad y accesibilidad.</p>
+    <p>Es la entrega que conecta el análisis del Tema 2 con el prototipado del Tema 3.</p>
+
+    <h4>Lo que empezáis a producir hoy</h4>
+    <ul>
+      <li>La lista de <strong>necesidades</strong> derivadas del contexto.</li>
+      <li>Los <strong>requisitos funcionales, de usabilidad y de accesibilidad</strong>.</li>
+      <li>La <strong>tabla de trazabilidad</strong> que los conecta con la Actividad A.</li>
+    </ul>
+    <p>Guardadlo en la bitácora: la trazabilidad es parte del valor evaluable.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega en la Actividad B</h3>
+
+    <p>El entregable reúne las tres familias de requisitos, cada una con su origen en el contexto.</p>
+
+    <table class="data">
+      <caption>Qué produce la Actividad B y de dónde sale cada tipo de requisito.</caption>
+      <thead>
+        <tr><th scope="col">Tipo de requisito</th><th scope="col">Qué entregar</th><th scope="col">De dónde sale</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Funcionales</th><td>Lista de funciones que el sistema debe ofrecer</td><td>Tareas / HTA (Actividad A)</td></tr>
+        <tr><th scope="row">De usabilidad</th><td>Metas medibles de eficacia, eficiencia y satisfacción</td><td>Usuarios y entorno (Actividad A)</td></tr>
+        <tr><th scope="row">De accesibilidad</th><td>Conformidad con WCAG 2.1 nivel AA</td><td>Usuarios diversos / WCAG · EN 301 549</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad los mínimos del proyecto: la entrega es un <strong>checkpoint obligatorio</strong>, todo requisito debe ser <strong>trazable</strong> y el nivel <strong>AA</strong> de accesibilidad es irrenunciable.</p>
+  </section>
+
+  <section id="vara" class="sec--c" aria-labelledby="vara-h">
+    <h3 id="vara-h"><span class="num" aria-hidden="true">3.3</span>Los requisitos como vara de medir</h3>
+
+    <p>Los requisitos no son un trámite: son la <strong>vara de medir</strong> de todo lo que viene.</p>
+    <p>En la Actividad D evaluaréis el prototipo <strong>contra esta lista</strong>. Requisitos vagos hoy significan una evaluación imposible mañana.</p>
+
+    <ul>
+      <li>Cada <strong>requisito funcional</strong> se comprobará con una prueba de tarea.</li>
+      <li>Cada <strong>meta de usabilidad</strong> se medirá en el test con usuarios.</li>
+      <li>Cada <strong>requisito de accesibilidad</strong> se verificará con la revisión WCAG AA.</li>
+    </ul>
+    <p>Por eso invertir hoy en métricas claras es invertir en una evaluación posible.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Lo que no se puede medir, no se puede evaluar. Un requisito verificable hoy es una prueba realizable en la Actividad D; un adjetivo vago hoy es una discusión sin fin mañana.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia la Actividad C (soluciones de diseño)</h3>
+
+    <p>Con los requisitos sobre la mesa, el proyecto entra en su fase creativa: diseñar soluciones que los cumplan.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A (cerrada)</b>Entendéis y especificáis el contexto de uso.</li>
+      <li><b>Actividad B (en curso)</b>Convertís el contexto en requisitos verificables y trazables.</li>
+      <li><b>Actividad C · Diseño</b>Diseñáis prototipos (baja, media y alta fidelidad) que cumplen esos requisitos.</li>
+      <li><b>Actividad D · Evaluación</b>Comprobáis con usuarios y verificáis cada requisito que hoy escribís.</li>
+    </ul>
+
+    <p>Fijaos en el detalle: los requisitos marcan la frontera entre el «qué» (terminado en B) y el «cómo» (que empieza en C). Por fin podréis hablar de pantallas, pero con un norte claro.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Pasar de la investigación a una especificación de requisitos verificables es justo lo que hace un equipo profesional al cerrar el <em>discovery</em> y abrir el <em>delivery</em>. Habéis completado la primera mitad de un proyecto de UX real, con su documentación trazable.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué actividad del DCH es esta y qué posición ocupa?</summary>
+      <p>Es la Actividad B, «especificar los requisitos de usuario», la segunda del ciclo (A → B → C → D). Convierte el contexto de uso en requisitos verificables que guían el diseño y la evaluación.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué diferencia hay entre necesidad, requisito y solución?</summary>
+      <p>La necesidad es lo que la persona quiere lograr; el requisito es lo que el sistema debe cumplir, escrito de forma verificable; la solución es la forma concreta de cumplirlo (ya es diseño). El requisito dice «qué», no «cómo».</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué «que sea fácil de usar» no es un requisito?</summary>
+      <p>Porque no se puede comprobar objetivamente: «fácil» significa cosas distintas para cada persona. Un requisito necesita una condición verificable, por ejemplo «el 90 % completa la tarea al primer intento».</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué es la trazabilidad y por qué importa?</summary>
+      <p>Que cada requisito pueda rastrearse hasta un dato real del contexto de uso (Actividad A). Demuestra que el requisito no se inventó y permite justificarlo en la evaluación.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué se dice que las WCAG son una «fuente de requisitos»?</summary>
+      <p>Porque cada criterio de conformidad WCAG (nivel AA) ya está redactado de forma verificable y puede adoptarse como requisito de accesibilidad. Además, los respaldan la Directiva 2019/882 y la EN 301 549.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Actividad B (DCH)</dt>
+      <dd>«Especificar los requisitos de usuario»: segunda actividad del ciclo del DCH (ISO 9241-210). Convierte el contexto de uso en requisitos verificables.</dd>
+      <dt>Necesidad de usuario</dt>
+      <dd>Lo que una persona quiere lograr o el problema que tiene. Punto de partida; aún no es un requisito.</dd>
+      <dt>Requisito de usuario</dt>
+      <dd>Expresión concreta y verificable de lo que el sistema debe cumplir para satisfacer una necesidad. Dice «qué», no «cómo».</dd>
+      <dt>Requisito funcional</dt>
+      <dd>Describe una función o capacidad que el sistema debe ofrecer (qué hace el sistema).</dd>
+      <dt>Requisito no funcional</dt>
+      <dd>Describe una cualidad del comportamiento del sistema (cómo se comporta): rendimiento, seguridad, usabilidad, accesibilidad.</dd>
+      <dt>Requisito de usabilidad</dt>
+      <dd>Meta medible de eficacia, eficiencia o satisfacción para un contexto de uso especificado.</dd>
+      <dt>Requisito de accesibilidad</dt>
+      <dd>Condición para que el mayor número de personas pueda usar el sistema; en esta asignatura, con las WCAG nivel AA como fuente.</dd>
+      <dt>Trazabilidad</dt>
+      <dd>Propiedad por la que cada requisito puede rastrearse hasta un dato del contexto de uso del que se deriva.</dd>
+      <dt>Criterio de aceptación</dt>
+      <dd>Forma comprobable de un requisito; en BDD, el «Entonces» de un escenario Gherkin.</dd>
+      <dt>Verificable / no ambiguo / necesario / alcanzable</dt>
+      <dd>Las cuatro cualidades de un requisito bien redactado.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>La <strong>Actividad B</strong> convierte el contexto de uso de la Actividad A en requisitos verificables: es la bisagra A → C.</li>
+        <li><strong>Necesidad → requisito → solución</strong> son tres niveles; el requisito dice <strong>qué</strong>, no <strong>cómo</strong>.</li>
+        <li>Dos familias: <strong>funcionales</strong> (qué hace) y <strong>no funcionales</strong> (cómo); de estos, usabilidad y accesibilidad son el corazón del DCH.</li>
+        <li>Los requisitos se <strong>derivan</strong> del contexto y deben ser <strong>trazables</strong>: cada uno apunta a un dato de la Actividad A.</li>
+        <li>Un buen requisito es <strong>verificable, no ambiguo, necesario y alcanzable</strong>; cambia cada adjetivo por una <strong>métrica</strong>.</li>
+        <li>Las <strong>WCAG nivel AA</strong> son una fuente directa de requisitos de accesibilidad ya verificables.</li>
+        <li>Cada <strong>«Entonces» de Gherkin</strong> (Sesión 04) es ya un criterio de aceptación: el trabajo se reaprovecha.</li>
+        <li>Los requisitos serán la <strong>vara de medir</strong> de la evaluación de la Actividad D; el nivel AA es un mínimo del proyecto.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Requisitos de UX y metas de usabilidad.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Establecimiento de requisitos.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004.</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014.</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="6">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em>.</li>
+      <li>UNE-EN ISO 9241-11. <em>Usabilidad: eficacia, eficiencia y satisfacción en un contexto de uso especificado</em> (ISO 9241-11:2018).</li>
+      <li>ISO/IEC 25010. <em>Modelos de calidad de producto software (SQuaRE)</em>; usabilidad y accesibilidad como características de calidad.</li>
+      <li>UNE-EN 301&nbsp;549 y W3C-WAI, <em>WCAG 2.2</em> (nivel AA). Directiva (UE) 2019/882.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="10">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a>. Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 05 de laboratorio: <em>Especificación de requisitos de usuario (inicio de la Actividad B)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

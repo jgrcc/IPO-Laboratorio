@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 02 de laboratorio: Design Thinking para definir el problema e iniciar la Actividad A (contexto de uso). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 02 · Design Thinking: definir el problema · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 02 · Material de apoyo · Inicio de la Actividad A</p>
+    <h1>Design Thinking: definir bien el problema
+      <span class="sub">Empatizar y definir para arrancar la Actividad A (contexto de uso) sin saltar a la solución</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>02 · Design Thinking (Actividad A)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CG09 · CB03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: arranca la Actividad A</a></li>
+          <li class="lvl2"><a href="#dt">Design Thinking: divergir y converger</a></li>
+          <li class="lvl2"><a href="#empatizar">Empatizar: investigar, no inventar</a></li>
+          <li class="lvl2"><a href="#definir">Definir: el enunciado del problema</a></li>
+          <li class="lvl2"><a href="#antipatron">El antipatrón: saltar a la solución</a></li>
+          <li class="lvl2"><a href="#contexto">El contexto de uso que vais a empezar a llenar</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Recuperad y cuestionad vuestro enunciado</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Empatizar: salid a observar y preguntar</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Volcad los hallazgos en un mapa de empatía</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Definir: redactad el Punto de Vista (POV)</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · «¿Cómo podríamos…?»: abrid el problema</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: arranca la Actividad A</a>
+        <ol>
+          <li class="lvl2"><a href="#hito">La primera actividad de fondo del proyecto</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entregará al cerrar la Actividad A</a></li>
+          <li class="lvl2"><a href="#siguiente">De definir a investigar usuarios y tareas</a></li>
+          <li class="lvl2"><a href="#hilo">El hilo hacia las actividades B, C y D</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Con esta sesión arranca el <strong>Tema 2</strong> y, sobre todo, la <strong>primera actividad de fondo de vuestro proyecto: la Actividad A (contexto de uso)</strong>.</p>
+    <p>Hoy no diseñáis pantallas. Hoy investigáis a personas reales y enunciáis con precisión <strong>qué problema</strong> vais a resolver.</p>
+    <p>Léela antes del laboratorio. Buena parte del trabajo es salir a hablar y observar, así que vendréis con el enunciado de problema de la Sesión 00 a mano.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión aplica el concepto de <strong>contexto de uso</strong> (Actividad A del DCH) usando dos fases del <strong>Design Thinking</strong>: <strong>empatizar</strong> y <strong>definir</strong>. Si necesitas repasar el ciclo del DCH, vuelve a los apuntes del Tema 1.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>dominio del problema</strong> (si se asigna o lo elige cada equipo) y el <strong>formato del entregable</strong> de la Actividad A se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Distinguido un problema <strong>centrado en la persona</strong> de uno centrado en la solución.</li>
+      <li>Aplicado la fase <strong>empatizar</strong>: observación y entrevista a personas reales.</li>
+      <li>Sintetizado lo observado en un <strong>mapa de empatía</strong>.</li>
+      <li>Redactado un <strong>enunciado del problema (POV)</strong> claro y verificable.</li>
+      <li>Abierto el espacio de diseño con preguntas <strong>«¿Cómo podríamos…?»</strong>.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG09 · resolver problemas con iniciativa</span>
+        <span class="pill">CB03 · interpretar datos, juicio social</span>
+        <span class="pill">CB04 · transmitir soluciones</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> conoce los conceptos básicos del diseño de sistemas de información y los procesos de percepción y modelo mental de los usuarios.</li>
+        <li><strong>De método:</strong> obtiene la información para diseñar a partir de la observación y la participación de personas reales, no de la intuición del equipo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: dónde encaja la Actividad A, qué es el Design Thinking, las fases de empatizar y definir, el antipatrón de saltar a la solución y el contexto de uso.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: arranca la Actividad A</h3>
+
+    <p>En las dos primeras sesiones planificasteis el proyecto y aprendisteis a evaluar accesibilidad. Ahora empieza el trabajo de fondo.</p>
+    <p>El proyecto es un proceso DCH, y su primera actividad es la <strong>Actividad A: entender y especificar el contexto de uso</strong>.</p>
+
+    <h4>«Entender y especificar» = investigar y documentar</h4>
+    <p>La Actividad A tiene dos verbos. <strong>Entender</strong> es investigar el problema con personas reales; <strong>especificar</strong> es documentarlo de forma utilizable.</p>
+    <p>Ninguno de los dos sale de la intuición. El equipo no es el usuario, por mucho que se le parezca.</p>
+    <p>Esta sesión cubre el <strong>arranque</strong> de esa actividad: empatizar con las personas y definir el problema. Las siguientes sesiones completarán usuarios, tareas y entorno.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La Actividad A responde a cuatro preguntas: <strong>¿quién?, ¿para qué?, ¿con qué?</strong> y <strong>¿dónde?</strong>. Hoy ponéis los cimientos: a quién investigáis y qué problema, exactamente, intentáis resolver.</p>
+    </div>
+  </section>
+
+  <section id="dt" class="sec--v" aria-labelledby="dt-h">
+    <h3 id="dt-h"><span class="num" aria-hidden="true">1.2</span>Design Thinking: divergir y converger</h3>
+
+    <p>El <strong>Design Thinking</strong> es un enfoque por fases para resolver problemas centrándose en las personas. La asignatura lo usa para definir problemas en laboratorio.</p>
+    <p>Sus cinco fases clásicas son <strong>empatizar, definir, idear, prototipar y probar</strong>.</p>
+
+    <h4>Hoy solo necesitáis las dos primeras</h4>
+    <ul>
+      <li><strong>Empatizar:</strong> acercarse a las personas reales para entender su situación.</li>
+      <li><strong>Definir:</strong> convertir lo observado en un enunciado claro del problema.</li>
+    </ul>
+    <p>Las otras tres (idear, prototipar, probar) alimentarán las actividades C y D más adelante. Hoy nos quedamos con las que producen un buen contexto de uso.</p>
+
+    <h4>El ritmo del proceso: abrir y cerrar</h4>
+    <p>El Design Thinking alterna dos movimientos. Primero se <strong>diverge</strong> (recoger mucha información, muchas miradas) y luego se <strong>converge</strong> (sintetizar y decidir).</p>
+    <p>Empatizar es divergir: recoges material en bruto. Definir es converger: lo destilas en una frase.</p>
+    <p>Confundir los dos movimientos es un error típico: ni se decide mientras se observa, ni se observa eternamente sin decidir.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>La alternancia divergir-converger se representa a menudo como un «doble diamante»: dos rombos seguidos, uno para el problema y otro para la solución. Hoy trabajáis solo el <strong>primer diamante</strong>: explorar y luego definir el problema correcto.</p>
+    </div>
+  </section>
+
+  <section id="empatizar" class="sec--v" aria-labelledby="empatizar-h">
+    <h3 id="empatizar-h"><span class="num" aria-hidden="true">1.3</span>Empatizar: investigar, no inventar</h3>
+
+    <p>Empatizar es la fase en la que recogéis la materia prima del contexto: quién, para qué, con qué y dónde.</p>
+    <p>No es ponerse en el lugar del otro «imaginando». Es <strong>observar y escuchar</strong> a personas reales que viven el problema.</p>
+
+    <h4>Las tres formas básicas de empatizar</h4>
+    <ul>
+      <li><strong>Observar:</strong> mirar cómo la gente hace hoy la tarea, sin interrumpir. Lo que hacen suele diferir de lo que dicen que hacen.</li>
+      <li><strong>Entrevistar:</strong> preguntar abiertamente por su experiencia, sus motivos y sus frustraciones.</li>
+      <li><strong>Acompañar:</strong> estar presente mientras realizan la tarea, en su entorno real.</li>
+    </ul>
+
+    <h4>Preguntar bien: abierto, no dirigido</h4>
+    <p>La calidad de la empatía depende de cómo preguntéis. Buscad relatos, no respuestas de sí/no.</p>
+    <ul>
+      <li><strong>Mejor:</strong> «Cuéntame la última vez que intentaste hacer esto. ¿Qué pasó?».</li>
+      <li><strong>Evitad:</strong> «¿No te gustaría una app que hiciera esto?» (sugiere la respuesta y la solución).</li>
+    </ul>
+    <p>Si recordáis la Sesión 01, esto es indagación: aquí no evalúa nada todavía, <strong>levanta el terreno</strong>.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Empatizar es <strong>investigación, no imaginación</strong>. La información para diseñar sale de observar y escuchar a personas reales. Si solo preguntáis a vuestro equipo, estáis diseñando para vosotros mismos.</p>
+    </div>
+  </section>
+
+  <section id="definir" class="sec--v" aria-labelledby="definir-h">
+    <h3 id="definir-h"><span class="num" aria-hidden="true">1.4</span>Definir: el enunciado del problema</h3>
+
+    <p>Tras observar, llega el momento de <strong>converger</strong>: convertir un montón de notas en una frase que guíe todo el proyecto.</p>
+    <p>Esa frase es el <strong>enunciado del problema</strong>. Describe una necesidad de una persona, no una funcionalidad.</p>
+
+    <h4>Un buen enunciado: persona, necesidad y motivo</h4>
+    <p>Una fórmula sencilla y robusta: «<strong>[un tipo de persona]</strong> necesita <strong>[lograr algo]</strong> porque <strong>[motivo]</strong>».</p>
+    <p>Es el llamado <strong>Punto de Vista (POV)</strong>: el problema visto desde la persona, no desde la tecnología.</p>
+    <ul>
+      <li><strong>Mal:</strong> «Las personas mayores no completan el alta porque no encuentran el botón de confirmar». (Bien: describe el problema observado.)</li>
+      <li><strong>Mal (solución disfrazada):</strong> «Los usuarios necesitan un botón más grande». (Eso ya es una solución.)</li>
+    </ul>
+
+    <h4>Por qué importa tanto la frase</h4>
+    <p>Un problema bien enunciado deja el diseño <strong>abierto</strong>: aún no sabéis si la solución será una web, una app o un cambio de proceso.</p>
+    <p>Un problema mal enunciado cierra el diseño antes de tiempo y os encierra en una solución que quizá no sirva.</p>
+
+    <div class="box curio">
+      <span class="label">Pista de Norman</span>
+      <p>Donald Norman insiste en que un buen diseño empieza por entender de verdad lo que la gente intenta hacer. Un problema bien enmarcado es medio diseño resuelto; uno mal enmarcado garantiza una solución inútil por bonita que sea.</p>
+    </div>
+  </section>
+
+  <section id="antipatron" class="sec--v" aria-labelledby="antipatron-h">
+    <h3 id="antipatron-h"><span class="num" aria-hidden="true">1.5</span>El antipatrón: saltar a la solución</h3>
+
+    <p>El error más frecuente del ingeniero novel es elegir la solución el primer día: «hagamos una app con un calendario».</p>
+    <p>Es comprensible —sabéis programar— pero es justo lo que el DCH desaconseja.</p>
+
+    <h4>Tres formas de saltarse el problema</h4>
+    <ul>
+      <li><strong>Diseñar para uno mismo:</strong> el «usuario» acaba siendo el propio equipo.</li>
+      <li><strong>Construir lo que el sistema permite</strong> en vez de lo que la persona necesita.</li>
+      <li><strong>Ignorar el entorno</strong> real donde se usará (con prisa, sin cobertura, al sol, con una mano).</li>
+    </ul>
+    <p>El resultado siempre es el mismo: una solución preciosa para el problema equivocado, y mucho esfuerzo tirado.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Enamorarse de la solución antes de entender el problema es el fallo más caro del diseño. Hoy os prohibís nombrar pantallas: solo personas, necesidades y contextos.</p>
+    </div>
+  </section>
+
+  <section id="contexto" class="sec--v" aria-labelledby="contexto-h">
+    <h3 id="contexto-h"><span class="num" aria-hidden="true">1.6</span>El contexto de uso que vais a empezar a llenar</h3>
+
+    <p>El destino de esta investigación es especificar el <strong>contexto de uso</strong>, definido en la <strong>ISO 9241-11</strong>. Tiene cuatro componentes.</p>
+
+    <table class="data">
+      <caption>Los cuatro componentes del contexto de uso (ISO 9241-11) y la pregunta que responde cada uno.</caption>
+      <thead>
+        <tr><th scope="col">Componente</th><th scope="col">Pregunta</th><th scope="col">Ejemplo de dato a recoger</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Usuarios</th><td>¿Quién?</td><td>Edad, experiencia, capacidades, usuarios directos e indirectos</td></tr>
+        <tr><th scope="row">Tareas y objetivos</th><td>¿Para qué?</td><td>Qué intentan lograr y en qué pasos</td></tr>
+        <tr><th scope="row">Recursos</th><td>¿Con qué?</td><td>Dispositivo, conexión, tiempo, documentos</td></tr>
+        <tr><th scope="row">Entorno</th><td>¿Dónde?</td><td>Lugar, ruido, prisa, normas, presencia de otros</td></tr>
+      </tbody>
+    </table>
+
+    <p>Hoy empezáis por los usuarios y por enunciar el problema; en las próximas sesiones detallaréis tareas, recursos y entorno.</p>
+    <p>La <strong>usabilidad solo existe respecto a un contexto</strong>: la misma tarea cambia de dificultad según quién, con qué y dónde se hace.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Los datos del INE (2025) confirman un contexto diverso y móvil en España: la mitad de los hogares solo tiene teléfono móvil y la gran mayoría de la población se relaciona con la Administración por Internet. Diseñar para un único usuario «de oficina» deja fuera a millones de personas.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para arrancar la Actividad A: del enunciado heredado de la Sesión 00 a un problema bien definido y un espacio de diseño abierto.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Recuperad y cuestionad vuestro enunciado</h3>
+
+    <p>En la Sesión 00 escribisteis un primer enunciado del problema. Hoy lo ponéis a prueba.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Revisión crítica</span>
+      <p>Recuperad vuestro enunciado de la Sesión 00 y comprobad si sigue la forma «persona + necesidad + motivo» o si esconde una solución. Marcad lo que aún son <strong>suposiciones</strong> sin comprobar.</p>
+    </div>
+
+    <p>Casi siempre el primer enunciado tiene partes inventadas. Es normal: aún no habíais hablado con nadie.</p>
+    <ul>
+      <li>¿Habéis dado por hecho <strong>quién</strong> es el usuario sin verificarlo?</li>
+      <li>¿Habéis colado ya una <strong>solución</strong> («una app», «un botón»)?</li>
+      <li>¿Qué partes de la frase necesitáis <strong>confirmar</strong> observando o preguntando?</li>
+    </ul>
+    <p>Esas suposiciones sin confirmar son justo lo que iréis a verificar en el siguiente reto.</p>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Empatizar: salid a observar y preguntar</h3>
+
+    <p>Esta es la parte incómoda y la más valiosa: hablar con personas que no sean de vuestro equipo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Trabajo de campo</span>
+      <p>Identificad de 3 a 5 personas del perfil de usuario y haced una <strong>observación o entrevista breve</strong> a cada una. Preguntad por la <strong>última vez</strong> que vivieron el problema, no por hipótesis.</p>
+    </div>
+
+    <p>Guion mínimo para cada conversación:</p>
+    <ul>
+      <li>«Cuéntame cómo haces esto <strong>hoy</strong>.»</li>
+      <li>«¿Qué fue lo más <strong>frustrante</strong> la última vez?»</li>
+      <li>«¿Qué <strong>usaste</strong> (móvil, papel, ayuda de otra persona) y <strong>dónde</strong> estabas?»</li>
+      <li>«Si pudieras cambiar una cosa, ¿cuál sería y por qué?»</li>
+    </ul>
+    <p>Parte de esto es trabajo no presencial: repartid las conversaciones entre el equipo y traed las notas.</p>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Volcad los hallazgos en un mapa de empatía</h3>
+
+    <p>Tras hablar con gente tendréis notas dispersas. Toca organizarlas para verlas en conjunto.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Mapa de empatía</span>
+      <p>Construid un <strong>mapa de empatía</strong> del usuario: qué <strong>dice</strong>, qué <strong>hace</strong>, qué <strong>piensa</strong> y qué <strong>siente</strong>. Añadid dos columnas clave: sus <strong>dolores</strong> y sus <strong>necesidades</strong>.</p>
+    </div>
+
+    <p>El mapa de empatía os obliga a separar lo observado de lo interpretado:</p>
+    <ul>
+      <li><strong>Dice / Hace:</strong> lo que observasteis directamente (hechos).</li>
+      <li><strong>Piensa / Siente:</strong> lo que infierais de su tono y conducta (interpretación, marcadla como tal).</li>
+      <li><strong>Dolores:</strong> obstáculos, miedos, frustraciones.</li>
+      <li><strong>Necesidades:</strong> lo que la persona intenta lograr (verbos, no objetos).</li>
+    </ul>
+    <p>Buscad patrones que se repitan entre varias personas: ahí está vuestro problema real.</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Definir: redactad el Punto de Vista (POV)</h3>
+
+    <p>Ahora convergéis. De todo el material, destiláis una sola frase que oriente el proyecto.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Enunciado POV</span>
+      <p>Reescribid el problema con los datos reales recogidos: «<strong>[persona concreta]</strong> necesita <strong>[lograr algo]</strong> porque <strong>[motivo descubierto]</strong>». Comparadlo con el enunciado del Reto 1 y anotad qué cambió tras hablar con la gente.</p>
+    </div>
+
+    <p>Señales de que vuestro POV es bueno:</p>
+    <ul>
+      <li>Habla de una <strong>persona</strong> y una <strong>necesidad</strong>, no de una tecnología.</li>
+      <li>Está respaldado por algo que <strong>oísteis u observasteis</strong>, no supuesto.</li>
+      <li>Es lo bastante <strong>concreto</strong> para guiar y lo bastante <strong>abierto</strong> para no imponer la solución.</li>
+    </ul>
+    <p>Este POV es la columna de la Actividad A: todo lo que investiguéis después debe servir para resolverlo.</p>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · «¿Cómo podríamos…?»: abrid el problema</h3>
+
+    <p>Antes de cerrar la sesión, convertid el POV en preguntas que inviten a buscar soluciones, sin elegir aún ninguna.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Preguntas generativas</span>
+      <p>Transformad vuestro POV en tres o cuatro preguntas «<strong>¿Cómo podríamos…?</strong>». Deben ser amplias (no una sola idea) pero no tan vagas que valgan para cualquier proyecto.</p>
+    </div>
+
+    <p>Ejemplo a partir de un POV sobre pedir cita médica en el medio rural:</p>
+    <ul>
+      <li>«¿Cómo podríamos ayudar a pedir cita <strong>sin desplazarse</strong>?»</li>
+      <li>«¿Cómo podríamos hacer la confirmación <strong>comprensible</strong> para alguien con poca experiencia digital?»</li>
+      <li>«¿Cómo podríamos dar <strong>seguridad</strong> de que la cita quedó registrada?»</li>
+    </ul>
+    <p>Estas preguntas serán el puente hacia el diseño (Actividad C), pero solo después de completar la investigación del contexto.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>El formato «¿Cómo podríamos…?» (How Might We) es una herramienta estándar en equipos de producto de toda la industria. Bien calibrada, ni cierra el diseño con una idea única ni lo deja tan abierto que no oriente nada.</p>
+    </div>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El plan docente te pide <strong>resolver problemas con iniciativa</strong> (CG09) e <strong>interpretar datos para emitir juicios</strong> con reflexión social (CB03).</p>
+    <p>Definir bien un problema es exactamente eso: convertir lo que observas en una decisión justificada.</p>
+
+    <h4>La habilidad que más distingue a un buen ingeniero</h4>
+    <p>Programar una solución es una destreza; saber <strong>qué</strong> merece la pena programar es otra, y más escasa.</p>
+    <p>Quien define bien el problema ahorra semanas de trabajo a su equipo y construye lo que de verdad sirve a las personas.</p>
+    <p>Esa es la diferencia entre ejecutar tareas y dirigir un proyecto con criterio.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>El código resuelve problemas; el Design Thinking se asegura de que sea el <strong>problema correcto</strong>. Definir bien es la decisión más barata y rentable de todo el proyecto.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: arranca la Actividad A</h2>
+    <p class="lead">Qué significa esta sesión dentro del proyecto, qué se entregará al cerrar la Actividad A y cómo el problema definido hoy guía el resto del curso.</p>
+  </div>
+
+  <section id="hito" class="sec--c" aria-labelledby="hito-h">
+    <h3 id="hito-h"><span class="num" aria-hidden="true">3.1</span>La primera actividad de fondo del proyecto</h3>
+
+    <p>Con esta sesión empieza la <strong>Actividad A · Contexto de uso</strong>, la primera entrega de fondo y un <strong>checkpoint obligatorio</strong>.</p>
+    <p>La Actividad A no se cierra hoy: se inicia. Esta sesión cubre empatizar y definir; las siguientes detallarán usuarios, tareas, recursos y entorno.</p>
+
+    <h4>Qué habéis producido hoy</h4>
+    <ul>
+      <li>Un <strong>mapa de empatía</strong> basado en personas reales.</li>
+      <li>Un <strong>enunciado del problema (POV)</strong> verificado.</li>
+      <li>Un conjunto de preguntas <strong>«¿Cómo podríamos…?»</strong>.</li>
+    </ul>
+    <p>Guardadlo todo en la bitácora del equipo: es la evidencia del proceso, no solo el resultado, lo que se evalúa.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entregará al cerrar la Actividad A</h3>
+
+    <p>El entregable completo de la Actividad A es una <strong>especificación del contexto de uso</strong> con sus cuatro componentes, que se irá construyendo en las próximas sesiones.</p>
+
+    <table class="data">
+      <caption>Contenido del entregable de la Actividad A y la sesión en la que se trabaja cada parte.</caption>
+      <thead>
+        <tr><th scope="col">Parte de la Actividad A</th><th scope="col">Qué incluye</th><th scope="col">Se inicia en</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Definición del problema</th><td>POV, mapa de empatía, «¿Cómo podríamos…?»</td><td>Sesión 02 (hoy)</td></tr>
+        <tr><th scope="row">Usuarios</th><td>Grupos de interés y perfiles de usuario</td><td>Sesión 03</td></tr>
+        <tr><th scope="row">Escenarios</th><td>Historias de uso concretas</td><td>Sesión 03</td></tr>
+        <tr><th scope="row">Tareas</th><td>Análisis de tareas (pasos e información)</td><td>Sesión 04</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad: hay que <strong>evidenciar la investigación</strong> (con quién hablasteis, qué observasteis), no solo entregar el documento final.</p>
+    <p>Documentar de forma clara para públicos especializados y no especializados es competencia evaluable (<strong>CB04</strong>).</p>
+  </section>
+
+  <section id="siguiente" class="sec--c" aria-labelledby="siguiente-h">
+    <h3 id="siguiente-h"><span class="num" aria-hidden="true">3.3</span>De definir a investigar usuarios y tareas</h3>
+
+    <p>El problema definido hoy es la brújula de lo que viene. Sin él, la investigación de las próximas sesiones no tendría rumbo.</p>
+
+    <ul class="cycle">
+      <li><b>Sesión 03 · Usuarios y escenarios</b>Convertiréis el mapa de empatía en perfiles de usuario y escenarios concretos. El POV os dice a quién investigar.</li>
+      <li><b>Sesión 04 · Análisis de tareas</b>Descompondréis la tarea en pasos e información. El POV os dice qué tarea importa de verdad.</li>
+      <li><b>Cierre de la Actividad A</b>Reuniréis las cuatro partes del contexto de uso en una sola entrega coherente.</li>
+    </ul>
+
+    <p>Cada sesión añade una pieza; el problema bien definido es lo que mantiene todas las piezas apuntando al mismo sitio.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un POV flojo se nota tres semanas después: la investigación se dispersa y el diseño no encaja. Invertir hoy en definir bien es invertir en toda la Actividad A.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>El hilo hacia las actividades B, C y D</h3>
+
+    <p>La definición del problema no se queda en la Actividad A: se propaga por todo el proyecto.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A (ahora)</b>Definís el problema y el contexto de uso a partir de personas reales.</li>
+      <li><b>Actividad B · Requisitos</b>El problema y el contexto se traducen en requisitos verificables, con sus metas de usabilidad y accesibilidad (WCAG AA).</li>
+      <li><b>Actividad C · Diseño</b>Las preguntas «¿Cómo podríamos…?» se convierten en prototipos que responden al problema.</li>
+      <li><b>Actividad D · Evaluación</b>Comprobáis con usuarios si la solución resuelve el problema que definisteis hoy.</li>
+    </ul>
+
+    <p>Así, el enunciado de hoy es la vara de medir de todo lo demás: en la evaluación final, la pregunta será si resolvisteis <em>este</em> problema, el que definisteis al principio.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Este recorrido es el ciclo del Diseño Centrado en lo Humano (ISO 9241-210): entender el contexto, especificar requisitos, producir soluciones y evaluar, iterando. Empezáis por entender; todo lo demás se apoya en hacerlo bien.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué dos fases del Design Thinking se trabajan en esta sesión y para qué sirven?</summary>
+      <p>Empatizar (observar y escuchar a personas reales para recoger el contexto) y definir (enunciar el problema con claridad). Sirven para ejecutar el arranque de la Actividad A del DCH.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué diferencia un enunciado centrado en la persona de uno centrado en la solución?</summary>
+      <p>El centrado en la persona describe una necesidad («necesita lograr algo porque…») y deja el diseño abierto. El centrado en la solución ya nombra una tecnología o pantalla («una app», «un botón»), cerrando el diseño antes de tiempo.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué empatizar es investigación y no imaginación?</summary>
+      <p>Porque la información sale de observar y escuchar a personas reales, no de suponer desde el equipo. Lo que la gente hace suele diferir de lo que dice, y el equipo no es el usuario.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cuáles son los cuatro componentes del contexto de uso?</summary>
+      <p>Usuarios (¿quién?), tareas y objetivos (¿para qué?), recursos (¿con qué?) y entorno (¿dónde?). Los define la ISO 9241-11 y son la estructura del entregable de la Actividad A.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo conecta el problema definido hoy con el resto del proyecto?</summary>
+      <p>Es la brújula: guía la investigación de usuarios y tareas (Actividad A), se traduce en requisitos (Actividad B), orienta el diseño (Actividad C) y es la vara de medir en la evaluación final (Actividad D).</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Design Thinking</dt>
+      <dd>Enfoque por fases (empatizar, definir, idear, prototipar, probar) para resolver problemas centrándose en las personas. Sus fases empatizar y definir sirven a la Actividad A.</dd>
+      <dt>Empatizar</dt>
+      <dd>Fase de acercamiento a personas reales mediante observación, entrevista y acompañamiento, para recoger el contexto de uso.</dd>
+      <dt>Definir</dt>
+      <dd>Fase de síntesis en la que lo observado se convierte en un enunciado claro del problema.</dd>
+      <dt>Punto de Vista (POV)</dt>
+      <dd>Enunciado del problema desde la persona: quién necesita lograr qué y por qué. No nombra soluciones.</dd>
+      <dt>Mapa de empatía</dt>
+      <dd>Herramienta de síntesis que organiza lo que el usuario dice, hace, piensa y siente, junto con sus dolores y necesidades.</dd>
+      <dt>«¿Cómo podríamos…?» (How Might We)</dt>
+      <dd>Pregunta generativa que transforma el problema en una invitación a buscar soluciones, sin cerrar ninguna.</dd>
+      <dt>Contexto de uso</dt>
+      <dd>Conjunto de usuarios, tareas, recursos y entorno en el que se usa un sistema (ISO 9241-11). Es lo que especifica la Actividad A del DCH.</dd>
+      <dt>Actividad A (DCH)</dt>
+      <dd>«Entender y especificar el contexto de uso»: primera actividad del ciclo iterativo del DCH (ISO 9241-210).</dd>
+      <dt>Divergir / converger</dt>
+      <dd>Los dos movimientos del proceso de diseño: abrir (recoger información, explorar) y cerrar (sintetizar, decidir).</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Con esta sesión arranca la <strong>Actividad A</strong>: entender y especificar el contexto de uso del proyecto.</li>
+        <li>Se usan dos fases del <strong>Design Thinking</strong>: <strong>empatizar</strong> (investigar) y <strong>definir</strong> (enunciar el problema).</li>
+        <li>El proceso alterna <strong>divergir</strong> (recoger) y <strong>converger</strong> (sintetizar); hoy trabajáis el primer diamante: el problema.</li>
+        <li>Empatizar es <strong>investigación, no imaginación</strong>: observación y entrevista a personas reales, no suposiciones del equipo.</li>
+        <li>Un buen enunciado (POV) describe <strong>persona + necesidad + motivo</strong> y deja el diseño abierto.</li>
+        <li>El gran antipatrón es <strong>saltar a la solución</strong>: lleva a diseñar para uno mismo y a la solución equivocada.</li>
+        <li>El destino es el <strong>contexto de uso</strong> (ISO 9241-11): usuarios, tareas, recursos y entorno.</li>
+        <li>El problema definido hoy es la <strong>brújula</strong> de las actividades B, C y D, y la vara de medir de la evaluación final.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Investigación contextual y comprensión del usuario.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Establecimiento de requisitos y comprensión del problema.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Diseño dirigido por objetivos: del problema a la persona.)</li>
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Entender lo que la gente intenta hacer.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Análisis y proceso de diseño.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+    </ol>
+    <p>Normas técnicas:</p>
+    <ol class="refs" start="7">
+      <li>UNE-EN ISO 9241-11. <em>Definición de usabilidad: eficacia, eficiencia y satisfacción en un contexto de uso especificado</em> (ISO 9241-11:2018).</li>
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (ISO 9241-210:2019).</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="9">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (artículos sobre investigación de usuarios y mapas de empatía).</li>
+      <li>Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE), datos de uso de TIC.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 02 de laboratorio: <em>Design Thinking para definir el problema (inicio de la Actividad A · contexto de uso)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

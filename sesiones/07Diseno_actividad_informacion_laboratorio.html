@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 07 de laboratorio: diseño de la actividad y de la información (inicio de la Actividad C). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 07 · Diseño de la actividad y de la información · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 07 · Material de apoyo · Inicio de la Actividad C</p>
+    <h1>Diseño de la actividad y de la información
+      <span class="sub">Decidir cómo interactúa la persona y cómo se organiza lo que ve, antes de dibujar pantallas finales</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>07 · Actividad e información (Actividad C)</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CG03 · CI17 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: arranca la Actividad C</a></li>
+          <li class="lvl2"><a href="#disenar">Diseñar es generar alternativas, no calcar</a></li>
+          <li class="lvl2"><a href="#actividad">Diseño de la actividad: el guion de la interacción</a></li>
+          <li class="lvl2"><a href="#informacion">Diseño de la información: organizar lo que se ve</a></li>
+          <li class="lvl2"><a href="#leyes">Las leyes cognitivas como restricciones</a></li>
+          <li class="lvl2"><a href="#accesible">Información accesible: contraste y «no solo color»</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Del HTA al flujo de la actividad</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Elegid modelo conceptual y estilo de interacción</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Cerrad los dos abismos en cada paso</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Diseñad la información de una pantalla clave</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Prueba de percepción temprana</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: arranca la Actividad C</a>
+        <ol>
+          <li class="lvl2"><a href="#actividad-c">Del «qué» al «cómo»</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega en esta fase</a></li>
+          <li class="lvl2"><a href="#trazabilidad">Cada decisión sirve a una meta de la Actividad B</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia el prototipado (Sesiones 08 y 09)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Cerradas las actividades A y B, por fin diseñáis. Empieza el <strong>Tema 3</strong> y la <strong>Actividad C</strong>: producir soluciones que cumplan vuestros requisitos.</p>
+    <p>Hoy dais los dos primeros pasos del diseño: el <strong>de la actividad</strong> (cómo interactúa la persona) y el <strong>de la información</strong> (cómo se organiza lo que ve). El prototipo vendrá en las próximas sesiones.</p>
+    <p>Léela antes del laboratorio y traed la especificación de la Actividad B: requisitos, metas y, sobre todo, el HTA y los escenarios de la Actividad A.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión apoya el diseño en dos ideas del Tema 1: las <strong>siete etapas de la acción</strong> de Norman (y sus dos abismos) para la actividad, y los <strong>principios de la Gestalt</strong> para la información.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>alcance del diseño</strong> (qué pantallas) y el <strong>formato del entregable</strong> de esta fase se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Convertido el HTA en un <strong>flujo de actividad</strong> (pasos y orden de la interacción).</li>
+      <li>Elegido un <strong>modelo conceptual</strong> y un <strong>estilo de interacción</strong> justificados.</li>
+      <li>Comprobado que cada paso cierra los <strong>abismos de ejecución y evaluación</strong>.</li>
+      <li>Diseñado la <strong>información de una pantalla clave</strong> (agrupación y jerarquía).</li>
+      <li>Hecho una <strong>prueba de percepción temprana</strong> (escaneo, gris, contraste).</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG03 · calidad, ergonomía y accesibilidad</span>
+        <span class="pill">CI17 · diseñar interfaces usables</span>
+        <span class="pill">CB04 · transmitir soluciones</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, y los procesos de percepción y modelo mental del usuario.</li>
+        <li><strong>De método:</strong> justifica cada decisión de diseño contra una meta o un principio, no por gusto.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es la Actividad C, el diseño de la actividad (etapas de la acción, modelo conceptual, estilos de interacción), el diseño de la información (Gestalt, jerarquía) y las leyes cognitivas.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: arranca la Actividad C</h3>
+
+    <p>El proyecto entra en su tercera actividad: <strong>producir soluciones de diseño que satisfagan los requisitos</strong> (Actividad C del DCH).</p>
+    <p>El Tema 3 la desglosa en tres diseños encadenados. Hoy cubrís los dos primeros.</p>
+
+    <ol class="pillars">
+      <li><b>1 · Diseño de la actividad.</b> Cómo interactuará la persona: qué tareas, en qué pasos, con qué flujo. El «guion» de la interacción.</li>
+      <li><b>2 · Diseño de la información.</b> Cómo se organiza y presenta lo que ve: qué se agrupa, qué destaca, qué jerarquía hay.</li>
+      <li><b>3 · Diseño del prototipo.</b> Materializa lo anterior en un artefacto que se puede ver y probar. Será el foco de las Sesiones 08 y 09.</li>
+    </ol>
+
+    <p>El orden es lógico: primero <strong>qué hace</strong> la persona, luego <strong>qué ve</strong> para hacerlo, y por último <strong>en qué soporte</strong> lo probamos.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La Actividad C convierte requisitos abstractos en algo <strong>visible y discutible</strong>. Hoy decidís el comportamiento (actividad) y la presentación (información); el prototipo llega después.</p>
+    </div>
+  </section>
+
+  <section id="disenar" class="sec--v" aria-labelledby="disenar-h">
+    <h3 id="disenar-h"><span class="num" aria-hidden="true">1.2</span>Diseñar es generar alternativas, no calcar</h3>
+
+    <p>Diseñar no es ejecutar una única idea: es <strong>generar varias alternativas</strong>, hacerlas tangibles y dejar que la evaluación decida cuál sobrevive.</p>
+    <p>Por eso la Actividad C produce <strong>prototipos</strong> (en plural): el diseño es exploración antes que compromiso.</p>
+
+    <h4>Rediseñar, no calcar el proceso de hoy</h4>
+    <p>Recordad la advertencia del análisis de tareas: se diseña para el <strong>objetivo</strong>, no para perpetuar las tareas actuales.</p>
+    <p>El error de «pavimentar el camino de tierra» —digitalizar tal cual un proceso manual— acecha también aquí.</p>
+    <p>Tener los requisitos no obliga a una sola solución: obliga a buscar la mejor.</p>
+
+    <div class="box curio">
+      <span class="label">Pista de Norman</span>
+      <p>Si la gente se equivoca sistemáticamente, la culpa es del diseño, no del usuario. La Actividad C es donde por fin podéis asumir esa responsabilidad: rediseñar para que el error sea difícil de cometer.</p>
+    </div>
+  </section>
+
+  <section id="actividad" class="sec--v" aria-labelledby="actividad-h">
+    <h3 id="actividad-h"><span class="num" aria-hidden="true">1.3</span>Diseño de la actividad: el guion de la interacción</h3>
+
+    <p>El diseño de la actividad responde a: «una vez sé qué necesita la persona, ¿cómo lo consigue con el sistema?». Es decir, qué pasos da y en qué orden, no aún de qué color es el botón.</p>
+
+    <h4>Las siete etapas de la acción y los dos abismos</h4>
+    <p>Norman describe toda acción como un recorrido por siete etapas: formar la <strong>meta</strong>, planear, especificar, <strong>ejecutar</strong>, percibir, interpretar y <strong>comparar</strong> con la meta.</p>
+    <p>Entre lo que la persona quiere y lo que el sistema permite se abren dos brechas:</p>
+    <ul>
+      <li><strong>Abismo de ejecución:</strong> distancia entre lo que quiere hacer y cómo el sistema le deja hacerlo. Se estrecha con acciones claras y pocos pasos.</li>
+      <li><strong>Abismo de evaluación:</strong> distancia entre lo que el sistema responde y lo que la persona entiende. Se estrecha con <strong>realimentación</strong> visible.</li>
+    </ul>
+
+    <h4>El modelo conceptual y los estilos de interacción</h4>
+    <p>Antes de los pasos hay que decidir el <strong>modelo conceptual</strong>: cómo debe entenderse el sistema (sus conceptos y metáforas), porque de la imagen del sistema la persona forma su <strong>modelo mental</strong>.</p>
+    <p>Y hay que elegir el <strong>estilo de interacción</strong>: manipulación directa (tareas visuales), menús (uso ocasional), rellenado de formularios (captura de datos), entre otros.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar la actividad es escribir el <strong>guion</strong>: pasos y flujo que cierran el abismo de ejecución, y respuestas que cierran el de evaluación. Para cada acción, preguntad: «¿cómo sabrá la persona qué ha pasado?».</p>
+    </div>
+  </section>
+
+  <section id="informacion" class="sec--v" aria-labelledby="informacion-h">
+    <h3 id="informacion-h"><span class="num" aria-hidden="true">1.4</span>Diseño de la información: organizar lo que se ve</h3>
+
+    <p>Decidido el flujo, toca decidir cómo se ve cada pantalla: qué contenidos hay, cómo se agrupan, qué destaca. Es la <strong>arquitectura de la información</strong> en pantalla.</p>
+
+    <h4>Los principios de la Gestalt: el ojo agrupa solo</h4>
+    <p>La percepción no es neutra: el ojo agrupa automáticamente lo que ve según reglas. Las más útiles:</p>
+    <ul>
+      <li><strong>Proximidad:</strong> lo cercano se percibe como un grupo.</li>
+      <li><strong>Semejanza:</strong> lo que comparte forma o color se percibe relacionado.</li>
+      <li><strong>Región común:</strong> lo encerrado en un mismo recuadro se percibe junto.</li>
+      <li><strong>Continuidad y cierre:</strong> el ojo completa formas y sigue líneas.</li>
+    </ul>
+    <p>Usarlas bien hace que la estructura «se vea» sin necesidad de leerla.</p>
+
+    <h4>La jerarquía visual: que lo importante se vea importante</h4>
+    <p>La gente no lee, <strong>escanea</strong>. La jerarquía visual guía ese escaneo: tamaño, peso, color y posición indican qué mirar primero.</p>
+    <p>Regla práctica: una sola cosa por pantalla debe destacar más que el resto. Si hay dos «más importantes», no hay jerarquía.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar la información es <strong>agrupar</strong> (Gestalt) y <strong>jerarquizar</strong> (qué se ve primero) para reducir el esfuerzo de percibir. Agrupad antes de adornar; el color y el tipo vienen después.</p>
+    </div>
+  </section>
+
+  <section id="leyes" class="sec--v" aria-labelledby="leyes-h">
+    <h3 id="leyes-h"><span class="num" aria-hidden="true">1.5</span>Las leyes cognitivas como restricciones</h3>
+
+    <p>El diseño debe respetar los límites de la mente humana. Algunas regularidades medidas se usan como <strong>restricciones de diseño</strong>.</p>
+
+    <table class="data">
+      <caption>Leyes cognitivas habituales y la lección de diseño que implican.</caption>
+      <thead>
+        <tr><th scope="col">Ley</th><th scope="col">Qué dice</th><th scope="col">Lección de diseño</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Hick–Hyman</th><td>El tiempo de decisión crece con el nº de opciones</td><td>Reducir y agrupar opciones</td></tr>
+        <tr><th scope="row">Fitts</th><td>Alcanzar algo depende de su distancia y tamaño</td><td>Controles grandes y cercanos</td></tr>
+        <tr><th scope="row">Miller (7 ± 2)</th><td>La memoria de trabajo maneja pocos elementos</td><td>Reconocer mejor que recordar; agrupar</td></tr>
+        <tr><th scope="row">Tiempos de respuesta</th><td>~0,1 s instantáneo; ~1 s flujo; ~10 s atención</td><td>Dar indicadores de progreso</td></tr>
+      </tbody>
+    </table>
+
+    <p>El objetivo común es reducir la <strong>carga cognitiva</strong>: el esfuerzo mental que el diseño impone.</p>
+    <p>Una táctica útil es la <strong>revelación progresiva</strong>: mostrar primero lo esencial y ocultar lo avanzado hasta que se necesite.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>«Reconocer es más fácil que recordar» (Miller) explica por qué un menú visible funciona mejor que pedir comandos de memoria. Por eso casi todas las interfaces muestran las opciones en vez de exigir recordarlas.</p>
+    </div>
+  </section>
+
+  <section id="accesible" class="sec--v" aria-labelledby="accesible-h">
+    <h3 id="accesible-h"><span class="num" aria-hidden="true">1.6</span>Información accesible: contraste y «no solo color»</h3>
+
+    <p>El diseño de la información tiene una exigencia que ya conocéis: que <strong>todo el mundo</strong> pueda percibirlo. Es el principio Perceptible de las WCAG.</p>
+
+    <ul>
+      <li><strong>Contraste suficiente:</strong> texto y fondo con la relación mínima AA (1.4.3); si no, parte de la gente no lo lee.</li>
+      <li><strong>No solo color:</strong> la información no puede depender únicamente del color (1.4.1); usad también texto, icono o forma.</li>
+      <li><strong>Legibilidad:</strong> tamaño suficiente, buen interlineado y tipografías claras.</li>
+    </ul>
+
+    <p>Estas decisiones se toman <strong>ahora</strong>, en el diseño, no al final. Las metas de accesibilidad de la Actividad B se cumplen diseñando, no parcheando.</p>
+    <p>Prueba rápida: «si esto se viera en gris, ¿se seguiría entendiendo?». Si la respuesta es no, dependéis solo del color.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La accesibilidad de la información se diseña desde el primer boceto: <strong>contraste</strong>, <strong>no solo color</strong> y <strong>legibilidad</strong>. Son las metas WCAG AA de la Actividad B aplicadas a cada pantalla.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para pasar de los requisitos al diseño: del flujo de la actividad a la información de una pantalla, comprobando los abismos y la percepción.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Del HTA al flujo de la actividad</h3>
+
+    <p>Convertid la estructura del HTA (Sesión 04) en un flujo de interacción: qué hace la persona, paso a paso, con el sistema.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Storyboard o flujo</span>
+      <p>Dibujad el <strong>flujo de la tarea clave</strong> como un storyboard o diagrama de pasos. Contad cuántos pasos tiene y <strong>recortad</strong> los que no aporten: cada paso menos estrecha el abismo de ejecución.</p>
+    </div>
+
+    <p>Mientras lo hacéis:</p>
+    <ul>
+      <li>Partid de un <strong>escenario</strong> (persona concreta logrando su meta), no de una pantalla.</li>
+      <li>Diseñad para el <strong>objetivo</strong>, no para calcar el proceso actual.</li>
+      <li>Anotad, en cada paso, qué <strong>información</strong> entra y sale (viene del Reto 3 de la Sesión 04).</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Elegid modelo conceptual y estilo de interacción</h3>
+
+    <p>Antes de los detalles, fijad la idea general del sistema y el tipo de diálogo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Concepto y estilo</span>
+      <p>Escribid en una frase el <strong>modelo conceptual</strong> (qué metáfora o conceptos maneja vuestro sistema) y elegid el <strong>estilo de interacción</strong> principal (manipulación directa, menús, formularios…), justificando por qué encaja con vuestra persona y tarea.</p>
+    </div>
+
+    <p>Para decidir el estilo, pensad en vuestra persona primaria:</p>
+    <ul>
+      <li>¿Uso <strong>ocasional</strong> y poco experto? Los menús reducen la necesidad de recordar.</li>
+      <li>¿Tarea <strong>visual</strong> o espacial? La manipulación directa estrecha ambos abismos.</li>
+      <li>¿Captura <strong>ordenada</strong> de datos? El rellenado de formularios guía el proceso.</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Cerrad los dos abismos en cada paso</h3>
+
+    <p>Revisad vuestro flujo con la lente de Norman: ¿la persona sabe qué hacer y qué ha pasado?</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · Ejecución y evaluación</span>
+      <p>Para cada paso del flujo, responded a dos preguntas: ¿la persona sabe <strong>qué acción</strong> realizar (ejecución)? y ¿el sistema le da <strong>realimentación</strong> clara de lo que ocurrió (evaluación)? Marcad los pasos que fallen.</p>
+    </div>
+
+    <p>Pistas para cerrar cada abismo:</p>
+    <ul>
+      <li><strong>Ejecución:</strong> acciones evidentes, pocas opciones, lenguaje del usuario.</li>
+      <li><strong>Evaluación:</strong> confirmaciones, cambios de estado visibles, mensajes claros.</li>
+      <li>Un paso sin realimentación es un paso donde la persona se queda con la duda.</li>
+    </ul>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Diseñad la información de una pantalla clave</h3>
+
+    <p>Elegid la pantalla más importante del flujo y decidid cómo se organiza, todavía sin estilo final.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Agrupar y jerarquizar</span>
+      <p>Esbozad la <strong>información de una pantalla clave</strong>: qué contenidos hay, cómo se <strong>agrupan</strong> (Gestalt) y qué <strong>destaca primero</strong> (jerarquía). Una sola cosa debe ser la más prominente.</p>
+    </div>
+
+    <p>Trabajad por capas:</p>
+    <ul>
+      <li>Listad los <strong>contenidos</strong> que la pantalla debe mostrar (de la información de la tarea).</li>
+      <li><strong>Agrupad</strong> lo que va junto por proximidad o región común.</li>
+      <li>Decidid la <strong>jerarquía</strong>: qué se ve primero, segundo, tercero.</li>
+      <li>Aplicad las leyes: pocas opciones (Hick), no exigir memoria (Miller).</li>
+    </ul>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Prueba de percepción temprana</h3>
+
+    <p>Comprobad que vuestra pantalla se percibe bien antes de invertir en detalle.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Entrecierra los ojos</span>
+      <p>Mirad vuestro boceto y <strong>entrecerrad los ojos</strong> hasta que se vuelva borroso: ¿qué destaca? Eso es su jerarquía real. Después comprobad <strong>contraste</strong> y preguntaos si funcionaría <strong>en gris</strong>.</p>
+    </div>
+
+    <p>Tres comprobaciones rápidas y baratas:</p>
+    <ul>
+      <li><strong>Borroso (escaneo):</strong> lo que destaca al entrecerrar los ojos es lo que la gente verá primero.</li>
+      <li><strong>En gris (no solo color):</strong> si pierde sentido sin color, hay una barrera de accesibilidad.</li>
+      <li><strong>Contraste (AA):</strong> medid los textos dudosos; deben alcanzar el mínimo AA.</li>
+    </ul>
+    <p>Hacer esto hoy, sobre un boceto, es mucho más barato que descubrirlo en el test de la Actividad D.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El plan docente te pide asegurar accesibilidad, ergonomía y usabilidad (CG03), diseñar interfaces usables (CI17) y conocer los procesos de percepción del usuario.</p>
+    <p>El diseño de la actividad y de la información es donde esos conocimientos se vuelven decisiones concretas.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes saltar directamente a maquetar una pantalla bonita. Si lo haces, te juegas que el flujo tenga pasos de más y que la información no se perciba.</p>
+    <p>Decidir primero el comportamiento y la organización —barato, en bocetos— es lo que separa una pantalla vistosa de un sistema que la gente entiende y usa.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar bien la actividad y la información es responsabilizarse del éxito del usuario: que sepa qué hacer, qué pasó y dónde mirar. Eso es ingeniería de la interacción, no decoración.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: arranca la Actividad C</h2>
+    <p class="lead">Qué significa esta fase dentro del proyecto, qué se entrega, cómo cada decisión se justifica contra una meta de la Actividad B y cómo enlaza con el prototipado.</p>
+  </div>
+
+  <section id="actividad-c" class="sec--c" aria-labelledby="actividad-c-h">
+    <h3 id="actividad-c-h"><span class="num" aria-hidden="true">3.1</span>Del «qué» al «cómo»</h3>
+
+    <p>Con esta sesión arranca la <strong>Actividad C</strong>. Termina el «qué» (definido en A y B) y empieza el «cómo».</p>
+    <p>La Actividad C no se cierra hoy: hoy se ponen sus cimientos (actividad e información); el prototipo lo completará.</p>
+
+    <h4>Lo que habéis producido hoy</h4>
+    <ul>
+      <li>El <strong>flujo de la actividad</strong> (storyboard o diagrama de pasos).</li>
+      <li>El <strong>modelo conceptual</strong> y el <strong>estilo de interacción</strong> elegidos.</li>
+      <li>El <strong>diseño de la información</strong> de una pantalla clave.</li>
+    </ul>
+    <p>Lo que se valora aún no es la estética, sino el <strong>razonamiento</strong>: por qué estos pasos, por qué esta organización.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega en esta fase</h3>
+
+    <p>Estas decisiones se documentan y alimentarán el prototipo de las próximas sesiones.</p>
+
+    <table class="data">
+      <caption>Qué produce el diseño de la actividad y de la información, y su apoyo conceptual.</caption>
+      <thead>
+        <tr><th scope="col">Decisión de diseño</th><th scope="col">Qué entregar</th><th scope="col">Apoyo conceptual</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Qué pasos y en qué orden</th><td>Flujo de tareas / storyboard</td><td>Etapas de la acción · objetivos &gt; tareas</td></tr>
+        <tr><th scope="row">Cómo se entiende el sistema</th><td>Modelo conceptual (metáfora, conceptos)</td><td>Modelo conceptual / mental</td></tr>
+        <tr><th scope="row">Cómo dialoga cada paso</th><td>Estilo de interacción justificado</td><td>Estilos de interacción</td></tr>
+        <tr><th scope="row">Cómo se organiza la pantalla</th><td>Agrupación y jerarquía visual</td><td>Gestalt · jerarquía · leyes cognitivas</td></tr>
+        <tr><th scope="row">Que lo perciba todo el mundo</th><td>Comprobación de contraste y «no solo color»</td><td>WCAG AA</td></tr>
+      </tbody>
+    </table>
+
+    <p>Documentar de forma clara estas decisiones es competencia evaluable (<strong>CB04</strong>): el diseño tiene que poder explicarse, no solo verse.</p>
+  </section>
+
+  <section id="trazabilidad" class="sec--c" aria-labelledby="trazabilidad-h">
+    <h3 id="trazabilidad-h"><span class="num" aria-hidden="true">3.3</span>Cada decisión sirve a una meta de la Actividad B</h3>
+
+    <p>El diseño no es libre: cada decisión debe poder justificarse contra un requisito o una meta de la Actividad B.</p>
+    <p>Es la trazabilidad de antes, ahora en sentido de diseño: del requisito a la solución.</p>
+
+    <pre class="code" aria-label="De la meta de la Actividad B a la decisión de diseño"><code><span class="cm"># Meta de la Actividad B</span>
+Tiempo en tarea "validar billete" <span class="kw">≤ 30 s</span>
+
+<span class="cm"># Decisión de diseño (Actividad C) que la sirve</span>
+<span class="kw">Flujo</span> de 3 pasos (no 6), botón de confirmar
+grande y cercano <span class="cm">(ley de Fitts)</span>, sin menús anidados.</code></pre>
+
+    <p>Si una decisión de diseño no sirve a ninguna meta, sobra o falta una meta. En ambos casos, a revisar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Buen diseño = decisiones <strong>trazables</strong>: cada paso del flujo y cada elección visual responde a un requisito o una meta de la Actividad B. Así, la evaluación de la Actividad D tendrá contra qué comparar.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia el prototipado (Sesiones 08 y 09)</h3>
+
+    <p>Decididos el comportamiento y la organización, falta el tercer diseño: materializarlos en un prototipo.</p>
+
+    <ul class="cycle">
+      <li><b>Sesión 08 · Baja y media fidelidad</b>Bocetos en papel y wireframes para validar idea, flujo y estructura.</li>
+      <li><b>Sesión 09 · Alta fidelidad</b>Maqueta interactiva casi real, la que llevaréis a evaluación.</li>
+      <li><b>Cierre de la Actividad C</b>Prototipos en los tres niveles, con evidencia de la iteración entre ellos.</li>
+    </ul>
+
+    <p>El flujo y la información de hoy son el plano que el prototipo convertirá en algo que se puede tocar y probar.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>En la industria, el diseño de interacción y de la información (flujos, wireframes, jerarquía) precede siempre al diseño visual final. Decidir el comportamiento antes que la estética es la práctica profesional estándar, y la que evita rehacer pantallas bonitas pero inservibles.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Cuáles son los tres diseños de la Actividad C y en qué orden van?</summary>
+      <p>Diseño de la actividad (cómo interactúa la persona), diseño de la información (cómo se organiza lo que ve) y diseño del prototipo (en qué soporte se prueba). Primero el qué hace, luego el qué ve, luego en qué soporte.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué son los abismos de ejecución y de evaluación y cómo se cierran?</summary>
+      <p>El de ejecución es la distancia entre lo que la persona quiere y lo que el sistema le deja hacer (se cierra con acciones claras y pocos pasos); el de evaluación, entre lo que el sistema responde y lo que la persona entiende (se cierra con realimentación visible).</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Para qué sirven los principios de la Gestalt en el diseño de la información?</summary>
+      <p>Para agrupar visualmente la información de forma que la estructura «se vea» sin leerla: proximidad, semejanza, región común, continuidad y cierre guían cómo el ojo agrupa lo que ve.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué implica que «la gente no lee, escanea»?</summary>
+      <p>Que hay que diseñar una jerarquía visual clara (tamaño, peso, color, posición) para guiar la mirada, con una sola cosa destacando más que el resto en cada pantalla.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo se conecta este diseño con las actividades B y D?</summary>
+      <p>Cada decisión de diseño se justifica contra una meta de la Actividad B (trazabilidad), y esas mismas metas se comprobarán sobre el prototipo en la evaluación de la Actividad D.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Actividad C (DCH)</dt>
+      <dd>«Producir soluciones de diseño que satisfagan los requisitos»: tercera actividad del ciclo del DCH. Su resultado característico son los prototipos.</dd>
+      <dt>Diseño de la actividad</dt>
+      <dd>Decidir cómo interactuará la persona con el sistema: tareas, pasos y flujo de la interacción.</dd>
+      <dt>Diseño de la información</dt>
+      <dd>Decidir cómo se organiza y presenta lo que el usuario ve: agrupación, jerarquía y énfasis.</dd>
+      <dt>Modelo conceptual / mental</dt>
+      <dd>El conceptual es cómo debe entenderse el sistema (lo diseña el equipo); el mental es la idea que la persona se forma de él a partir de la imagen del sistema.</dd>
+      <dt>Etapas de la acción</dt>
+      <dd>Las siete etapas de Norman que recorre una acción: meta, planear, especificar, ejecutar, percibir, interpretar y comparar.</dd>
+      <dt>Abismo de ejecución / evaluación</dt>
+      <dd>Distancia entre lo que la persona quiere hacer y lo que el sistema permite (ejecución), y entre lo que el sistema responde y lo que la persona entiende (evaluación).</dd>
+      <dt>Estilo de interacción</dt>
+      <dd>Forma de diálogo con el sistema: manipulación directa, menús, rellenado de formularios, lenguaje de comandos, etc.</dd>
+      <dt>Principios de la Gestalt</dt>
+      <dd>Reglas de percepción (proximidad, semejanza, región común, continuidad, cierre) por las que el ojo agrupa lo que ve.</dd>
+      <dt>Jerarquía visual</dt>
+      <dd>Organización de los elementos por importancia mediante tamaño, peso, color y posición, para guiar el escaneo.</dd>
+      <dt>Leyes cognitivas</dt>
+      <dd>Regularidades sobre percepción y memoria (Hick, Fitts, Miller, tiempos de respuesta) que se usan como restricciones de diseño.</dd>
+      <dt>Carga cognitiva</dt>
+      <dd>Esfuerzo mental que un diseño impone al usuario; reducirla es objetivo central del diseño de la información.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Con esta sesión arranca la <strong>Actividad C</strong>: producir soluciones; sus tres diseños son actividad, información y prototipo.</li>
+        <li>Diseñar es <strong>generar alternativas</strong> y rediseñar para el objetivo, no calcar el proceso actual.</li>
+        <li>El <strong>diseño de la actividad</strong> escribe el guion: pasos y flujo que cierran el abismo de ejecución, y realimentación que cierra el de evaluación.</li>
+        <li>Se eligen <strong>modelo conceptual</strong> y <strong>estilo de interacción</strong> según la persona y la tarea.</li>
+        <li>El <strong>diseño de la información</strong> agrupa (Gestalt) y jerarquiza (qué se ve primero) porque la gente escanea, no lee.</li>
+        <li>Las <strong>leyes cognitivas</strong> (Hick, Fitts, Miller, tiempos) son restricciones para reducir la carga cognitiva.</li>
+        <li>La <strong>información accesible</strong> (contraste, no solo color, legibilidad) se diseña ahora, cumpliendo las metas WCAG AA de la Actividad B.</li>
+        <li>Cada decisión debe ser <strong>trazable</strong> a una meta de la Actividad B; el prototipo (Sesiones 08-09) materializará el diseño.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Etapas de la acción, abismos, modelos mentales.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Diseño de la interacción y objetivos.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Diseño de la interacción y de la información.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Estilos de interacción, principios de diseño.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Principios y reglas de oro.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004.</li>
+    </ol>
+    <p>Normas técnicas:</p>
+    <ol class="refs" start="7">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (Actividad C: producir soluciones).</li>
+      <li>W3C-WAI, <em>WCAG 2.2</em> (nivel AA); UNE-EN 301&nbsp;549 (principio Perceptible: contraste, no solo color).</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="9">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (jerarquía visual, Gestalt, leyes de UX). Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 07 de laboratorio: <em>Diseño de la actividad y de la información (inicio de la Actividad C)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

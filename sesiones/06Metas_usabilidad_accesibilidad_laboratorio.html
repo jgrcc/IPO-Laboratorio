@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 06 de laboratorio: metas de usabilidad y accesibilidad y cierre de la Actividad B. Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 06 · Metas de usabilidad y accesibilidad · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 06 · Material de apoyo · Cierre de la Actividad B</p>
+    <h1>Metas de usabilidad y accesibilidad
+      <span class="sub">Convertir los requisitos en objetivos medibles y cerrar la especificación de la Actividad B</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>06 · Metas y cierre de la Actividad B</li>
+      <li><b>Duración</b>1,5 h presencial + 1,5 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CG03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: cierre de la Actividad B</a></li>
+          <li class="lvl2"><a href="#meta">De requisito de usabilidad a meta medible</a></li>
+          <li class="lvl2"><a href="#dimensiones">Las tres dimensiones y sus métricas</a></li>
+          <li class="lvl2"><a href="#tabla">La tabla de metas: niveles actual, objetivo y óptimo</a></li>
+          <li class="lvl2"><a href="#sus">La SUS: medir la satisfacción</a></li>
+          <li class="lvl2"><a href="#accesibilidad">Metas de accesibilidad: WCAG AA como objetivo</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Elegid las métricas de las tareas clave</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Fijad los niveles objetivo</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Preparad la SUS para la satisfacción</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Convertid la accesibilidad en metas comprobables</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Ensamblad y revisad la especificación</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: se cierra la Actividad B</a>
+        <ol>
+          <li class="lvl2"><a href="#cierre">La especificación de requisitos completa</a></li>
+          <li class="lvl2"><a href="#entregable">El entregable completo de la Actividad B</a></li>
+          <li class="lvl2"><a href="#contrato">Las metas como contrato con la evaluación</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la Actividad C (soluciones de diseño)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>En la Sesión 05 empezasteis a escribir requisitos. Esta sesión los <strong>afina y cierra</strong>: convierte los de usabilidad en <strong>metas medibles</strong> y fija las de accesibilidad.</p>
+    <p>Al terminar, la Actividad B queda cerrada: tendréis una especificación de requisitos con la que se podrá <strong>evaluar</strong> el sistema más adelante.</p>
+    <p>Léela antes del laboratorio y traed los requisitos borrador de la Sesión 05 y la tabla de trazabilidad.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Una <strong>meta de usabilidad</strong> es un requisito de usabilidad con un <strong>número</strong>. Hoy aplicáis las métricas de las tres dimensiones (eficacia, eficiencia, satisfacción) que conocéis del Tema 1.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>Los <strong>valores objetivo</strong> concretos (porcentajes, tiempos) y el <strong>formato del entregable</strong> final de la Actividad B se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Elegido <strong>métricas</strong> de eficacia, eficiencia y satisfacción para las tareas clave.</li>
+      <li>Fijado <strong>niveles objetivo</strong> medibles (y el nivel actual cuando haya referente).</li>
+      <li>Preparado la <strong>SUS</strong> como instrumento de satisfacción.</li>
+      <li>Convertido los requisitos de accesibilidad en <strong>metas comprobables</strong> (WCAG AA).</li>
+      <li><strong>Ensamblado y revisado</strong> la especificación de requisitos completa que cierra la Actividad B.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · garantizar usabilidad y accesibilidad</span>
+        <span class="pill">CG03 · calidad del sistema</span>
+        <span class="pill">CB04 · comunicar con precisión</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, fijando objetivos medibles de usabilidad y accesibilidad.</li>
+        <li><strong>De método:</strong> define métricas e instrumentos de evaluación antes de diseñar, no después.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es una meta de usabilidad, las tres dimensiones y sus métricas, la tabla de metas con sus niveles, la SUS y las metas de accesibilidad.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: cierre de la Actividad B</h3>
+
+    <p>La Actividad B se construye en dos pasos. La Sesión 05 escribió los requisitos; esta los afina y los <strong>cierra</strong>.</p>
+    <p>El punto débil más habitual de una especificación está en los requisitos de usabilidad: si quedan como adjetivos, no sirven. Hoy los convertimos en números.</p>
+
+    <h4>Qué falta para cerrar la Actividad B</h4>
+    <ul>
+      <li>Dar a cada requisito de usabilidad una <strong>métrica</strong> y un <strong>valor objetivo</strong>.</li>
+      <li>Fijar el <strong>instrumento</strong> con el que se medirá (test, cuestionario, inspección).</li>
+      <li>Cerrar las <strong>metas de accesibilidad</strong> con las WCAG AA.</li>
+      <li><strong>Ensamblar</strong> todo en una especificación coherente y trazable.</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Cerrar la Actividad B es dejar la especificación <strong>medible</strong>: cada requisito de usabilidad con su métrica y su objetivo, y cada requisito de accesibilidad anclado a un criterio WCAG comprobable.</p>
+    </div>
+  </section>
+
+  <section id="meta" class="sec--v" aria-labelledby="meta-h">
+    <h3 id="meta-h"><span class="num" aria-hidden="true">1.2</span>De requisito de usabilidad a meta medible</h3>
+
+    <p>Recordad del Tema 1: la usabilidad es un <strong>atributo de calidad</strong> (ISO/IEC 25010, ISO 9241-11), no un adorno. Por eso se especifica, se diseña y se mide, igual que cualquier requisito.</p>
+    <p>Una <strong>meta de usabilidad</strong> es un requisito de usabilidad expresado como objetivo <strong>cuantitativo</strong>: una métrica con un valor que se quiere alcanzar.</p>
+
+    <h4>El salto del adjetivo al número</h4>
+    <ul>
+      <li><strong>Requisito vago:</strong> «la app debe ser fácil de usar».</li>
+      <li><strong>Meta de usabilidad:</strong> «el 90 % de los usuarios nuevos completa el alta sin ayuda al primer intento».</li>
+    </ul>
+
+    <p>La meta no opina, <strong>mide</strong>. Por eso una buena meta de usabilidad casi se escribe sola a partir del contexto de la Actividad A.</p>
+    <p>«A mí me parece intuitivo» no es un dato; «8 de 9 participantes lo logran en menos de 2 minutos» sí.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una meta de usabilidad = una <strong>métrica</strong> + un <strong>valor objetivo</strong> + un <strong>instrumento</strong> para medirla. Es la forma de tratar la usabilidad como ingeniería y no como decoración.</p>
+    </div>
+  </section>
+
+  <section id="dimensiones" class="sec--v" aria-labelledby="dimensiones-h">
+    <h3 id="dimensiones-h"><span class="num" aria-hidden="true">1.3</span>Las tres dimensiones y sus métricas</h3>
+
+    <p>Las métricas se agrupan en las tres dimensiones de la usabilidad (ISO 9241-11). Cubrir las tres evita una visión parcial.</p>
+
+    <table class="data">
+      <caption>Las tres dimensiones de la usabilidad y sus métricas más habituales y fáciles de recoger.</caption>
+      <thead>
+        <tr><th scope="col">Dimensión</th><th scope="col">Responde a</th><th scope="col">Métricas habituales</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Eficacia</th><td>¿Logra el objetivo?</td><td>Tasa de éxito (% de tareas completadas), nº de errores, finalización con o sin ayuda</td></tr>
+        <tr><th scope="row">Eficiencia</th><td>¿A qué coste?</td><td>Tiempo en tarea, nº de pasos o clics frente a la ruta óptima</td></tr>
+        <tr><th scope="row">Satisfacción</th><td>¿Cómo de a gusto queda?</td><td>SUS, pregunta de facilidad (SEQ), valoraciones y comentarios</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Objetivo y subjetivo, de la mano</h4>
+    <p>Combinad métricas <strong>objetivas</strong> (tiempo, éxito, errores: lo que ocurre) con <strong>subjetivas</strong> (cuestionarios: lo que la persona siente).</p>
+    <p>Pueden discrepar, y esa discrepancia es valiosa: alguien completa la tarea rápido pero puntúa bajo porque el camino le resultó estresante.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>No hace falta medirlo todo. Tres métricas bien elegidas que respondan a vuestras preguntas valen más que veinte números que nadie usará. <strong>Elegir pocas y claras</strong> es ya una decisión de diseño.</p>
+    </div>
+  </section>
+
+  <section id="tabla" class="sec--v" aria-labelledby="tabla-h">
+    <h3 id="tabla-h"><span class="num" aria-hidden="true">1.4</span>La tabla de metas: niveles actual, objetivo y óptimo</h3>
+
+    <p>La forma profesional de fijar metas es una <strong>tabla de objetivos de usabilidad</strong>. Para cada métrica se anotan tres niveles de referencia.</p>
+
+    <ul class="pillars">
+      <li><b>Nivel actual.</b> El valor que da hoy el sistema de partida (o un referente). Es la línea base contra la que medir la mejora.</li>
+      <li><b>Nivel objetivo.</b> El valor que el proyecto se compromete a alcanzar. Es <strong>la</strong> meta.</li>
+      <li><b>Nivel óptimo.</b> El mejor valor razonablemente posible. Sirve de aspiración, no de obligación.</li>
+    </ul>
+
+    <table class="data">
+      <caption>Ejemplo de tabla de metas de usabilidad para la tarea de validar el billete.</caption>
+      <thead>
+        <tr><th scope="col">Métrica</th><th scope="col">Instrumento</th><th scope="col">Actual</th><th scope="col">Objetivo</th><th scope="col">Óptimo</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Tasa de éxito (eficacia)</th><td>Test de tarea</td><td>60 %</td><td>≥ 90 %</td><td>100 %</td></tr>
+        <tr><th scope="row">Tiempo en tarea (eficiencia)</th><td>Cronometraje</td><td>70 s</td><td>≤ 30 s</td><td>≤ 20 s</td></tr>
+        <tr><th scope="row">Satisfacción</th><td>SUS</td><td>55</td><td>≥ 70</td><td>≥ 80</td></tr>
+      </tbody>
+    </table>
+
+    <p>El nivel actual no siempre existe (si no hay sistema previo). Lo importante es el <strong>objetivo</strong>: es el compromiso que evaluaréis en la Actividad D.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una meta sin <strong>nivel objetivo</strong> no es una meta. La tabla actual/objetivo/óptimo convierte cada métrica en un compromiso comprobable y deja claro qué significa «haberlo conseguido».</p>
+    </div>
+  </section>
+
+  <section id="sus" class="sec--v" aria-labelledby="sus-h">
+    <h3 id="sus-h"><span class="num" aria-hidden="true">1.5</span>La SUS: medir la satisfacción</h3>
+
+    <p>La satisfacción parece lo más difícil de medir, pero hay un instrumento estándar, gratuito y rapidísimo: la <strong>System Usability Scale (SUS)</strong>.</p>
+    <ul>
+      <li>Son <strong>10 afirmaciones</strong> sobre el sistema, respondidas en una escala de <strong>1 a 5</strong>.</li>
+      <li>Alternan <strong>tono positivo y negativo</strong>, para evitar respuestas automáticas.</li>
+      <li>Con una fórmula sencilla se transforman en una <strong>puntuación de 0 a 100</strong>.</li>
+      <li>La media de referencia es <strong>≈ 68</strong>: por encima, bien; por debajo, hay trabajo.</li>
+    </ul>
+
+    <p>Cuidado con dos malentendidos: ese 100 <strong>no</strong> es un porcentaje ni una nota escolar, y la SUS mide <strong>satisfacción percibida</strong>, no eficacia. Sirve sobre todo para <strong>comparar</strong> versiones.</p>
+    <p>Para que la puntuación sea comparable, no cambiéis el orden ni la redacción de las preguntas estándar.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>La SUS se diseñó en los años 80 como un cuestionario «rápido y sucio», y sigue siendo de los más usados del mundo por su sencillez y robustez. Podéis consultar las 10 afirmaciones y el cálculo en el Nielsen Norman Group (en la webgrafía del plan docente).</p>
+    </div>
+  </section>
+
+  <section id="accesibilidad" class="sec--v" aria-labelledby="accesibilidad-h">
+    <h3 id="accesibilidad-h"><span class="num" aria-hidden="true">1.6</span>Metas de accesibilidad: WCAG AA como objetivo</h3>
+
+    <p>Las metas de accesibilidad son más fáciles de fijar que las de usabilidad: el objetivo ya está escrito y es exigible.</p>
+    <p>El objetivo del proyecto es la <strong>conformidad con las WCAG nivel AA</strong>, respaldada por la EN 301 549 y la Directiva (UE) 2019/882.</p>
+
+    <h4>Cómo se vuelve comprobable</h4>
+    <ul>
+      <li>La meta global: «el sistema cumple los criterios de conformidad <strong>WCAG 2.1 AA</strong>».</li>
+      <li>Cada criterio concreto (contraste 1.4.3, teclado 2.1.1, etiquetas 3.3.2…) es una <strong>submeta verificable</strong>.</li>
+      <li>El instrumento de medida es la <strong>evaluación de accesibilidad</strong> que practicasteis en la Sesión 01.</li>
+    </ul>
+
+    <p>Por eso la accesibilidad no se «mide al final»: se fija como meta ahora (Actividad B) para diseñarla desde la Actividad C.</p>
+    <p>Y recordad el mínimo no negociable: si el prototipo no supera la revisión AA, no se superan los mínimos del bloque del proyecto.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La meta de accesibilidad ya viene redactada: <strong>WCAG AA</strong>. Vuestro trabajo es elegir los criterios relevantes para vuestras tareas y dejarlos como submetas comprobables con el método de la Sesión 01.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para fijar las metas y cerrar la especificación: de elegir métricas a ensamblar el entregable completo de la Actividad B.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Elegid las métricas de las tareas clave</h3>
+
+    <p>Antes de poner números, decidid <strong>qué</strong> vais a medir en cada tarea clave del proyecto.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Una métrica por dimensión</span>
+      <p>Para vuestra tarea clave, elegid <strong>al menos una métrica de cada dimensión</strong>: eficacia (p. ej. tasa de éxito), eficiencia (p. ej. tiempo) y satisfacción (p. ej. SUS o SEQ). Definid el criterio de «tarea completada».</p>
+    </div>
+
+    <p>Recordatorios al elegir:</p>
+    <ul>
+      <li>Definid <strong>el éxito de antemano</strong>: «¿qué significa que la tarea está completada?».</li>
+      <li>Pocas métricas, bien elegidas, mejor que muchas inservibles.</li>
+      <li>Que respondan a una <strong>pregunta real</strong> de vuestro proyecto, no a rellenar tabla.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Fijad los niveles objetivo</h3>
+
+    <p>Ahora el número. Para cada métrica, fijad el nivel objetivo y, si tenéis un sistema de referencia, el actual.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Tabla actual/objetivo/óptimo</span>
+      <p>Construid la <strong>tabla de metas</strong> de vuestra tarea clave: métrica, instrumento, nivel actual (si lo hay), <strong>nivel objetivo</strong> y nivel óptimo. Justificad de dónde sale cada objetivo.</p>
+    </div>
+
+    <p>Para que los objetivos sean razonables:</p>
+    <ul>
+      <li>Ánclalos en el <strong>contexto</strong> (un usuario con prisa necesita tiempos más exigentes).</li>
+      <li>Sed <strong>ambiciosos pero alcanzables</strong>: un 100 % de éxito casi nunca es realista.</li>
+      <li>El objetivo es lo que <strong>os comprometéis</strong> a demostrar en la Actividad D.</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Preparad la SUS para la satisfacción</h3>
+
+    <p>Dejad lista la herramienta con la que mediréis la satisfacción en el test de la Actividad D.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3 · SUS lista para usar</span>
+      <p>Localizad las <strong>10 afirmaciones estándar</strong> de la SUS y preparad el formulario que pasaréis. Decidid vuestro <strong>umbral objetivo</strong> (por ejemplo, SUS ≥ 70) y dejadlo escrito en la tabla de metas.</p>
+    </div>
+
+    <p>Comprobaciones sobre la SUS:</p>
+    <ul>
+      <li>No cambiéis <strong>orden ni redacción</strong> de las preguntas, para que sea comparable.</li>
+      <li>Recordad la escala (1–5) y el tono alternado.</li>
+      <li>Tened claro que el resultado (0–100) <strong>no es un porcentaje</strong>.</li>
+    </ul>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Convertid la accesibilidad en metas comprobables</h3>
+
+    <p>Cerrad las metas de accesibilidad enlazándolas con los criterios WCAG concretos de vuestras tareas.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · Submetas WCAG AA</span>
+      <p>Tomad los requisitos de accesibilidad de la Sesión 05 y conviértelos en <strong>submetas comprobables</strong>: cada una con su criterio WCAG (nivel AA) y el modo de verificarla (herramienta o comprobación manual de la Sesión 01).</p>
+    </div>
+
+    <p>Ejemplos de submetas listas para evaluar:</p>
+    <ul>
+      <li>«Todo el texto cumple <strong>contraste AA</strong> (1.4.3)» → se verifica con medidor de contraste.</li>
+      <li>«Todas las funciones son <strong>operables con teclado</strong> (2.1.1)» → prueba manual de teclado.</li>
+      <li>«Todos los campos tienen <strong>etiqueta</strong> (3.3.2)» → inspección con WAVE/axe.</li>
+    </ul>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Ensamblad y revisad la especificación</h3>
+
+    <p>Última tarea de la Actividad B: juntar requisitos funcionales, metas de usabilidad y metas de accesibilidad en un solo documento.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Cierre de la Actividad B</span>
+      <p>Reunid <strong>requisitos funcionales + tabla de metas de usabilidad + submetas de accesibilidad</strong> en una especificación única. Revisad que todo siga siendo <strong>trazable</strong> al contexto de la Actividad A.</p>
+    </div>
+
+    <p>Lista de comprobación antes de entregar:</p>
+    <ul>
+      <li>¿Cada requisito de usabilidad tiene <strong>métrica, instrumento y objetivo</strong>?</li>
+      <li>¿La <strong>accesibilidad AA</strong> está fijada como meta, no solo mencionada?</li>
+      <li>¿Todo es <strong>trazable</strong> a un dato de la Actividad A?</li>
+      <li>¿Podríais <strong>evaluar</strong> cada punto con lo que habéis definido?</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid el montaje y haced una revisión conjunta final.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>Fijar metas medibles es tratar la usabilidad y la accesibilidad como <strong>atributos de calidad</strong> (CG03) que se garantizan (CI17) y se comunican con precisión (CB04).</p>
+    <p>Es la diferencia entre prometer un buen sistema y poder demostrarlo con datos.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes diseñar sin metas y confiar en que «quede bien». Si lo haces, no tendrás forma de saber si lo conseguiste ni de defenderlo ante nadie.</p>
+    <p>Fijar metas medibles —barato, en una tabla— es lo que convierte «creo que es usable» en «cumple estos objetivos, y aquí están los datos».</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Lo que no tiene meta no se puede evaluar ni mejorar. Un objetivo medible hoy es la prueba que podrás superar (o no) en la Actividad D, y la evidencia con la que defenderás tu trabajo.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: se cierra la Actividad B</h2>
+    <p class="lead">Cómo queda la especificación completa, qué se entrega, por qué las metas son un contrato con la evaluación y cómo enlaza con el diseño de la Actividad C.</p>
+  </div>
+
+  <section id="cierre" class="sec--c" aria-labelledby="cierre-h">
+    <h3 id="cierre-h"><span class="num" aria-hidden="true">3.1</span>La especificación de requisitos completa</h3>
+
+    <p>Con esta sesión se cierra la <strong>Actividad B</strong>, el segundo checkpoint obligatorio. La especificación queda completa y medible.</p>
+
+    <ul class="cycle">
+      <li><b>Requisitos funcionales (Sesión 05)</b>Qué debe permitir el sistema, derivado de las tareas.</li>
+      <li><b>Metas de usabilidad (hoy)</b>Métricas con niveles objetivo y sus instrumentos.</li>
+      <li><b>Metas de accesibilidad (hoy)</b>Submetas WCAG AA comprobables.</li>
+      <li><b>Trazabilidad</b>Cada requisito y meta, anclado a un dato de la Actividad A.</li>
+    </ul>
+
+    <p>El valor está en que todo sea <strong>verificable</strong>: una especificación que se pueda evaluar es media evaluación ya preparada.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>El entregable completo de la Actividad B</h3>
+
+    <p>El entregable reúne las tres familias de requisitos, ya medibles, más la trazabilidad.</p>
+
+    <table class="data">
+      <caption>Contenido del entregable completo de la Actividad B y su forma verificable.</caption>
+      <thead>
+        <tr><th scope="col">Componente</th><th scope="col">Forma verificable</th><th scope="col">Se mide con</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Requisitos funcionales</th><td>«El sistema debe permitir…»</td><td>Prueba de tarea (Actividad D)</td></tr>
+        <tr><th scope="row">Metas de usabilidad</th><td>Métrica + nivel objetivo</td><td>Test con usuarios y SUS</td></tr>
+        <tr><th scope="row">Metas de accesibilidad</th><td>Criterios WCAG AA</td><td>Inspección de accesibilidad</td></tr>
+        <tr><th scope="row">Trazabilidad</th><td>Tabla requisito → contexto</td><td>Revisión documental</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad: es un <strong>checkpoint obligatorio</strong>, todo debe ser <strong>trazable</strong> y el nivel <strong>AA</strong> es un mínimo irrenunciable.</p>
+  </section>
+
+  <section id="contrato" class="sec--c" aria-labelledby="contrato-h">
+    <h3 id="contrato-h"><span class="num" aria-hidden="true">3.3</span>Las metas como contrato con la evaluación</h3>
+
+    <p>Las metas que fijáis hoy son, en realidad, un <strong>contrato</strong> con vosotros mismos: lo que prometéis demostrar en la Actividad D.</p>
+
+    <pre class="code" aria-label="De meta de usabilidad a prueba en la Actividad D"><code><span class="cm"># Meta fijada hoy (Actividad B)</span>
+Tasa de éxito de "validar billete" <span class="kw">≥ 90 %</span>
+
+<span class="cm"># Prueba que harás en la Actividad D</span>
+<span class="kw">Test</span> con ~5 usuarios → <span class="kw">medir</span> % que completa la tarea
+→ comparar con el objetivo (≥ 90 %)</code></pre>
+
+    <p>Por eso una meta vaga hoy hace imposible la evaluación mañana: no hay nada contra qué comparar.</p>
+    <p>Y una meta clara hace que la evaluación sea casi mecánica: medir, comparar con el objetivo, informar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Cada meta de la Actividad B se convierte en una prueba de la Actividad D. Fijar buenas metas hoy es escribir, por adelantado, el guion de vuestra propia evaluación.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia la Actividad C (soluciones de diseño)</h3>
+
+    <p>Con la Actividad B cerrada, termina el Tema 2 y el análisis. El proyecto entra en su fase creativa: el diseño.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A (cerrada)</b>Contexto de uso: problema, usuarios, escenarios y tareas.</li>
+      <li><b>Actividad B (cerrada hoy)</b>Requisitos verificables y metas de usabilidad y accesibilidad.</li>
+      <li><b>Actividad C · Diseño</b>Prototipos de baja, media y alta fidelidad que cumplen esas metas.</li>
+      <li><b>Actividad D · Evaluación</b>Test y revisión que comprueban si las metas se alcanzaron.</li>
+    </ul>
+
+    <p>A partir de aquí ya podéis hablar de pantallas, pero con un norte claro: cada decisión de diseño deberá servir a una meta concreta.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Cerrar la fase de definición con metas medibles antes de diseñar es lo que distingue un proyecto profesional de uno improvisado. Habéis completado el <em>discovery</em> con una especificación que cualquier equipo podría tomar y diseñar contra ella.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué tres elementos definen una meta de usabilidad?</summary>
+      <p>Una métrica, un valor objetivo y un instrumento para medirla. Sin valor objetivo no hay meta; sin instrumento no se puede comprobar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cuáles son las tres dimensiones y una métrica de cada una?</summary>
+      <p>Eficacia (tasa de éxito), eficiencia (tiempo en tarea o nº de pasos) y satisfacción (SUS o SEQ). Conviene cubrir las tres y combinar métricas objetivas y subjetivas.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué niveles tiene una tabla de metas y cuál es el compromiso?</summary>
+      <p>Nivel actual (línea base), nivel objetivo (el compromiso a alcanzar) y nivel óptimo (aspiración). El objetivo es lo que se evaluará en la Actividad D.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué mide la SUS y qué errores conviene evitar?</summary>
+      <p>Mide la satisfacción percibida en una puntuación de 0 a 100 (media ≈ 68). No es un porcentaje ni mide eficacia, y no debe cambiarse el orden ni la redacción de sus 10 ítems si se quiere comparar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué las metas de accesibilidad son más fáciles de fijar?</summary>
+      <p>Porque el objetivo ya está escrito y es exigible: la conformidad WCAG nivel AA. Basta elegir los criterios relevantes y dejarlos como submetas comprobables con el método de la Sesión 01.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Meta de usabilidad</dt>
+      <dd>Requisito de usabilidad expresado como objetivo cuantitativo: una métrica con un valor objetivo y un instrumento de medida.</dd>
+      <dt>Eficacia · Eficiencia · Satisfacción</dt>
+      <dd>Las tres dimensiones de la usabilidad (ISO 9241-11): lograr el objetivo, a qué coste y cómo de a gusto queda la persona.</dd>
+      <dt>Tasa de éxito</dt>
+      <dd>Métrica de eficacia: porcentaje de tareas completadas correctamente sobre el total de intentos.</dd>
+      <dt>Tiempo en tarea</dt>
+      <dd>Métrica de eficiencia: cuánto tarda la persona en completar una tarea.</dd>
+      <dt>Nivel actual / objetivo / óptimo</dt>
+      <dd>Los tres valores de referencia de una meta: la línea base, el compromiso a alcanzar y la mejor cota razonable.</dd>
+      <dt>SUS (System Usability Scale)</dt>
+      <dd>Cuestionario de 10 ítems (escala 1–5, tono alternado) que da una puntuación de satisfacción de 0 a 100. Media de referencia ≈ 68.</dd>
+      <dt>SEQ (pregunta de facilidad)</dt>
+      <dd>Single Ease Question: una sola pregunta, tras cada tarea, sobre lo fácil o difícil que resultó (normalmente 1–7).</dd>
+      <dt>Métrica objetiva / subjetiva</dt>
+      <dd>Objetiva: lo que ocurre (tiempo, éxito, errores). Subjetiva: lo que la persona siente (cuestionarios).</dd>
+      <dt>Meta de accesibilidad</dt>
+      <dd>Objetivo de accesibilidad del proyecto; en esta asignatura, la conformidad con las WCAG nivel AA.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Esta sesión <strong>cierra la Actividad B</strong> dejando la especificación medible.</li>
+        <li>Una <strong>meta de usabilidad</strong> = métrica + valor objetivo + instrumento. Convierte el adjetivo en número.</li>
+        <li>Tres dimensiones (ISO 9241-11): <strong>eficacia</strong> (tasa de éxito), <strong>eficiencia</strong> (tiempo, pasos) y <strong>satisfacción</strong> (SUS, SEQ).</li>
+        <li>La <strong>tabla de metas</strong> fija niveles actual, objetivo y óptimo; el objetivo es el compromiso a demostrar.</li>
+        <li>La <strong>SUS</strong> mide satisfacción percibida (0–100, media ≈ 68); no es un porcentaje y sirve para comparar.</li>
+        <li>Las <strong>metas de accesibilidad</strong> ya vienen escritas: conformidad <strong>WCAG AA</strong>, con submetas comprobables.</li>
+        <li>Cada meta de hoy es una <strong>prueba de la Actividad D</strong>: fijarlas bien es escribir el guion de la evaluación.</li>
+        <li>Se cierra el Tema 2 y el análisis; el proyecto entra en el <strong>diseño (Actividad C)</strong>, ahora sí con pantallas.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Objetivos y métricas de usabilidad.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Metas de usabilidad y medición.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Criterios medibles de usabilidad.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004.</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="6">
+      <li>UNE-EN ISO 9241-11. <em>Usabilidad: eficacia, eficiencia y satisfacción en un contexto de uso especificado</em> (ISO 9241-11:2018).</li>
+      <li>ISO/IEC 25010. <em>Modelos de calidad de producto software (SQuaRE)</em>; usabilidad como característica de calidad.</li>
+      <li>W3C-WAI, <em>WCAG 2.2</em> (nivel AA); UNE-EN 301&nbsp;549; Directiva (UE) 2019/882.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="9">
+      <li>Nielsen Norman Group. <em lang="en">Measuring Perceived Usability with the SUS</em>. <a href="https://www.nngroup.com/articles/measuring-perceived-usability/" target="_blank" rel="noopener">nngroup.com</a>.</li>
+      <li>Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 06 de laboratorio: <em>Metas de usabilidad y accesibilidad y cierre de la Actividad B</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>
