@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 05 de laboratorio: requisitos de usuario y metas de usabilidad y accesibilidad (Actividad B completa). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 05 · Requisitos de usuario y metas (Actividad B) · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 05 · Material de apoyo · Actividad B completa</p>
+    <h1>Especificar los requisitos y fijar las metas
+      <span class="sub">Convertir el contexto de uso en una especificación verificable y medible: requisitos funcionales, metas de usabilidad y metas de accesibilidad</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>05 · Requisitos y metas (Actividad B completa)</li>
+      <li><b>Duración</b>3 h presencial + 3 h no presencial</li>
+      <li><b>Competencias</b>CI17 · CG03 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: la Actividad B de principio a fin</a></li>
+          <li class="lvl2"><a href="#niveles">Necesidad, requisito y solución: tres niveles</a></li>
+          <li class="lvl2"><a href="#tipos">Tipos de requisitos: funcionales y no funcionales</a></li>
+          <li class="lvl2"><a href="#derivacion">De dónde salen: derivación y trazabilidad</a></li>
+          <li class="lvl2"><a href="#redaccion">Cómo se redacta un buen requisito</a></li>
+          <li class="lvl2"><a href="#gherkin">Del «Entonces» de Gherkin al criterio de aceptación</a></li>
+          <li class="lvl2"><a href="#meta">De requisito de usabilidad a meta medible</a></li>
+          <li class="lvl2"><a href="#dimensiones">Las tres dimensiones y sus métricas</a></li>
+          <li class="lvl2"><a href="#tabla">La tabla de metas: niveles actual, objetivo y óptimo</a></li>
+          <li class="lvl2"><a href="#sus">La SUS: medir la satisfacción</a></li>
+          <li class="lvl2"><a href="#accesibilidad">Metas de accesibilidad: WCAG AA como objetivo</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · De la queja a la necesidad</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Escribid los requisitos funcionales</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Fijad metas de usabilidad medibles</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Preparad la SUS para la satisfacción</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Convertid la accesibilidad en requisitos y metas comprobables</a></li>
+          <li class="lvl2"><a href="#reto6">Reto 6 · Trazabilidad, ensamblado y revisión de la especificación</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: se completa la Actividad B</a>
+        <ol>
+          <li class="lvl2"><a href="#actividad">La especificación de requisitos como entrega</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega en la Actividad B</a></li>
+          <li class="lvl2"><a href="#vara">Requisitos y metas: vara de medir y contrato con la evaluación</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la Actividad C (soluciones de diseño)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Con la Actividad A cerrada, empieza la <strong>Actividad B</strong>: convertir todo lo que entendisteis del contexto en <strong>requisitos verificables</strong>.</p>
+    <p>Esta sesión la recorre de principio a fin: primero <strong>escribís los requisitos</strong> (funcionales, de usabilidad y de accesibilidad) y después los <strong>afináis y cerráis</strong>, convirtiendo los de usabilidad en <strong>metas medibles</strong> y fijando las de accesibilidad. Al terminar, la Actividad B queda cerrada: tendréis una especificación de requisitos con la que se podrá <strong>evaluar</strong> el sistema más adelante.</p>
+    <p>Hoy no investigáis ni diseñáis: <strong>especificáis</strong>. Escribís qué debe cumplir el sistema, de forma que luego se pueda comprobar.</p>
+    <p>Léela antes del laboratorio y traed el entregable de la Actividad A: personas, escenarios, journey maps y, sobre todo, el HTA y los Gherkin de la Sesión 04.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión es la <strong>Actividad B del DCH</strong> completa: «especificar los requisitos de usuario». Los requisitos no se inventan: se <strong>derivan</strong> del contexto de uso de la Actividad A.</p>
+      <p>Una <strong>meta de usabilidad</strong> es un requisito de usabilidad con un <strong>número</strong>. Hoy aplicáis las métricas de las tres dimensiones (eficacia, eficiencia, satisfacción) que conocéis del Tema 1.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El <strong>número de requisitos exigidos</strong>, las <strong>metas de usabilidad</strong> concretas, los <strong>valores objetivo</strong> (porcentajes, tiempos) y el <strong>formato del entregable</strong> final de la Actividad B se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+
+    <h4>Cómo se reparte la sesión</h4>
+    <table class="data">
+      <caption>Propuesta de reparto de la sesión; los tiempos y el formato se publicarán en el aula virtual.</caption>
+      <thead>
+        <tr><th scope="col">Momento</th><th scope="col">Qué se hace</th><th scope="col">Dónde</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Bloque 1 · Requisitos</th><td>Contenido 1.1 a 1.6 y retos 1 y 2: de las necesidades a los requisitos funcionales</td><td>Presencial</td></tr>
+        <tr><th scope="row">Bloque 2 · Metas y accesibilidad</th><td>Contenido 1.7 a 1.11 y retos 3, 4 y 5: metas de usabilidad, SUS y requisitos y submetas de accesibilidad</td><td>Presencial</td></tr>
+        <tr><th scope="row">Bloque 3 · Cierre</th><td>Reto 6: trazabilidad, ensamblado y revisión de la especificación, con montaje repartido y revisión conjunta final</td><td>No presencial</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Distinguido <strong>necesidad, requisito y solución</strong> en casos reales.</li>
+      <li>Escrito <strong>requisitos funcionales</strong> derivados del análisis de tareas.</li>
+      <li>Fijado <strong>metas de usabilidad medibles</strong> (eficacia, eficiencia, satisfacción).</li>
+      <li>Elegido <strong>métricas</strong> de eficacia, eficiencia y satisfacción para las tareas clave.</li>
+      <li>Fijado <strong>niveles objetivo</strong> medibles (y el nivel actual cuando haya referente).</li>
+      <li>Preparado la <strong>SUS</strong> como instrumento de satisfacción.</li>
+      <li>Especificado <strong>requisitos de accesibilidad</strong> tomando las WCAG AA como fuente.</li>
+      <li>Convertido los requisitos de accesibilidad en <strong>metas comprobables</strong> (WCAG AA).</li>
+      <li>Montado una <strong>tabla de trazabilidad</strong> que conecta cada requisito con el contexto.</li>
+      <li><strong>Ensamblado y revisado</strong> la especificación de requisitos completa que cierra la Actividad B.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CI17 · garantizar usabilidad y accesibilidad</span>
+        <span class="pill">CG03 · calidad del sistema</span>
+        <span class="pill">CB04 · comunicar con precisión</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, especificando requisitos de usabilidad y accesibilidad y fijando objetivos medibles de ambos.</li>
+        <li><strong>De método:</strong> redacta requisitos verificables y trazables al contexto, base de la evaluación posterior, y define métricas e instrumentos de evaluación antes de diseñar, no después.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es la Actividad B, la diferencia entre necesidad, requisito y solución, los tipos de requisitos, su derivación trazable, cómo se redacta un requisito verificable, y cómo se convierten en metas medibles: las tres dimensiones y sus métricas, la tabla de metas, la SUS y las metas de accesibilidad.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: la Actividad B de principio a fin</h3>
+
+    <p>El proyecto es un proceso DCH con cuatro actividades. Cerrado el contexto de uso (A), llega la segunda: <strong>especificar los requisitos de usuario (B)</strong>.</p>
+    <p>Es la bisagra del proyecto: conecta el análisis (Tema 2) con el diseño (Tema 3).</p>
+
+    <h4>Qué hace la Actividad B</h4>
+    <ul>
+      <li><strong>Toma</strong> el contexto de uso documentado en la Actividad A.</li>
+      <li><strong>Lo convierte</strong> en una lista de lo que el sistema debe cumplir.</li>
+      <li><strong>Lo deja verificable</strong>, para poder comprobarlo en la evaluación (Actividad D).</li>
+    </ul>
+
+    <p>Sin esta actividad, el diseño no tendría contra qué medirse y la evaluación no sabría qué comprobar.</p>
+
+    <h4>Los dos pasos de hoy: escribir y cerrar</h4>
+    <p>La sesión construye la Actividad B en dos pasos: primero se <strong>escriben los requisitos</strong> y después se <strong>afinan y se cierran</strong>. El punto débil más habitual de una especificación está en los requisitos de usabilidad: si quedan como adjetivos, no sirven. Por eso los convertimos en números.</p>
+
+    <h4>Qué falta para cerrar la Actividad B</h4>
+    <ul>
+      <li>Dar a cada requisito de usabilidad una <strong>métrica</strong> y un <strong>valor objetivo</strong>.</li>
+      <li>Fijar el <strong>instrumento</strong> con el que se medirá (test, cuestionario, inspección).</li>
+      <li>Cerrar las <strong>metas de accesibilidad</strong> con las WCAG AA.</li>
+      <li><strong>Ensamblar</strong> todo en una especificación coherente y trazable.</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La Actividad B es la <strong>bisagra</strong> A → C: transforma «entender a las personas» en «qué debe cumplir el sistema». Los requisitos que escribís hoy serán la vara de medir del resto del proyecto. Cerrarla es dejar la especificación <strong>medible</strong>: cada requisito de usabilidad con su métrica y su objetivo, y cada requisito de accesibilidad anclado a un criterio WCAG comprobable.</p>
+    </div>
+  </section>
+
+  <section id="niveles" class="sec--v" aria-labelledby="niveles-h">
+    <h3 id="niveles-h"><span class="num" aria-hidden="true">1.2</span>Necesidad, requisito y solución: tres niveles</h3>
+
+    <p>Tres palabras que se confunden y que aquí son niveles distintos. Separarlas es la mitad del trabajo de especificar.</p>
+    <ul>
+      <li><strong>Necesidad:</strong> lo que la persona quiere lograr o el problema que tiene. Es el punto de partida.</li>
+      <li><strong>Requisito:</strong> lo que el sistema debe cumplir para satisfacer esa necesidad, escrito de forma verificable.</li>
+      <li><strong>Solución:</strong> la forma concreta de cumplir el requisito. Esto ya es diseño (Actividad C) y <strong>no</strong> va en el requisito.</li>
+    </ul>
+
+    <h4>La regla de oro: el requisito dice «qué», no «cómo»</h4>
+    <p>El error más común del principiante es colar la solución dentro del requisito. «El sistema tendrá un menú desplegable azul» no es un requisito: es una decisión de diseño disfrazada.</p>
+    <p>Un buen requisito describe el <strong>resultado</strong> que la persona necesita y deja libertad al diseño para encontrar la mejor forma de lograrlo.</p>
+    <p>Mezclar el «qué» con el «cómo» cierra puertas antes de tiempo y, además, hace que el requisito no se pueda evaluar con limpieza.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Necesidad → Requisito → Solución son tres niveles. El requisito vive en el intermedio: expresa <strong>qué debe lograr</strong> el sistema de forma verificable, no <strong>cómo</strong> lo hará. El «cómo» es diseño.</p>
+    </div>
+  </section>
+
+  <section id="tipos" class="sec--v" aria-labelledby="tipos-h">
+    <h3 id="tipos-h"><span class="num" aria-hidden="true">1.3</span>Tipos de requisitos: funcionales y no funcionales</h3>
+
+    <p>No todos los requisitos hablan de lo mismo. Dos grandes familias y, dentro de la segunda, los dos tipos que más importan aquí.</p>
+
+    <ol class="pillars">
+      <li><b>Funcionales — qué hace el sistema.</b> Las funciones o capacidades que debe ofrecer: «debe permitir cancelar una reserva», «debe enviar un comprobante».</li>
+      <li><b>No funcionales — cómo se comporta.</b> Cualidades de cómo se prestan esas funciones: rendimiento, seguridad, fiabilidad y, sobre todo, <strong>usabilidad</strong> y <strong>accesibilidad</strong>.</li>
+    </ol>
+
+    <p>De los no funcionales, dos son el corazón del DCH y de tu proyecto:</p>
+    <ul>
+      <li><strong>De usabilidad:</strong> metas medibles de eficacia, eficiencia y satisfacción. Ej.: «el 90 % de los usuarios completa el alta sin ayuda al primer intento». Con <strong>métricas</strong>, no adjetivos.</li>
+      <li><strong>De accesibilidad:</strong> condiciones para que el mayor número de personas pueda usar el sistema. Fuente clara y exigible: las <strong>WCAG nivel AA</strong>. Ej.: «todo el texto cumple el contraste mínimo de WCAG 2.1 AA».</li>
+    </ul>
+
+    <p>Contraste claro: «que sea fácil de usar» <strong>no es un requisito</strong> (no se puede comprobar); «que un usuario nuevo complete la compra en menos de tres pasos» <strong>sí</strong> lo es.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>En la familia ISO 9241, la usabilidad es eficacia, eficiencia y satisfacción <em>en un contexto de uso especificado</em>. Por eso un requisito de usabilidad casi se escribe solo a partir del contexto de la Actividad A: cada componente se vuelve una meta medible.</p>
+    </div>
+  </section>
+
+  <section id="derivacion" class="sec--v" aria-labelledby="derivacion-h">
+    <h3 id="derivacion-h"><span class="num" aria-hidden="true">1.4</span>De dónde salen: derivación y trazabilidad</h3>
+
+    <p>Un requisito no se inventa: se <strong>deriva</strong> del contexto de uso de la Actividad A. Esa cadena es lo que da rigor a la Actividad B.</p>
+
+    <ul class="cycle">
+      <li><b>Contexto de uso (Actividad A)</b>Usuarios, tareas, recursos y entorno: el material de partida.</li>
+      <li><b>Necesidad</b>Qué quiere lograr la persona y qué se lo impide.</li>
+      <li><b>Requisito</b>Enunciado concreto y verificable de lo que el sistema debe cumplir.</li>
+      <li><b>Criterio de evaluación (Actividad D)</b>Con qué se comprobará el sistema más adelante.</li>
+    </ul>
+
+    <p>La <strong>trazabilidad</strong> es que cada requisito pueda rastrearse hasta un dato real del contexto. Es lo que demuestra que no se lo inventó el equipo.</p>
+    <p>Si te preguntan «¿de dónde sale este requisito?», la respuesta debe estar en tu Actividad A. Requisitos sin origen son una bandera roja en la evaluación.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La cadena es <strong>contexto → necesidad → requisito → criterio de evaluación</strong>. Cada requisito trazable a un dato de la Actividad A demuestra rigor; un requisito huérfano delata que se improvisó.</p>
+    </div>
+  </section>
+
+  <section id="redaccion" class="sec--v" aria-labelledby="redaccion-h">
+    <h3 id="redaccion-h"><span class="num" aria-hidden="true">1.5</span>Cómo se redacta un buen requisito</h3>
+
+    <p>Un requisito bien escrito cumple cuatro cualidades. Si falla una, no sirve.</p>
+    <ul>
+      <li><strong>Verificable:</strong> se puede comprobar objetivamente si se cumple o no.</li>
+      <li><strong>No ambiguo:</strong> significa lo mismo para cualquiera que lo lea.</li>
+      <li><strong>Necesario (trazable):</strong> responde a una necesidad real del contexto.</li>
+      <li><strong>Alcanzable:</strong> es realista con los recursos del proyecto.</li>
+    </ul>
+
+    <h4>La cura de los adjetivos vagos: una métrica</h4>
+    <p>Cada adjetivo vago («rápido», «fácil», «intuitivo») debe sustituirse por una <strong>métrica</strong>. Comparad el mismo requisito sobre la app de transporte:</p>
+    <pre class="code" aria-label="Requisito mal y bien redactado"><code><span class="cm"># Requisito MAL (no verificable)</span>
+La app debe ser rápida y fácil de usar.
+
+<span class="cm"># Requisito BIEN (verificable y trazable)</span>
+<span class="kw">El sistema debe permitir</span> a un usuario nuevo
+comprar y validar un billete <span class="kw">en menos de 30 s</span>,
+operable <span class="kw">con una sola mano</span>.</code></pre>
+
+    <p>La plantilla de partida que conviene memorizar: «<strong>El sistema debe permitir a [usuario] [tarea] [en condiciones medibles]</strong>».</p>
+    <p>Fíjate en el verbo: un requisito se redacta con «<strong>debe</strong>». Si tu frase dice «sería bonito que…», todavía no es un requisito.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un buen requisito es <strong>verificable, no ambiguo, necesario y alcanzable</strong>. La técnica práctica es cambiar cada adjetivo por una métrica y usar el verbo «debe». Si no se puede comprobar, no es un requisito.</p>
+    </div>
+  </section>
+
+  <section id="gherkin" class="sec--v" aria-labelledby="gherkin-h">
+    <h3 id="gherkin-h"><span class="num" aria-hidden="true">1.6</span>Del «Entonces» de Gherkin al criterio de aceptación</h3>
+
+    <p>Buena noticia: parte del trabajo de hoy ya lo hicisteis en la Sesión 04. Cada <strong>Entonces</strong> de un escenario Gherkin es, casi tal cual, un <strong>criterio de aceptación</strong>.</p>
+    <p>Y un criterio de aceptación es la forma comprobable de un requisito.</p>
+
+    <pre class="code" aria-label="De Gherkin a requisito"><code><span class="cm"># Del Gherkin de la Sesión 04…</span>
+<span class="kw">Entonces</span> el sistema muestra el estado "Validado"
+<span class="kw">Y</span> descuenta un viaje del saldo
+
+<span class="cm"># …al requisito funcional de la Actividad B</span>
+<span class="kw">El sistema debe</span> confirmar la validación con un
+estado visible "Validado" y descontar un viaje del saldo.</code></pre>
+
+    <p>Así, el análisis de tareas no solo cerró la Actividad A: dejó <strong>medio escritos</strong> los requisitos de la Actividad B.</p>
+    <p>La cadena completa que recorréis es: <strong>escenario → HTA → Gherkin → requisito → criterio de evaluación</strong>.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>En la industria, los criterios de aceptación escritos en Gherkin acompañan a cada historia de usuario y se convierten en pruebas automatizadas. Lo que aquí enlazáis a mano —comportamiento verificable → requisito— es el flujo real de un equipo ágil.</p>
+    </div>
+  </section>
+
+  <section id="meta" class="sec--v" aria-labelledby="meta-h">
+    <h3 id="meta-h"><span class="num" aria-hidden="true">1.7</span>De requisito de usabilidad a meta medible</h3>
+
+    <p>Recordad del Tema 1: la usabilidad es un <strong>atributo de calidad</strong> (ISO/IEC 25010, ISO 9241-11), no un adorno. Por eso se especifica, se diseña y se mide, igual que cualquier requisito.</p>
+    <p>Una <strong>meta de usabilidad</strong> es un requisito de usabilidad expresado como objetivo <strong>cuantitativo</strong>: una métrica con un valor que se quiere alcanzar.</p>
+
+    <h4>El salto del adjetivo al número</h4>
+    <ul>
+      <li><strong>Requisito vago:</strong> «la app debe ser fácil de usar».</li>
+      <li><strong>Meta de usabilidad:</strong> «el 90 % de los usuarios nuevos completa el alta sin ayuda al primer intento».</li>
+    </ul>
+
+    <p>La meta no opina, <strong>mide</strong>. Por eso una buena meta de usabilidad casi se escribe sola a partir del contexto de la Actividad A.</p>
+    <p>«A mí me parece intuitivo» no es un dato; «8 de 9 participantes lo logran en menos de 2 minutos» sí.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una meta de usabilidad = una <strong>métrica</strong> + un <strong>valor objetivo</strong> + un <strong>instrumento</strong> para medirla. Es la forma de tratar la usabilidad como ingeniería y no como decoración.</p>
+    </div>
+  </section>
+
+  <section id="dimensiones" class="sec--v" aria-labelledby="dimensiones-h">
+    <h3 id="dimensiones-h"><span class="num" aria-hidden="true">1.8</span>Las tres dimensiones y sus métricas</h3>
+
+    <p>Las métricas se agrupan en las tres dimensiones de la usabilidad (ISO 9241-11). Cubrir las tres evita una visión parcial.</p>
+
+    <table class="data">
+      <caption>Las tres dimensiones de la usabilidad y sus métricas más habituales y fáciles de recoger.</caption>
+      <thead>
+        <tr><th scope="col">Dimensión</th><th scope="col">Responde a</th><th scope="col">Métricas habituales</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Eficacia</th><td>¿Logra el objetivo?</td><td>Tasa de éxito (% de tareas completadas), nº de errores, finalización con o sin ayuda</td></tr>
+        <tr><th scope="row">Eficiencia</th><td>¿A qué coste?</td><td>Tiempo en tarea, nº de pasos o clics frente a la ruta óptima</td></tr>
+        <tr><th scope="row">Satisfacción</th><td>¿Cómo de a gusto queda?</td><td>SUS, pregunta de facilidad (SEQ), valoraciones y comentarios</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Objetivo y subjetivo, de la mano</h4>
+    <p>Combinad métricas <strong>objetivas</strong> (tiempo, éxito, errores: lo que ocurre) con <strong>subjetivas</strong> (cuestionarios: lo que la persona siente).</p>
+    <p>Pueden discrepar, y esa discrepancia es valiosa: alguien completa la tarea rápido pero puntúa bajo porque el camino le resultó estresante.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>No hace falta medirlo todo. Tres métricas bien elegidas que respondan a vuestras preguntas valen más que veinte números que nadie usará. <strong>Elegir pocas y claras</strong> es ya una decisión de diseño.</p>
+    </div>
+  </section>
+
+  <section id="tabla" class="sec--v" aria-labelledby="tabla-h">
+    <h3 id="tabla-h"><span class="num" aria-hidden="true">1.9</span>La tabla de metas: niveles actual, objetivo y óptimo</h3>
+
+    <p>La forma profesional de fijar metas es una <strong>tabla de objetivos de usabilidad</strong>. Para cada métrica se anotan tres niveles de referencia.</p>
+
+    <ul class="pillars">
+      <li><b>Nivel actual.</b> El valor que da hoy el sistema de partida (o un referente). Es la línea base contra la que medir la mejora.</li>
+      <li><b>Nivel objetivo.</b> El valor que el proyecto se compromete a alcanzar. Es <strong>la</strong> meta.</li>
+      <li><b>Nivel óptimo.</b> El mejor valor razonablemente posible. Sirve de aspiración, no de obligación.</li>
+    </ul>
+
+    <table class="data">
+      <caption>Ejemplo de tabla de metas de usabilidad para la tarea de validar el billete.</caption>
+      <thead>
+        <tr><th scope="col">Métrica</th><th scope="col">Instrumento</th><th scope="col">Actual</th><th scope="col">Objetivo</th><th scope="col">Óptimo</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Tasa de éxito (eficacia)</th><td>Test de tarea</td><td>60 %</td><td>≥ 90 %</td><td>100 %</td></tr>
+        <tr><th scope="row">Tiempo en tarea (eficiencia)</th><td>Cronometraje</td><td>70 s</td><td>≤ 30 s</td><td>≤ 20 s</td></tr>
+        <tr><th scope="row">Satisfacción</th><td>SUS</td><td>55</td><td>≥ 70</td><td>≥ 80</td></tr>
+      </tbody>
+    </table>
+
+    <p>El nivel actual no siempre existe (si no hay sistema previo). Lo importante es el <strong>objetivo</strong>: es el compromiso que evaluaréis en la Actividad D.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Una meta sin <strong>nivel objetivo</strong> no es una meta. La tabla actual/objetivo/óptimo convierte cada métrica en un compromiso comprobable y deja claro qué significa «haberlo conseguido».</p>
+    </div>
+  </section>
+
+  <section id="sus" class="sec--v" aria-labelledby="sus-h">
+    <h3 id="sus-h"><span class="num" aria-hidden="true">1.10</span>La SUS: medir la satisfacción</h3>
+
+    <p>La satisfacción parece lo más difícil de medir, pero hay un instrumento estándar, gratuito y rapidísimo: la <strong>System Usability Scale (SUS)</strong>.</p>
+    <ul>
+      <li>Son <strong>10 afirmaciones</strong> sobre el sistema, respondidas en una escala de <strong>1 a 5</strong>.</li>
+      <li>Alternan <strong>tono positivo y negativo</strong>, para evitar respuestas automáticas.</li>
+      <li>Con una fórmula sencilla se transforman en una <strong>puntuación de 0 a 100</strong>.</li>
+      <li>La media de referencia es <strong>≈ 68</strong>: por encima, bien; por debajo, hay trabajo.</li>
+    </ul>
+
+    <p>Cuidado con dos malentendidos: ese 100 <strong>no</strong> es un porcentaje ni una nota escolar, y la SUS mide <strong>satisfacción percibida</strong>, no eficacia. Sirve sobre todo para <strong>comparar</strong> versiones.</p>
+    <p>Para que la puntuación sea comparable, no cambiéis el orden ni la redacción de las preguntas estándar.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>La SUS se diseñó en los años 80 como un cuestionario «rápido y sucio», y sigue siendo de los más usados del mundo por su sencillez y robustez. Podéis consultar las 10 afirmaciones y el cálculo en el Nielsen Norman Group (en la webgrafía del plan docente).</p>
+    </div>
+  </section>
+
+  <section id="accesibilidad" class="sec--v" aria-labelledby="accesibilidad-h">
+    <h3 id="accesibilidad-h"><span class="num" aria-hidden="true">1.11</span>Metas de accesibilidad: WCAG AA como objetivo</h3>
+
+    <p>Las metas de accesibilidad son más fáciles de fijar que las de usabilidad: el objetivo ya está escrito y es exigible.</p>
+    <p>El objetivo del proyecto es la <strong>conformidad con las WCAG nivel AA</strong>, respaldada por la EN 301 549 y la Directiva (UE) 2019/882.</p>
+
+    <h4>Cómo se vuelve comprobable</h4>
+    <ul>
+      <li>La meta global: «el sistema cumple los criterios de conformidad <strong>WCAG 2.1 AA</strong>».</li>
+      <li>Cada criterio concreto (contraste 1.4.3, teclado 2.1.1, etiquetas 3.3.2…) es una <strong>submeta verificable</strong>.</li>
+      <li>El instrumento de medida es la <strong>evaluación de accesibilidad</strong> que practicasteis en la Sesión 01.</li>
+    </ul>
+
+    <p>Por eso la accesibilidad no se «mide al final»: se fija como meta ahora (Actividad B) para diseñarla desde la Actividad C.</p>
+    <p>Y recordad el mínimo no negociable: si el prototipo no supera la revisión AA, no se superan los mínimos del bloque del proyecto.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La meta de accesibilidad ya viene redactada: <strong>WCAG AA</strong>. Vuestro trabajo es elegir los criterios relevantes para vuestras tareas y dejarlos como submetas comprobables con el método de la Sesión 01.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Seis retos para convertir el contexto de la Actividad A en una especificación de requisitos completa y medible: de la queja a la necesidad, y de ahí a requisitos funcionales, metas de usabilidad, SUS, accesibilidad y trazabilidad, hasta ensamblar y revisar el entregable de la Actividad B.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · De la queja a la necesidad</h3>
+
+    <p>Antes de escribir requisitos, repasad qué necesidades reveló vuestra investigación.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1 · Lista de necesidades</span>
+      <p>Recuperad el journey map y el HTA de la Actividad A. Extraed una lista de <strong>necesidades</strong> de la persona primaria (qué quiere lograr y qué se lo impide), una por cada punto de dolor detectado.</p>
+    </div>
+
+    <p>Recordad la distinción de niveles al hacerlo:</p>
+    <ul>
+      <li>Una <strong>necesidad</strong> describe lo que la persona quiere, no una función.</li>
+      <li>Cada <strong>punto de dolor</strong> del journey map suele esconder una necesidad.</li>
+      <li>Aún <strong>no</strong> escribís soluciones ni pantallas: solo necesidades.</li>
+    </ul>
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Escribid los requisitos funcionales</h3>
+
+    <p>Pasad de las necesidades (y de las operaciones del HTA) a lo que el sistema debe permitir.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Qué hace el sistema</span>
+      <p>Escribid los <strong>requisitos funcionales</strong> con la plantilla «El sistema debe permitir a [usuario] [tarea]». Apoyaos en las operaciones del HTA y en los «Entonces» de vuestros Gherkin.</p>
+    </div>
+
+    <p>Comprobaciones de cada requisito funcional:</p>
+    <ul>
+      <li>¿Describe <strong>qué</strong> hace el sistema, no <strong>cómo</strong> (sin pantallas ni botones)?</li>
+      <li>¿Usa el verbo <strong>«debe»</strong>?</li>
+      <li>¿Se puede <strong>rastrear</strong> a una tarea o necesidad de la Actividad A?</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Fijad metas de usabilidad medibles</h3>
+
+    <p>Ahora lo más exigente: convertir «que sea fácil» en números que se puedan comprobar. Se hace en tres pasos: decidir qué medir, redactar las metas y fijar sus niveles.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3a · Una métrica por dimensión</span>
+      <p>Para vuestra tarea clave, elegid <strong>al menos una métrica de cada dimensión</strong>: eficacia (p. ej. tasa de éxito), eficiencia (p. ej. tiempo) y satisfacción (p. ej. SUS o SEQ). Definid el criterio de «tarea completada».</p>
+    </div>
+
+    <p>Recordatorios al elegir:</p>
+    <ul>
+      <li>Definid <strong>el éxito de antemano</strong>: «¿qué significa que la tarea está completada?».</li>
+      <li>Pocas métricas, bien elegidas, mejor que muchas inservibles.</li>
+      <li>Que respondan a una <strong>pregunta real</strong> de vuestro proyecto, no a rellenar tabla.</li>
+    </ul>
+
+    <div class="box challenge">
+      <span class="label">Reto 3b · Métricas, no adjetivos</span>
+      <p>Escribid 2–3 <strong>metas de usabilidad</strong> de la tarea clave, con métricas de <strong>eficacia</strong> (¿lo logran?), <strong>eficiencia</strong> (¿en cuánto tiempo/pasos?) y <strong>satisfacción</strong> (¿cómo lo valoran?).</p>
+    </div>
+
+    <p>Plantillas por pilar (rellenad los valores con vuestro contexto):</p>
+    <ul>
+      <li><strong>Eficacia:</strong> «el __ % de los usuarios completa [tarea] al primer intento».</li>
+      <li><strong>Eficiencia:</strong> «la tarea se completa en menos de __ segundos / __ pasos».</li>
+      <li><strong>Satisfacción:</strong> «la valoración media de facilidad es ≥ __ sobre 5».</li>
+    </ul>
+
+    <div class="box challenge">
+      <span class="label">Reto 3c · Tabla actual/objetivo/óptimo</span>
+      <p>Construid la <strong>tabla de metas</strong> de vuestra tarea clave: métrica, instrumento, nivel actual (si lo hay), <strong>nivel objetivo</strong> y nivel óptimo. Justificad de dónde sale cada objetivo.</p>
+    </div>
+
+    <p>Para que los objetivos sean razonables:</p>
+    <ul>
+      <li>Ánclalos en el <strong>contexto</strong> (un usuario con prisa necesita tiempos más exigentes).</li>
+      <li>Sed <strong>ambiciosos pero alcanzables</strong>: un 100 % de éxito casi nunca es realista.</li>
+      <li>El objetivo es lo que <strong>os comprometéis</strong> a demostrar en la Actividad D.</li>
+    </ul>
+    <p>Estas metas serán literalmente lo que mediréis en el test de la Actividad D.</p>
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Preparad la SUS para la satisfacción</h3>
+
+    <p>Dejad lista la herramienta con la que mediréis la satisfacción en el test de la Actividad D.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4 · SUS lista para usar</span>
+      <p>Localizad las <strong>10 afirmaciones estándar</strong> de la SUS y preparad el formulario que pasaréis. Decidid vuestro <strong>umbral objetivo</strong> (por ejemplo, SUS ≥ 70) y dejadlo escrito en la tabla de metas.</p>
+    </div>
+
+    <p>Comprobaciones sobre la SUS:</p>
+    <ul>
+      <li>No cambiéis <strong>orden ni redacción</strong> de las preguntas, para que sea comparable.</li>
+      <li>Recordad la escala (1–5) y el tono alternado.</li>
+      <li>Tened claro que el resultado (0–100) <strong>no es un porcentaje</strong>.</li>
+    </ul>
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Convertid la accesibilidad en requisitos y metas comprobables</h3>
+
+    <p>Aquí tenéis una ventaja: no hay que inventar nada. Las WCAG ya están escritas como requisitos verificables. Vuestro trabajo es elegir los criterios que importan y dejarlos como metas que se puedan comprobar.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5a · WCAG como fuente</span>
+      <p>Seleccionad 4–5 <strong>criterios WCAG nivel AA</strong> relevantes para vuestras tareas (contraste, teclado, etiquetas, errores) y conviértelos en requisitos de accesibilidad del proyecto, citando el criterio.</p>
+    </div>
+
+    <div class="box challenge">
+      <span class="label">Reto 5b · Submetas WCAG AA</span>
+      <p>Convertid esos requisitos de accesibilidad en <strong>submetas comprobables</strong>: cada una con su criterio WCAG (nivel AA) y el modo de verificarla (herramienta o comprobación manual de la Sesión 01).</p>
+    </div>
+
+    <p>Recordad la Sesión 01: ya sabéis detectar estas barreras. Ahora las fijáis como requisitos y submetas antes de diseñar. Ejemplos listos para evaluar:</p>
+    <ul>
+      <li><strong>Contraste:</strong> «todo el texto cumple un contraste mínimo conforme a WCAG 2.1 AA (1.4.3)» → se verifica con medidor de contraste.</li>
+      <li><strong>Teclado:</strong> «toda función es operable solo con teclado (2.1.1)» → prueba manual de teclado.</li>
+      <li><strong>Etiquetas:</strong> «todo campo de formulario tiene etiqueta asociada (3.3.2)» → inspección con WAVE/axe.</li>
+    </ul>
+    <p>El nivel AA no es opcional: es un requisito mínimo del bloque del proyecto.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Cada criterio de conformidad WCAG ya está redactado de forma verificable, y en la UE lo respaldan la Directiva 2019/882 y la EN 301 549. Por eso las WCAG son una auténtica «fábrica de requisitos» de accesibilidad lista para usar.</p>
+    </div>
+  </section>
+
+  <section id="reto6" class="sec--p" aria-labelledby="reto6-h">
+    <h3 id="reto6-h"><span class="num" aria-hidden="true">2.6</span>Reto 6 · Trazabilidad, ensamblado y revisión de la especificación</h3>
+
+    <p>Última tarea: demostrar que ningún requisito se inventó, conectándolo con su origen, y juntar requisitos funcionales, metas de usabilidad y metas de accesibilidad en un solo documento. Con ello se cierra la Actividad B.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 6a · Cada requisito a su origen</span>
+      <p>Construid una <strong>tabla de trazabilidad</strong> con una fila por requisito: identificador, tipo, enunciado, dato de la Actividad A del que sale y cómo se verificará. Marcad cualquier requisito sin origen claro.</p>
+    </div>
+
+    <p>Una plantilla mínima de la tabla:</p>
+    <pre class="code" aria-label="Plantilla de tabla de trazabilidad"><code>ID    | Tipo          | Requisito           | Origen (Actividad A) | Verificación
+RF-01 | Funcional     | El sistema debe...  | Tarea 2.2 (HTA)     | Test de tarea
+RU-01 | Usabilidad    | El 90% completa...  | Journey: dolor X    | Métrica en test
+RA-01 | Accesibilidad | Contraste WCAG AA   | Usuario c/ baja     | Inspección AA
+                                                 visión</code></pre>
+    <p>Si una fila no tiene origen, o falta el requisito, o sobra: en ambos casos, a revisar.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 6b · Cierre de la Actividad B</span>
+      <p>Reunid <strong>requisitos funcionales + tabla de metas de usabilidad + submetas de accesibilidad</strong> en una especificación única. Revisad que todo siga siendo <strong>trazable</strong> al contexto de la Actividad A.</p>
+    </div>
+
+    <p>Lista de comprobación antes de entregar:</p>
+    <ul>
+      <li>¿Cada requisito de usabilidad tiene <strong>métrica, instrumento y objetivo</strong>?</li>
+      <li>¿La <strong>accesibilidad AA</strong> está fijada como meta, no solo mencionada?</li>
+      <li>¿Todo es <strong>trazable</strong> a un dato de la Actividad A?</li>
+      <li>¿Podríais <strong>evaluar</strong> cada punto con lo que habéis definido?</li>
+    </ul>
+    <p>Parte de este reto es trabajo no presencial: repartid el montaje y haced una revisión conjunta final.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.7</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>Escribir requisitos y fijar metas es ejercer a la vez varias competencias del plan docente: garantizar usabilidad y accesibilidad (CI17), asegurar la calidad (CG03) y comunicar con precisión (CB04).</p>
+    <p>Un requisito verificable y una meta medible son la forma profesional de poder <strong>demostrar</strong> después que el sistema sirve a las personas, no solo de afirmarlo: es tratar la usabilidad y la accesibilidad como <strong>atributos de calidad</strong>.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes pasar del análisis al código con requisitos vagos en la cabeza. Si lo haces, descubrirás los desacuerdos cuando ya esté construido.</p>
+    <p>Puedes diseñar sin metas y confiar en que «quede bien». Si lo haces, no tendrás forma de saber si lo conseguiste ni de defenderlo ante nadie.</p>
+    <p>Escribir requisitos verificables y trazables y fijar metas medibles —barato, en una lista y en una tabla— es lo que separa «creo que esto va bien» de «esto cumple estas condiciones, y puedo probarlo»; lo que convierte «creo que es usable» en «cumple estos objetivos, y aquí están los datos».</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Decidir escribir requisitos <strong>verificables y accesibles</strong> y fijar <strong>metas medibles</strong>, en cada proyecto que firmes, será tuyo. Lo que no tiene meta no se puede evaluar ni mejorar: es la diferencia entre afirmar que un sistema es bueno y poder demostrarlo con datos.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: se completa la Actividad B</h2>
+    <p class="lead">Qué produce la Actividad B en tu proyecto, cómo queda la especificación completa, qué se entrega, por qué los requisitos y las metas son la vara de medir y el contrato con la evaluación y cómo enlazan con el diseño de la Actividad C.</p>
+  </div>
+
+  <section id="actividad" class="sec--c" aria-labelledby="actividad-h">
+    <h3 id="actividad-h"><span class="num" aria-hidden="true">3.1</span>La especificación de requisitos como entrega</h3>
+
+    <p>La Actividad B se materializa en una <strong>especificación de requisitos de usuario</strong>: la lista de lo que el sistema debe cumplir, con sus metas de usabilidad y accesibilidad.</p>
+    <p>Es la entrega que conecta el análisis del Tema 2 con el prototipado del Tema 3. Con esta sesión se cierra la <strong>Actividad B</strong>, el segundo checkpoint obligatorio: la especificación queda completa y medible.</p>
+
+    <h4>Lo que producís en esta sesión</h4>
+    <ul>
+      <li>La lista de <strong>necesidades</strong> derivadas del contexto.</li>
+      <li>Los <strong>requisitos funcionales, de usabilidad y de accesibilidad</strong>.</li>
+      <li>La <strong>tabla de trazabilidad</strong> que los conecta con la Actividad A.</li>
+    </ul>
+
+    <ul class="cycle">
+      <li><b>Requisitos funcionales</b>Qué debe permitir el sistema, derivado de las tareas.</li>
+      <li><b>Metas de usabilidad</b>Métricas con niveles objetivo y sus instrumentos.</li>
+      <li><b>Metas de accesibilidad</b>Submetas WCAG AA comprobables.</li>
+      <li><b>Trazabilidad</b>Cada requisito y meta, anclado a un dato de la Actividad A.</li>
+    </ul>
+
+    <p>El valor está en que todo sea <strong>verificable</strong>: una especificación que se pueda evaluar es media evaluación ya preparada. Guardadlo en la bitácora: la trazabilidad es parte del valor evaluable.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega en la Actividad B</h3>
+
+    <p>El entregable reúne las tres familias de requisitos, cada una con su origen en el contexto y ya medible, más la trazabilidad.</p>
+
+    <table class="data">
+      <caption>Contenido del entregable completo de la Actividad B: qué se entrega, de dónde sale, su forma verificable y con qué se mide.</caption>
+      <thead>
+        <tr><th scope="col">Componente</th><th scope="col">Qué entregar</th><th scope="col">De dónde sale</th><th scope="col">Forma verificable</th><th scope="col">Se mide con</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Requisitos funcionales</th><td>Lista de funciones que el sistema debe ofrecer</td><td>Tareas / HTA (Actividad A)</td><td>«El sistema debe permitir…»</td><td>Prueba de tarea (Actividad D)</td></tr>
+        <tr><th scope="row">Metas de usabilidad</th><td>Metas medibles de eficacia, eficiencia y satisfacción</td><td>Usuarios y entorno (Actividad A)</td><td>Métrica + nivel objetivo</td><td>Test con usuarios y SUS</td></tr>
+        <tr><th scope="row">Metas de accesibilidad</th><td>Conformidad con WCAG 2.1 nivel AA</td><td>Usuarios diversos / WCAG · EN 301 549</td><td>Criterios WCAG AA</td><td>Inspección de accesibilidad</td></tr>
+        <tr><th scope="row">Trazabilidad</th><td>Tabla requisito → contexto</td><td>Actividad A</td><td>Tabla requisito → contexto</td><td>Revisión documental</td></tr>
+      </tbody>
+    </table>
+
+    <p>Recordad los mínimos del proyecto: la entrega es un <strong>checkpoint obligatorio</strong>, todo requisito debe ser <strong>trazable</strong> y el nivel <strong>AA</strong> de accesibilidad es irrenunciable.</p>
+  </section>
+
+  <section id="vara" class="sec--c" aria-labelledby="vara-h">
+    <h3 id="vara-h"><span class="num" aria-hidden="true">3.3</span>Requisitos y metas: vara de medir y contrato con la evaluación</h3>
+
+    <p>Los requisitos no son un trámite: son la <strong>vara de medir</strong> de todo lo que viene.</p>
+    <p>En la Actividad D evaluaréis el prototipo <strong>contra esta lista</strong>. Requisitos vagos hoy significan una evaluación imposible mañana.</p>
+
+    <ul>
+      <li>Cada <strong>requisito funcional</strong> se comprobará con una prueba de tarea.</li>
+      <li>Cada <strong>meta de usabilidad</strong> se medirá en el test con usuarios.</li>
+      <li>Cada <strong>requisito de accesibilidad</strong> se verificará con la revisión WCAG AA.</li>
+    </ul>
+    <p>Por eso invertir hoy en métricas claras es invertir en una evaluación posible.</p>
+
+    <h4>Las metas, un contrato con vosotros mismos</h4>
+    <p>Las metas que fijáis hoy son, en realidad, un <strong>contrato</strong> con vosotros mismos: lo que prometéis demostrar en la Actividad D.</p>
+
+    <pre class="code" aria-label="De meta de usabilidad a prueba en la Actividad D"><code><span class="cm"># Meta fijada hoy (Actividad B)</span>
+Tasa de éxito de "validar billete" <span class="kw">≥ 90 %</span>
+
+<span class="cm"># Prueba que harás en la Actividad D</span>
+<span class="kw">Test</span> con ~5 usuarios → <span class="kw">medir</span> % que completa la tarea
+→ comparar con el objetivo (≥ 90 %)</code></pre>
+
+    <p>Por eso una meta vaga hoy hace imposible la evaluación mañana: no hay nada contra qué comparar.</p>
+    <p>Y una meta clara hace que la evaluación sea casi mecánica: medir, comparar con el objetivo, informar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Lo que no se puede medir, no se puede evaluar. Un requisito verificable hoy es una prueba realizable en la Actividad D; un adjetivo vago hoy es una discusión sin fin mañana. Cada meta de la Actividad B se convierte en una prueba de la Actividad D: fijar buenas metas hoy es escribir, por adelantado, el guion de vuestra propia evaluación.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.4</span>Hacia la Actividad C (soluciones de diseño)</h3>
+
+    <p>Con la Actividad B cerrada, termina el Tema 2 y el análisis. Con los requisitos y las metas sobre la mesa, el proyecto entra en su fase creativa: diseñar soluciones que los cumplan.</p>
+
+    <ul class="cycle">
+      <li><b>Actividad A (cerrada)</b>Contexto de uso: problema, usuarios, escenarios y tareas.</li>
+      <li><b>Actividad B (cerrada hoy)</b>Requisitos verificables y metas de usabilidad y accesibilidad.</li>
+      <li><b>Actividad C · Diseño</b>Diseñáis prototipos (baja, media y alta fidelidad) que cumplen esos requisitos y metas.</li>
+      <li><b>Actividad D · Evaluación</b>Comprobáis con usuarios y verificáis cada requisito y cada meta que hoy fijáis.</li>
+    </ul>
+
+    <p>Fijaos en el detalle: los requisitos marcan la frontera entre el «qué» (terminado en B) y el «cómo» (que empieza en C). A partir de aquí ya podéis hablar de pantallas, pero con un norte claro: cada decisión de diseño deberá servir a una meta concreta.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>Pasar de la investigación a una especificación de requisitos verificables, y cerrar la fase de definición con metas medibles antes de diseñar, es justo lo que hace un equipo profesional al cerrar el <em>discovery</em> y abrir el <em>delivery</em>. Habéis completado la primera mitad de un proyecto de UX real, con una especificación trazable que cualquier equipo podría tomar y diseñar contra ella.</p>
+    </div>
+  </section>
+
+  <!-- ============ COMPRUEBA ============ -->
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Qué actividad del DCH es esta y qué posición ocupa?</summary>
+      <p>Es la Actividad B, «especificar los requisitos de usuario», la segunda del ciclo (A → B → C → D). Convierte el contexto de uso en requisitos verificables que guían el diseño y la evaluación.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué diferencia hay entre necesidad, requisito y solución?</summary>
+      <p>La necesidad es lo que la persona quiere lograr; el requisito es lo que el sistema debe cumplir, escrito de forma verificable; la solución es la forma concreta de cumplirlo (ya es diseño). El requisito dice «qué», no «cómo».</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué «que sea fácil de usar» no es un requisito?</summary>
+      <p>Porque no se puede comprobar objetivamente: «fácil» significa cosas distintas para cada persona. Un requisito necesita una condición verificable, por ejemplo «el 90 % completa la tarea al primer intento».</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué es la trazabilidad y por qué importa?</summary>
+      <p>Que cada requisito pueda rastrearse hasta un dato real del contexto de uso (Actividad A). Demuestra que el requisito no se inventó y permite justificarlo en la evaluación.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué se dice que las WCAG son una «fuente de requisitos»?</summary>
+      <p>Porque cada criterio de conformidad WCAG (nivel AA) ya está redactado de forma verificable y puede adoptarse como requisito de accesibilidad. Además, los respaldan la Directiva 2019/882 y la EN 301 549.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué tres elementos definen una meta de usabilidad?</summary>
+      <p>Una métrica, un valor objetivo y un instrumento para medirla. Sin valor objetivo no hay meta; sin instrumento no se puede comprobar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cuáles son las tres dimensiones y una métrica de cada una?</summary>
+      <p>Eficacia (tasa de éxito), eficiencia (tiempo en tarea o nº de pasos) y satisfacción (SUS o SEQ). Conviene cubrir las tres y combinar métricas objetivas y subjetivas.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué niveles tiene una tabla de metas y cuál es el compromiso?</summary>
+      <p>Nivel actual (línea base), nivel objetivo (el compromiso a alcanzar) y nivel óptimo (aspiración). El objetivo es lo que se evaluará en la Actividad D.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué mide la SUS y qué errores conviene evitar?</summary>
+      <p>Mide la satisfacción percibida en una puntuación de 0 a 100 (media ≈ 68). No es un porcentaje ni mide eficacia, y no debe cambiarse el orden ni la redacción de sus 10 ítems si se quiere comparar.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué las metas de accesibilidad son más fáciles de fijar?</summary>
+      <p>Porque el objetivo ya está escrito y es exigible: la conformidad WCAG nivel AA. Basta elegir los criterios relevantes y dejarlos como submetas comprobables con el método de la Sesión 01.</p>
+    </details>
+  </section>
+
+  <!-- ============ GLOSARIO ============ -->
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Actividad B (DCH)</dt>
+      <dd>«Especificar los requisitos de usuario»: segunda actividad del ciclo del DCH (ISO 9241-210). Convierte el contexto de uso en requisitos verificables.</dd>
+      <dt>Necesidad de usuario</dt>
+      <dd>Lo que una persona quiere lograr o el problema que tiene. Punto de partida; aún no es un requisito.</dd>
+      <dt>Requisito de usuario</dt>
+      <dd>Expresión concreta y verificable de lo que el sistema debe cumplir para satisfacer una necesidad. Dice «qué», no «cómo».</dd>
+      <dt>Requisito funcional</dt>
+      <dd>Describe una función o capacidad que el sistema debe ofrecer (qué hace el sistema).</dd>
+      <dt>Requisito no funcional</dt>
+      <dd>Describe una cualidad del comportamiento del sistema (cómo se comporta): rendimiento, seguridad, usabilidad, accesibilidad.</dd>
+      <dt>Requisito de usabilidad</dt>
+      <dd>Meta medible de eficacia, eficiencia o satisfacción para un contexto de uso especificado.</dd>
+      <dt>Requisito de accesibilidad</dt>
+      <dd>Condición para que el mayor número de personas pueda usar el sistema; en esta asignatura, con las WCAG nivel AA como fuente.</dd>
+      <dt>Trazabilidad</dt>
+      <dd>Propiedad por la que cada requisito puede rastrearse hasta un dato del contexto de uso del que se deriva.</dd>
+      <dt>Criterio de aceptación</dt>
+      <dd>Forma comprobable de un requisito; en BDD, el «Entonces» de un escenario Gherkin.</dd>
+      <dt>Verificable / no ambiguo / necesario / alcanzable</dt>
+      <dd>Las cuatro cualidades de un requisito bien redactado.</dd>
+      <dt>Meta de usabilidad</dt>
+      <dd>Requisito de usabilidad expresado como objetivo cuantitativo: una métrica con un valor objetivo y un instrumento de medida.</dd>
+      <dt>Eficacia · Eficiencia · Satisfacción</dt>
+      <dd>Las tres dimensiones de la usabilidad (ISO 9241-11): lograr el objetivo, a qué coste y cómo de a gusto queda la persona.</dd>
+      <dt>Tasa de éxito</dt>
+      <dd>Métrica de eficacia: porcentaje de tareas completadas correctamente sobre el total de intentos.</dd>
+      <dt>Tiempo en tarea</dt>
+      <dd>Métrica de eficiencia: cuánto tarda la persona en completar una tarea.</dd>
+      <dt>Nivel actual / objetivo / óptimo</dt>
+      <dd>Los tres valores de referencia de una meta: la línea base, el compromiso a alcanzar y la mejor cota razonable.</dd>
+      <dt>SUS (System Usability Scale)</dt>
+      <dd>Cuestionario de 10 ítems (escala 1–5, tono alternado) que da una puntuación de satisfacción de 0 a 100. Media de referencia ≈ 68.</dd>
+      <dt>SEQ (pregunta de facilidad)</dt>
+      <dd>Single Ease Question: una sola pregunta, tras cada tarea, sobre lo fácil o difícil que resultó (normalmente 1–7).</dd>
+      <dt>Métrica objetiva / subjetiva</dt>
+      <dd>Objetiva: lo que ocurre (tiempo, éxito, errores). Subjetiva: lo que la persona siente (cuestionarios).</dd>
+      <dt>Meta de accesibilidad</dt>
+      <dd>Objetivo de accesibilidad del proyecto; en esta asignatura, la conformidad con las WCAG nivel AA.</dd>
+    </dl>
+  </section>
+
+  <!-- ============ RESUMEN ============ -->
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>La <strong>Actividad B</strong> convierte el contexto de uso de la Actividad A en requisitos verificables: es la bisagra A → C. Esta sesión la recorre entera: escribir los requisitos y cerrarlos dejando la especificación <strong>medible</strong>.</li>
+        <li><strong>Necesidad → requisito → solución</strong> son tres niveles; el requisito dice <strong>qué</strong>, no <strong>cómo</strong>.</li>
+        <li>Dos familias: <strong>funcionales</strong> (qué hace) y <strong>no funcionales</strong> (cómo); de estos, usabilidad y accesibilidad son el corazón del DCH.</li>
+        <li>Los requisitos se <strong>derivan</strong> del contexto y deben ser <strong>trazables</strong>: cada uno apunta a un dato de la Actividad A.</li>
+        <li>Un buen requisito es <strong>verificable, no ambiguo, necesario y alcanzable</strong>; cambia cada adjetivo por una <strong>métrica</strong>.</li>
+        <li>Cada <strong>«Entonces» de Gherkin</strong> (Sesión 04) es ya un criterio de aceptación: el trabajo se reaprovecha.</li>
+        <li>Una <strong>meta de usabilidad</strong> = métrica + valor objetivo + instrumento. Convierte el adjetivo en número.</li>
+        <li>Tres dimensiones (ISO 9241-11): <strong>eficacia</strong> (tasa de éxito), <strong>eficiencia</strong> (tiempo, pasos) y <strong>satisfacción</strong> (SUS, SEQ).</li>
+        <li>La <strong>tabla de metas</strong> fija niveles actual, objetivo y óptimo; el objetivo es el compromiso a demostrar.</li>
+        <li>La <strong>SUS</strong> mide satisfacción percibida (0–100, media ≈ 68); no es un porcentaje y sirve para comparar.</li>
+        <li>Las <strong>WCAG nivel AA</strong> son una fuente directa de requisitos y metas de accesibilidad ya verificables, con submetas comprobables; el nivel AA es un mínimo del proyecto.</li>
+        <li>Los requisitos y las metas son la <strong>vara de medir</strong> y un contrato con la evaluación: cada meta de hoy es una <strong>prueba de la Actividad D</strong>.</li>
+        <li>Se cierra el Tema 2 y el análisis; el proyecto entra en el <strong>diseño (Actividad C)</strong>, ahora sí con pantallas.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCIAS ============ -->
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book: Agile UX Design for a Quality User Experience</em>. 3.ª ed. Morgan Kaufmann, 2025. (Requisitos de UX, objetivos y métricas de usabilidad.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Establecimiento de requisitos; metas de usabilidad y medición.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004.</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014.</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Criterios medibles de usabilidad.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="7">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em>.</li>
+      <li>UNE-EN ISO 9241-11. <em>Usabilidad: eficacia, eficiencia y satisfacción en un contexto de uso especificado</em> (ISO 9241-11:2018).</li>
+      <li>ISO/IEC 25010. <em>Modelos de calidad de producto software (SQuaRE)</em>; usabilidad y accesibilidad como características de calidad.</li>
+      <li>UNE-EN 301&nbsp;549 y W3C-WAI, <em>WCAG 2.1</em> (nivel AA). Directiva (UE) 2019/882.</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="11">
+      <li>Nielsen Norman Group. <em lang="en">Measuring Perceived Usability with the SUS</em>. <a href="https://www.nngroup.com/articles/measuring-perceived-usability/" target="_blank" rel="noopener">nngroup.com</a>.</li>
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a>. Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 05 de laboratorio: <em>Requisitos de usuario y metas de usabilidad y accesibilidad (Actividad B completa)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>

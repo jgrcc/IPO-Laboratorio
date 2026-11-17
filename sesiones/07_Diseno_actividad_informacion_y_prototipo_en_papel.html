@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sesión 07 de laboratorio: diseño de la actividad y de la información y prototipo en papel (inicio de la Actividad C). Asignatura Diseño e Interacción en Sistemas de Información. Escuela Politécnica, Universidad de Extremadura.">
+<title>Sesión 07 · Diseño de la actividad, de la información y prototipo en papel · Laboratorio · DISI (UEx)</title>
+<link rel="stylesheet" href="estilos_laboratorio.css">
+</head>
+<body>
+<div class="topstrip" aria-hidden="true"></div>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+
+<header class="top">
+  <div class="wrap">
+    <span class="labtag"><span class="dot" aria-hidden="true"></span>Sesión de laboratorio</span>
+    <p class="eyebrow">Sesión 07 · Material de apoyo · Inicio de la Actividad C</p>
+    <h1>Diseño de la actividad y de la información, y prototipo en papel
+      <span class="sub">Decidir cómo interactúa la persona y cómo se organiza lo que ve, y materializarlo por primera vez en papel, probado con el Mago de Oz</span>
+    </h1>
+    <ul class="meta-grid">
+      <li><b>Asignatura</b>Diseño e Interacción en Sistemas de Información (501282)</li>
+      <li><b>Titulación</b>Grado en Ingeniería Informática (EPCC, UEx)</li>
+      <li><b>Curso</b>3.º · 5.º semestre</li>
+      <li><b>Sesión</b>07 · Actividad, información y prototipo en papel (Actividad C)</li>
+      <li><b>Duración</b>2 h 15 min presencial + 2 h 15 min no presencial</li>
+      <li><b>Competencias</b>CG03 · CI17 · CB04 · CT09</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Índice de contenidos">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#como-usar">Cómo usar esta sesión</a></li>
+      <li><a href="#objetivos">Objetivos y resultados de aprendizaje</a></li>
+      <li><a href="#parte1">Parte 1 · Contenido base</a>
+        <ol>
+          <li class="lvl2"><a href="#donde">Dónde estamos: arranca la Actividad C</a></li>
+          <li class="lvl2"><a href="#disenar">Diseñar es generar alternativas, no calcar</a></li>
+          <li class="lvl2"><a href="#actividad">Diseño de la actividad: el guion de la interacción</a></li>
+          <li class="lvl2"><a href="#informacion">Diseño de la información: organizar lo que se ve</a></li>
+          <li class="lvl2"><a href="#leyes">Las leyes cognitivas como restricciones</a></li>
+          <li class="lvl2"><a href="#accesible">Información accesible: contraste y «no solo color»</a></li>
+          <li class="lvl2"><a href="#prototipo">Qué es un prototipo: preguntar barato</a></li>
+          <li class="lvl2"><a href="#fidelidad">La fidelidad: baja, media y alta</a></li>
+          <li class="lvl2"><a href="#ancho-profundo">Horizontal o vertical: ancho o profundo</a></li>
+          <li class="lvl2"><a href="#tirar">De usar y tirar o evolutivo</a></li>
+          <li class="lvl2"><a href="#tecnicas">Probar sin programar: papel y Mago de Oz</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
+        <ol>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Del HTA al flujo de la actividad, sin abismos</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Elegid modelo conceptual y estilo de interacción</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Diseñad la información de una pantalla clave y comprobad su percepción</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Definid la pregunta del prototipo y haced el prototipo en papel</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Probadlo con el Mago de Oz</a></li>
+          <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
+        </ol>
+      </li>
+      <li><a href="#parte3">Parte 3 · El proyecto: arranca la Actividad C</a>
+        <ol>
+          <li class="lvl2"><a href="#actividad-c">Del «qué» al «cómo»</a></li>
+          <li class="lvl2"><a href="#entregable">Qué se entrega en esta fase</a></li>
+          <li class="lvl2"><a href="#trazabilidad">Cada decisión sirve a una meta de la Actividad B</a></li>
+          <li class="lvl2"><a href="#iteracion">La evidencia de iteración</a></li>
+          <li class="lvl2"><a href="#hilo">Hacia la próxima sesión (Sesión 08)</a></li>
+        </ol>
+      </li>
+      <li><a href="#comprueba">Comprueba tu comprensión</a></li>
+      <li><a href="#glosario">Glosario rápido</a></li>
+      <li><a href="#resumen">Resumen: ideas clave</a></li>
+      <li><a href="#refs">Referencias y recursos</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main id="contenido" class="wrap" tabindex="-1">
+
+  <section id="como-usar" class="sec--n" aria-labelledby="como-usar-h">
+    <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
+    <p>Cerradas las actividades A y B, por fin diseñáis. Empieza el Tema 3 y la Actividad C: producir soluciones que cumplan vuestros requisitos.</p>
+    <p>Hoy dais los dos primeros pasos del diseño: el de la actividad (cómo interactúa la persona) y el de la información (cómo se organiza lo que ve). Y empezáis el tercero, el prototipo, con el nivel más barato: el papel (baja fidelidad). La media y la alta fidelidad llegan en la próxima sesión.</p>
+    <p>Es una sesión muy manual: traed papel, rotuladores y tijeras para el prototipo en papel.</p>
+    <p>Léela antes del laboratorio y traed la especificación de la Actividad B: requisitos, metas y, sobre todo, el HTA y los escenarios de la Actividad A.</p>
+    <div class="box key">
+      <span class="label">Antes de empezar</span>
+      <p>Esta sesión apoya el diseño en dos ideas del Tema 1: las siete etapas de la acción de Norman (y sus dos abismos) para la actividad, y los principios de la Gestalt para la información.</p>
+      <p>Después arranca el diseño del prototipo, tercer diseño de la Actividad C. Hoy cubrís la baja fidelidad (papel); la media (wireframe) y la alta serán la Sesión 08.</p>
+    </div>
+    <div class="box curio">
+      <span class="label">Nota para el profesorado</span>
+      <p>El alcance del diseño (qué pantallas), el número de pantallas a prototipar y el formato del entregable de esta fase (fotos del papel, documentación del diseño) se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+    </div>
+
+    <h4>Cómo se reparte la sesión</h4>
+    <table class="data">
+      <caption>Propuesta de reparto de la sesión; los tiempos y el formato se publicarán en el aula virtual.</caption>
+      <thead>
+        <tr><th scope="col">Momento</th><th scope="col">Qué se hace</th><th scope="col">Dónde</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Bloque 1 · Actividad e información</th><td>Contenido 1.1 a 1.6 y retos 1 a 3: flujo, modelo y estilo, abismos, información de una pantalla clave y percepción temprana</td><td>Presencial</td></tr>
+        <tr><th scope="row">Bloque 2 · Prototipo en papel</th><td>Contenido 1.7 a 1.11 y retos 4 y 5: pregunta del prototipo, papel y prueba con el Mago de Oz</td><td>Presencial</td></tr>
+        <tr><th scope="row">Cierre</th><td>Terminar y documentar la prueba y la iteración (Parte 3), con las fotos del papel y las notas de lo que falló</td><td>No presencial</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="objetivos" class="sec--n" aria-labelledby="objetivos-h">
+    <h2 id="objetivos-h"><span class="num" aria-hidden="true">·</span>Objetivos y resultados de aprendizaje</h2>
+    <p>Al terminar esta sesión y su trabajo no presencial, tu equipo habrá:</p>
+    <ul>
+      <li>Convertido el HTA en un <strong>flujo de actividad</strong> (pasos y orden de la interacción).</li>
+      <li>Elegido un <strong>modelo conceptual</strong> y un <strong>estilo de interacción</strong> justificados.</li>
+      <li>Comprobado que cada paso <strong>cierra los abismos</strong> de ejecución y evaluación.</li>
+      <li>Diseñado la <strong>información</strong> de una pantalla clave (agrupación y jerarquía).</li>
+      <li>Hecho una <strong>prueba de percepción temprana</strong> (escaneo, gris, contraste).</li>
+      <li>Formulado la <strong>pregunta</strong> que cada prototipo debe responder.</li>
+      <li>Construido un <strong>prototipo en papel</strong> (baja fidelidad) del flujo clave.</li>
+      <li>Probado ese prototipo con la técnica del <strong>Mago de Oz</strong>.</li>
+    </ul>
+    <div class="objbar">
+      <h3>Competencias del plan docente que se trabajan hoy</h3>
+      <p>
+        <span class="pill">CG03 · calidad, ergonomía y accesibilidad</span>
+        <span class="pill">CI17 · diseñar interfaces usables</span>
+        <span class="pill">CB04 · transmitir soluciones y comunicar el diseño</span>
+        <span class="pill">CT09 · trabajo en equipo</span>
+      </p>
+      <h3>Resultado de aprendizaje asociado</h3>
+      <ul>
+        <li><strong>Específico:</strong> aplica la formación teórica y práctica para el desarrollo de interfaces, y los procesos de percepción y modelo mental del usuario, materializando soluciones en prototipos.</li>
+        <li><strong>De método:</strong> justifica cada decisión de diseño contra una meta o un principio, no por gusto, e itera barato (en papel) antes de invertir en desarrollo.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 1 ================= -->
+  <div class="part part--1" id="parte1">
+    <span class="tag">Parte 1</span>
+    <h2>Contenido base</h2>
+    <p class="lead">La teoría que sostiene la práctica: qué es la Actividad C, el diseño de la actividad (etapas de la acción, modelo conceptual, estilos de interacción), el diseño de la información (Gestalt, jerarquía), las leyes cognitivas y, para empezar a prototipar, qué es un prototipo, los niveles de fidelidad, las decisiones horizontal/vertical y usar-y-tirar/evolutivo, y las técnicas para probar sin programar.</p>
+  </div>
+
+  <section id="donde" class="sec--v" aria-labelledby="donde-h">
+    <h3 id="donde-h"><span class="num" aria-hidden="true">1.1</span>Dónde estamos: arranca la Actividad C</h3>
+
+    <p>El proyecto entra en su tercera actividad: producir soluciones de diseño que satisfagan los requisitos (Actividad C del DCH).</p>
+    <p>El Tema 3 la desglosa en tres diseños encadenados. Hoy cubrís los dos primeros y empezáis el tercero.</p>
+
+    <ul>
+      <li><strong>1 · Diseño de la actividad.</strong> Cómo interactuará la persona: qué tareas, en qué pasos, con qué flujo. El «guion» de la interacción.</li>
+      <li><strong>2 · Diseño de la información.</strong> Cómo se organiza y presenta lo que ve: qué se agrupa, qué destaca, qué jerarquía hay.</li>
+      <li><strong>3 · Diseño del prototipo.</strong> Materializa lo anterior en un artefacto que se puede ver y probar. Hoy empezáis por la baja fidelidad (papel); la media y la alta serán la Sesión 08.</li>
+    </ul>
+
+    <p>El orden es lógico: primero qué hace la persona, luego qué ve para hacerlo, y por último en qué soporte lo probamos.</p>
+
+    <h4>Por qué el prototipo es la práctica central del tema</h4>
+    <ul>
+      <li>Convierte decisiones abstractas (flujo, jerarquía) en algo tangible.</li>
+      <li>Permite probar con personas antes de programar.</li>
+      <li>Es la entrega que después se evalúa en el Tema 4 (Actividad D).</li>
+    </ul>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La Actividad C convierte requisitos abstractos en algo visible y discutible. Hoy decidís el comportamiento (actividad) y la presentación (información), y los materializáis por primera vez en papel: lo barato y flexible, antes de comprometeros con los detalles.</p>
+    </div>
+  </section>
+
+  <section id="disenar" class="sec--v" aria-labelledby="disenar-h">
+    <h3 id="disenar-h"><span class="num" aria-hidden="true">1.2</span>Diseñar es generar alternativas, no calcar</h3>
+
+    <p>Diseñar no es ejecutar una única idea: es <strong>generar varias alternativas</strong>, hacerlas tangibles y dejar que la evaluación decida cuál sobrevive.</p>
+    <p>Por eso la Actividad C produce <strong>prototipos</strong> (en plural): el diseño es exploración antes que compromiso.</p>
+
+    <h4>Rediseñar, no calcar el proceso de hoy</h4>
+    <p>Recordad la advertencia del análisis de tareas: se diseña para el <strong>objetivo</strong>, no para perpetuar las tareas actuales.</p>
+    <p>El error de «pavimentar el camino de tierra» —digitalizar tal cual un proceso manual— acecha también aquí.</p>
+    <p>Tener los requisitos no obliga a una sola solución: obliga a buscar la mejor.</p>
+
+    <div class="box curio">
+      <span class="label">Pista de Norman</span>
+      <p>Si la gente se equivoca sistemáticamente, la culpa es del diseño, no del usuario. La Actividad C es donde por fin podéis asumir esa responsabilidad: rediseñar para que el error sea difícil de cometer.</p>
+    </div>
+  </section>
+
+  <section id="actividad" class="sec--v" aria-labelledby="actividad-h">
+    <h3 id="actividad-h"><span class="num" aria-hidden="true">1.3</span>Diseño de la actividad: el guion de la interacción</h3>
+
+    <p>El diseño de la actividad responde a: «una vez sé qué necesita la persona, ¿cómo lo consigue con el sistema?». Es decir, qué pasos da y en qué orden, no aún de qué color es el botón.</p>
+
+    <h4>Las siete etapas de la acción y los dos abismos</h4>
+    <p>Norman describe toda acción como un recorrido por siete etapas: formar la <strong>meta</strong>, planear, especificar, <strong>ejecutar</strong>, percibir, interpretar y <strong>comparar</strong> con la meta.</p>
+    <p>Entre lo que la persona quiere y lo que el sistema permite se abren dos brechas:</p>
+    <ul>
+      <li><strong>Abismo de ejecución:</strong> distancia entre lo que quiere hacer y cómo el sistema le deja hacerlo. Se estrecha con acciones claras y pocos pasos.</li>
+      <li><strong>Abismo de evaluación:</strong> distancia entre lo que el sistema responde y lo que la persona entiende. Se estrecha con <strong>realimentación</strong> visible.</li>
+    </ul>
+
+    <h4>El modelo conceptual y los estilos de interacción</h4>
+    <p>Antes de los pasos hay que decidir el <strong>modelo conceptual</strong>: cómo debe entenderse el sistema (sus conceptos y metáforas), porque de la imagen del sistema la persona forma su <strong>modelo mental</strong>.</p>
+    <p>Y hay que elegir el <strong>estilo de interacción</strong>: manipulación directa (tareas visuales), menús (uso ocasional), rellenado de formularios (captura de datos), entre otros.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar la actividad es escribir el <strong>guion</strong>: pasos y flujo que cierran el abismo de ejecución, y respuestas que cierran el de evaluación. Para cada acción, preguntad: «¿cómo sabrá la persona qué ha pasado?».</p>
+    </div>
+  </section>
+
+  <section id="informacion" class="sec--v" aria-labelledby="informacion-h">
+    <h3 id="informacion-h"><span class="num" aria-hidden="true">1.4</span>Diseño de la información: organizar lo que se ve</h3>
+
+    <p>Decidido el flujo, toca decidir cómo se ve cada pantalla: qué contenidos hay, cómo se agrupan, qué destaca. Es la <strong>arquitectura de la información</strong> en pantalla.</p>
+
+    <h4>Los principios de la Gestalt: el ojo agrupa solo</h4>
+    <p>La percepción no es neutra: el ojo agrupa automáticamente lo que ve según reglas. Las más útiles:</p>
+    <ul>
+      <li><strong>Proximidad:</strong> lo cercano se percibe como un grupo.</li>
+      <li><strong>Semejanza:</strong> lo que comparte forma o color se percibe relacionado.</li>
+      <li><strong>Región común:</strong> lo encerrado en un mismo recuadro se percibe junto.</li>
+      <li><strong>Continuidad y cierre:</strong> el ojo completa formas y sigue líneas.</li>
+    </ul>
+    <p>Usarlas bien hace que la estructura «se vea» sin necesidad de leerla.</p>
+
+    <h4>La jerarquía visual: que lo importante se vea importante</h4>
+    <p>La gente no lee, <strong>escanea</strong>. La jerarquía visual guía ese escaneo: tamaño, peso, color y posición indican qué mirar primero.</p>
+    <p>Regla práctica: una sola cosa por pantalla debe destacar más que el resto. Si hay dos «más importantes», no hay jerarquía.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar la información es <strong>agrupar</strong> (Gestalt) y <strong>jerarquizar</strong> (qué se ve primero) para reducir el esfuerzo de percibir. Agrupad antes de adornar; el color y el tipo vienen después.</p>
+    </div>
+  </section>
+
+  <section id="leyes" class="sec--v" aria-labelledby="leyes-h">
+    <h3 id="leyes-h"><span class="num" aria-hidden="true">1.5</span>Las leyes cognitivas como restricciones</h3>
+
+    <p>El diseño debe respetar los límites de la mente humana. Algunas regularidades medidas se usan como <strong>restricciones de diseño</strong>.</p>
+
+    <table class="data">
+      <caption>Leyes cognitivas habituales y la lección de diseño que implican.</caption>
+      <thead>
+        <tr><th scope="col">Ley</th><th scope="col">Qué dice</th><th scope="col">Lección de diseño</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Hick–Hyman</th><td>El tiempo de decisión crece con el nº de opciones</td><td>Reducir y agrupar opciones</td></tr>
+        <tr><th scope="row">Fitts</th><td>Alcanzar algo depende de su distancia y tamaño</td><td>Controles grandes y cercanos</td></tr>
+        <tr><th scope="row">Miller (7 ± 2)</th><td>La memoria de trabajo maneja pocos elementos</td><td>Reconocer mejor que recordar; agrupar</td></tr>
+        <tr><th scope="row">Tiempos de respuesta</th><td>~0,1 s instantáneo; ~1 s flujo; ~10 s atención</td><td>Dar indicadores de progreso</td></tr>
+      </tbody>
+    </table>
+
+    <p>El objetivo común es reducir la <strong>carga cognitiva</strong>: el esfuerzo mental que el diseño impone.</p>
+    <p>Una táctica útil es la <strong>revelación progresiva</strong>: mostrar primero lo esencial y ocultar lo avanzado hasta que se necesite.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>«Reconocer es más fácil que recordar» (Miller) explica por qué un menú visible funciona mejor que pedir comandos de memoria. Por eso casi todas las interfaces muestran las opciones en vez de exigir recordarlas.</p>
+    </div>
+  </section>
+
+  <section id="accesible" class="sec--v" aria-labelledby="accesible-h">
+    <h3 id="accesible-h"><span class="num" aria-hidden="true">1.6</span>Información accesible: contraste y «no solo color»</h3>
+
+    <p>El diseño de la información tiene una exigencia que ya conocéis: que <strong>todo el mundo</strong> pueda percibirlo. Es el principio Perceptible de las WCAG.</p>
+
+    <ul>
+      <li><strong>Contraste suficiente:</strong> texto y fondo con la relación mínima AA (1.4.3); si no, parte de la gente no lo lee.</li>
+      <li><strong>No solo color:</strong> la información no puede depender únicamente del color (1.4.1); usad también texto, icono o forma.</li>
+      <li><strong>Legibilidad:</strong> tamaño suficiente, buen interlineado y tipografías claras.</li>
+    </ul>
+
+    <p>Estas decisiones se toman <strong>ahora</strong>, en el diseño, no al final. Las metas de accesibilidad de la Actividad B se cumplen diseñando, no parcheando.</p>
+    <p>Prueba rápida: «si esto se viera en gris, ¿se seguiría entendiendo?». Si la respuesta es no, dependéis solo del color.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La accesibilidad de la información se diseña desde el primer boceto: <strong>contraste</strong>, <strong>no solo color</strong> y <strong>legibilidad</strong>. Son las metas WCAG AA de la Actividad B aplicadas a cada pantalla.</p>
+    </div>
+  </section>
+
+  <section id="prototipo" class="sec--v" aria-labelledby="prototipo-h">
+    <h3 id="prototipo-h"><span class="num" aria-hidden="true">1.7</span>Qué es un prototipo: preguntar barato</h3>
+
+    <p>Un <strong>prototipo</strong> es una versión <strong>provisional e incompleta</strong> del sistema, hecha para representar una idea y poder verla y probarla antes de construir el producto.</p>
+    <p>La mejor forma de entenderlo es como una manera de <strong>hacer preguntas</strong>: cada prototipo plantea «¿esto funciona?» y la respuesta llega antes de gastar lo caro, el desarrollo.</p>
+
+    <h4>La economía del error</h4>
+    <p>Arreglar un problema en papel cuesta una goma; en código ya hecho, cuesta semanas. El prototipo mueve el descubrimiento del error al momento más barato.</p>
+
+    <h4>Una regla antes de prototipar</h4>
+    <p>Antes de empezar, preguntaos: <strong>«¿qué duda quiero resolver?»</strong>. Esa duda decide la fidelidad y el alcance del prototipo.</p>
+    <p>Si no sabéis qué pregunta responde vuestro prototipo, probablemente estéis <strong>programando disfrazado</strong>, no prototipando.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Un prototipo es una <strong>pregunta barata</strong>. Antes de hacerlo, definid qué duda resuelve: eso determina su fidelidad y su alcance. Si no responde a ninguna pregunta, no es un prototipo.</p>
+    </div>
+  </section>
+
+  <section id="fidelidad" class="sec--v" aria-labelledby="fidelidad-h">
+    <h3 id="fidelidad-h"><span class="num" aria-hidden="true">1.8</span>La fidelidad: baja, media y alta</h3>
+
+    <p>La <strong>fidelidad</strong> mide el <strong>parecido</strong> del prototipo con el producto final, no su calidad. Cada nivel responde a una pregunta distinta.</p>
+
+    <table class="data">
+      <caption>Los tres niveles de fidelidad: qué son, qué pregunta responden y su coste.</caption>
+      <thead>
+        <tr><th scope="col">Nivel</th><th scope="col">Qué es</th><th scope="col">Responde a</th><th scope="col">Coste</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Baja</th><td>Papel, bocetos a mano</td><td>¿La idea y el flujo tienen sentido?</td><td>Mínimo</td></tr>
+        <tr><th scope="row">Media</th><td>Wireframe digital en gris</td><td>¿La estructura y la navegación funcionan?</td><td>Medio</td></tr>
+        <tr><th scope="row">Alta</th><td>Maqueta interactiva casi real</td><td>¿Los detalles y la apariencia convencen?</td><td>Alto</td></tr>
+      </tbody>
+    </table>
+
+    <p>Regla de oro: se <strong>sube de fidelidad solo cuando lo anterior funciona</strong>. Saltar a la alta fidelidad demasiado pronto es caro y contraproducente.</p>
+    <p>Cuando algo «parece terminado», la gente <strong>critica menos</strong> y se fija en el color en vez del flujo. La baja fidelidad invita a opinar sin miedo.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>La fidelidad mide el parecido, no la calidad. <strong>Baja</strong>: la idea y el flujo. <strong>Media</strong>: estructura y navegación. <strong>Alta</strong>: detalles. A más fidelidad, más coste y menos crítica: sube solo cuando toca.</p>
+    </div>
+  </section>
+
+  <section id="ancho-profundo" class="sec--v" aria-labelledby="ancho-profundo-h">
+    <h3 id="ancho-profundo-h"><span class="num" aria-hidden="true">1.9</span>Horizontal o vertical: ancho o profundo</h3>
+
+    <p>Un prototipo casi nunca cubre todo el sistema. Hay que elegir entre cubrir mucho por encima o poco a fondo.</p>
+
+    <ol class="pillars">
+      <li><b>Prototipo horizontal.</b> Cubre <strong>muchas funciones, superficialmente</strong>: muestra todas las pantallas aunque ninguna haga nada de verdad. Valida el alcance y la navegación general.</li>
+      <li><b>Prototipo vertical.</b> Cubre <strong>pocas funciones, a fondo</strong>: una tarea completa y realista, de principio a fin. Valida en detalle una parte crítica.</li>
+    </ol>
+
+    <p>La elección depende de la <strong>pregunta</strong>: si dudáis del mapa general, prototipad ancho; si dudáis de si una tarea funciona, prototipad profundo.</p>
+    <p>Estrategia útil: priorizad <strong>lo más arriesgado</strong>, aquello que si falla hace fracasar todo lo demás.</p>
+
+    <div class="box curio">
+      <span class="label">¿Sabías que?</span>
+      <p>Para vuestro proyecto, lo más rentable suele ser un prototipo <strong>vertical</strong> de la tarea clave: la que define el éxito del sistema. Así probáis a fondo lo que de verdad importa, en vez de muchas pantallas vacías.</p>
+    </div>
+  </section>
+
+  <section id="tirar" class="sec--v" aria-labelledby="tirar-h">
+    <h3 id="tirar-h"><span class="num" aria-hidden="true">1.10</span>De usar y tirar o evolutivo</h3>
+
+    <p>Como sabéis de Ingeniería del Software, un prototipo puede tener dos destinos, y conviene decidirlo desde el principio.</p>
+
+    <ul>
+      <li><strong>De usar y tirar:</strong> se construye para aprender y luego <strong>se desecha</strong>. Rápido y sucio; su valor es la información que da. La baja fidelidad casi siempre es así.</li>
+      <li><strong>Evolutivo:</strong> se construye con la intención de que <strong>crezca hasta el producto</strong>. Exige más cuidado técnico desde el inicio.</li>
+    </ul>
+
+    <p>El error caro es confundirlos: tratar como evolutivo un prototipo «rápido y sucio» arrastra al producto final todos los atajos.</p>
+    <p>En fases tempranas, lo sano es <strong>de usar y tirar</strong>: si sabéis que vais a tirarlo, no caéis en la tentación de conservar lo provisional.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Decidid el destino antes de prototipar. En baja y media fidelidad, el prototipo es <strong>de usar y tirar</strong>: explora barato y <strong>debe tirarse</strong>. «Aprovechar el código» de un prototipo desechable suele salir caro.</p>
+    </div>
+  </section>
+
+  <section id="tecnicas" class="sec--v" aria-labelledby="tecnicas-h">
+    <h3 id="tecnicas-h"><span class="num" aria-hidden="true">1.11</span>Probar sin programar: papel y Mago de Oz</h3>
+
+    <p>Hay técnicas que permiten probar un diseño <strong>sin escribir una línea de código</strong>. Dos son clásicas y potentes en fases tempranas.</p>
+
+    <ul class="cycle">
+      <li><b>Prototipado en papel</b>Las pantallas se dibujan en papel y una persona del equipo «hace de ordenador»: cuando el usuario «pulsa» un botón, cambia la hoja. Prueba el flujo completo en minutos.</li>
+      <li><b>Mago de Oz</b>El usuario cree interactuar con un sistema real, pero detrás una persona simula las respuestas. Sirve para probar ideas (voz, IA) que aún no existen.</li>
+    </ul>
+
+    <p>Ambas comparten la filosofía del tema: <strong>aprender pronto y barato</strong>. Una hoja de papel ya os dice si el flujo se entiende, antes de programar.</p>
+    <p>Para media y alta fidelidad se usan <strong>herramientas de wireframe y maquetado interactivo</strong> que enlazan pantallas sin código de producción.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Se puede probar sin programar: <strong>prototipado en papel</strong> (una persona hace de ordenador) y <strong>Mago de Oz</strong> (una persona simula el sistema). Para media y alta, herramientas de wireframe y maquetado.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 2 ================= -->
+  <div class="part part--2" id="parte2">
+    <span class="tag">Parte 2</span>
+    <h2>Transferencia curricular: retos de esta sesión</h2>
+    <p class="lead">Cinco retos para pasar de los requisitos al diseño y al primer prototipo: del flujo de la actividad a la información de una pantalla, comprobando los abismos y la percepción, y de ahí al papel, probado con el Mago de Oz.</p>
+  </div>
+
+  <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
+    <h3 id="reto1-h"><span class="num" aria-hidden="true">2.1</span>Reto 1 · Del HTA al flujo de la actividad, sin abismos</h3>
+
+    <p>Convertid la estructura del HTA (Sesión 04) en un flujo de interacción: qué hace la persona, paso a paso, con el sistema.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1a · Storyboard o flujo</span>
+      <p>Dibujad el <strong>flujo de la tarea clave</strong> como un storyboard o diagrama de pasos. Contad cuántos pasos tiene y <strong>recortad</strong> los que no aporten: cada paso menos estrecha el abismo de ejecución.</p>
+    </div>
+
+    <p>Mientras lo hacéis:</p>
+    <ul>
+      <li>Partid de un <strong>escenario</strong> (persona concreta logrando su meta), no de una pantalla.</li>
+      <li>Diseñad para el <strong>objetivo</strong>, no para calcar el proceso actual.</li>
+      <li>Anotad, en cada paso, qué <strong>información</strong> entra y sale (viene del Reto 3 de la Sesión 04).</li>
+    </ul>
+  
+
+    <p>Revisad vuestro flujo con la lente de Norman: ¿la persona sabe qué hacer y qué ha pasado?</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 1b · Ejecución y evaluación</span>
+      <p>Para cada paso del flujo, responded a dos preguntas: ¿la persona sabe <strong>qué acción</strong> realizar (ejecución)? y ¿el sistema le da <strong>realimentación</strong> clara de lo que ocurrió (evaluación)? Marcad los pasos que fallen.</p>
+    </div>
+
+    <p>Pistas para cerrar cada abismo:</p>
+    <ul>
+      <li><strong>Ejecución:</strong> acciones evidentes, pocas opciones, lenguaje del usuario.</li>
+      <li><strong>Evaluación:</strong> confirmaciones, cambios de estado visibles, mensajes claros.</li>
+      <li>Un paso sin realimentación es un paso donde la persona se queda con la duda.</li>
+    </ul>
+  
+  </section>
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num" aria-hidden="true">2.2</span>Reto 2 · Elegid modelo conceptual y estilo de interacción</h3>
+
+    <p>Antes de los detalles, fijad la idea general del sistema y el tipo de diálogo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Concepto y estilo</span>
+      <p>Escribid en una frase el <strong>modelo conceptual</strong> (qué metáfora o conceptos maneja vuestro sistema) y elegid el <strong>estilo de interacción</strong> principal (manipulación directa, menús, formularios…), justificando por qué encaja con vuestra persona y tarea.</p>
+    </div>
+
+    <p>Para decidir el estilo, pensad en vuestra persona primaria:</p>
+    <ul>
+      <li>¿Uso <strong>ocasional</strong> y poco experto? Los menús reducen la necesidad de recordar.</li>
+      <li>¿Tarea <strong>visual</strong> o espacial? La manipulación directa estrecha ambos abismos.</li>
+      <li>¿Captura <strong>ordenada</strong> de datos? El rellenado de formularios guía el proceso.</li>
+    </ul>
+  </section>
+
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num" aria-hidden="true">2.3</span>Reto 3 · Diseñad la información de una pantalla clave y comprobad su percepción</h3>
+
+    <p>Elegid la pantalla más importante del flujo y decidid cómo se organiza, todavía sin estilo final.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3a · Agrupar y jerarquizar</span>
+      <p>Esbozad la <strong>información de una pantalla clave</strong>: qué contenidos hay, cómo se <strong>agrupan</strong> (Gestalt) y qué <strong>destaca primero</strong> (jerarquía). Una sola cosa debe ser la más prominente.</p>
+    </div>
+
+    <p>Trabajad por capas:</p>
+    <ul>
+      <li>Listad los <strong>contenidos</strong> que la pantalla debe mostrar (de la información de la tarea).</li>
+      <li><strong>Agrupad</strong> lo que va junto por proximidad o región común.</li>
+      <li>Decidid la <strong>jerarquía</strong>: qué se ve primero, segundo, tercero.</li>
+      <li>Aplicad las leyes: pocas opciones (Hick), no exigir memoria (Miller).</li>
+    </ul>
+  
+
+    <p>Comprobad que vuestra pantalla se percibe bien antes de invertir en detalle.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 3b · Entrecierra los ojos</span>
+      <p>Mirad vuestro boceto y <strong>entrecerrad los ojos</strong> hasta que se vuelva borroso: ¿qué destaca? Eso es su jerarquía real. Después comprobad <strong>contraste</strong> y preguntaos si funcionaría <strong>en gris</strong>.</p>
+    </div>
+
+    <p>Tres comprobaciones rápidas y baratas:</p>
+    <ul>
+      <li><strong>Borroso (escaneo):</strong> lo que destaca al entrecerrar los ojos es lo que la gente verá primero.</li>
+      <li><strong>En gris (no solo color):</strong> si pierde sentido sin color, hay una barrera de accesibilidad.</li>
+      <li><strong>Contraste (AA):</strong> medid los textos dudosos; deben alcanzar el mínimo AA.</li>
+    </ul>
+    <p>Hacer esto hoy, sobre un boceto, es mucho más barato que descubrirlo en el test de la Actividad D.</p>
+  
+  </section>
+
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num" aria-hidden="true">2.4</span>Reto 4 · Definid la pregunta del prototipo y haced el prototipo en papel</h3>
+
+    <p>Antes de dibujar nada, decidid qué duda quiere resolver vuestro prototipo. Eso fija todo lo demás.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4a · La duda primero</span>
+      <p>Escribid en una frase <strong>la pregunta</strong> que vuestro prototipo debe responder (por ejemplo, «¿entiende la persona cómo confirmar la cita?»). Decidid en consecuencia la <strong>fidelidad</strong> (baja, para el flujo) y el <strong>alcance</strong> (vertical, una tarea).</p>
+    </div>
+
+    <p>Para esta sesión, la recomendación es clara:</p>
+    <ul>
+      <li>Empezad por <strong>baja fidelidad</strong>: dudáis del flujo, no de los detalles.</li>
+      <li>Elegid un prototipo <strong>vertical</strong> de vuestra <strong>tarea clave</strong>.</li>
+      <li>Asumid que será <strong>de usar y tirar</strong>: nada de pulir.</li>
+    </ul>
+  
+
+    <p>Coged el flujo del Reto 1 y dibujadlo en papel, una hoja por pantalla.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 4b · Una hoja por pantalla</span>
+      <p>Dibujad a mano las pantallas del flujo de la tarea clave, una por hoja. Incluid los <strong>elementos esenciales</strong> (qué se ve, qué se pulsa) sin colores ni estilo. Numeradlas según el flujo.</p>
+    </div>
+
+    <p>Consejos para que sea útil y rápido:</p>
+    <ul>
+      <li>Nada de regla ni de «que quede bonito»: cuanto más tosco, más se critica el flujo.</li>
+      <li>Usad recortes para elementos que cambian (un menú que se despliega, un mensaje de error).</li>
+      <li>Respetad lo decidido en los retos anteriores: agrupación, jerarquía, «no solo color».</li>
+    </ul>
+  
+  </section>
+
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num" aria-hidden="true">2.5</span>Reto 5 · Probadlo con el Mago de Oz</h3>
+
+    <p>Un prototipo en papel no sirve de nada en un cajón. Probadlo ya, dentro del propio equipo.</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 5 · Una persona hace de ordenador</span>
+      <p>Un miembro del equipo «hace de ordenador» (cambia las hojas según lo que el usuario pulsa) y otro hace de <strong>usuario</strong> intentando completar la tarea. Anotad dónde duda, se equivoca o se atasca.</p>
+    </div>
+
+    <p>Reglas de la prueba (las mismas del test real):</p>
+    <ul>
+      <li>El «ordenador» <strong>no explica ni guía</strong>: solo reacciona a lo que el usuario hace.</li>
+      <li>El usuario <strong>piensa en voz alta</strong>: dice qué busca y qué espera.</li>
+      <li>Cada atasco es un hallazgo: anotadlo y, si es claro, <strong>corregid el papel</strong> y volved a probar.</li>
+    </ul>
+    <p>Iterar aquí cuesta minutos. Iterar en código costaría días.</p>
+  </section>
+
+  <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
+    <h3 id="entorno-h"><span class="num" aria-hidden="true">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+
+    <p>El plan docente te pide asegurar accesibilidad, ergonomía y usabilidad (CG03), diseñar interfaces usables (CI17) y conocer los procesos de percepción del usuario.</p>
+    <p>El diseño de la actividad y de la información es donde esos conocimientos se vuelven decisiones concretas. Prototipar es la habilidad que convierte el diseño en algo que se puede probar y mejorar (CI17), comunicar al equipo (CB04) y cuidar en calidad y accesibilidad (CG03).</p>
+    <p>Y es, además, la economía del error llevada a la práctica: equivocarse en papel en vez de en producción.</p>
+
+    <h4>Una decisión que es tuya</h4>
+    <p>Puedes saltar directamente a maquetar una pantalla bonita. Si lo haces, te juegas que el flujo tenga pasos de más y que la información no se perciba.</p>
+    <p>Puedes ir directo a programar la solución. Si lo haces, cada error que descubras costará el triple de arreglar.</p>
+    <p>Decidir primero el comportamiento y la organización —barato, en bocetos— y probarlo pronto —en papel— es lo que separa una pantalla vistosa de un sistema que la gente entiende y usa, y construir a ciegas de construir sobre lo que ya sabes que funciona.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Diseñar bien la actividad y la información es responsabilizarse del éxito del usuario: que sepa qué hacer, qué pasó y dónde mirar. Y el prototipo te deja equivocarte barato: es la práctica donde la ingeniería de la interacción se vuelve tangible y comprobable, antes de gastar lo caro.</p>
+    </div>
+  </section>
+
+  <!-- ================= PARTE 3 ================= -->
+  <div class="part part--3" id="parte3">
+    <span class="tag">Parte 3</span>
+    <h2>El proyecto: arranca la Actividad C</h2>
+    <p class="lead">Qué significa esta fase dentro del proyecto, qué se entrega, cómo cada decisión se justifica contra una meta de la Actividad B, cómo se evidencia la iteración y cómo enlaza con la próxima sesión (wireframe, alta fidelidad y cierre de la Actividad C).</p>
+  </div>
+
+  <section id="actividad-c" class="sec--c" aria-labelledby="actividad-c-h">
+    <h3 id="actividad-c-h"><span class="num" aria-hidden="true">3.1</span>Del «qué» al «cómo»</h3>
+
+    <p>Con esta sesión arranca la Actividad C. Termina el «qué» (definido en A y B) y empieza el «cómo».</p>
+    <p>La Actividad C no se cierra hoy: hoy se ponen sus cimientos (actividad e información) y su primer prototipo, en papel.</p>
+
+    <h4>Lo que habéis producido hoy</h4>
+    <ul>
+      <li>El flujo de la actividad (storyboard o diagrama de pasos).</li>
+      <li>El modelo conceptual y el estilo de interacción elegidos.</li>
+      <li>El diseño de la información de una pantalla clave.</li>
+      <li>La pregunta que cada prototipo responde.</li>
+      <li>Un prototipo en papel (baja fidelidad), ya probado con el Mago de Oz.</li>
+      <li>Las notas de lo que falló y corregisteis.</li>
+    </ul>
+
+    <p>Lo que se valora aún no es la estética, sino el razonamiento: por qué estos pasos, por qué esta organización. Guardadlo todo, también el papel (fotografiado): la evidencia de la iteración es parte de lo que se evalúa.</p>
+  </section>
+
+  <section id="entregable" class="sec--c" aria-labelledby="entregable-h">
+    <h3 id="entregable-h"><span class="num" aria-hidden="true">3.2</span>Qué se entrega en esta fase</h3>
+
+    <p>Estas decisiones se documentan y alimentarán el prototipo de las próximas sesiones.</p>
+
+    <table class="data">
+      <caption>Qué produce el diseño de la actividad y de la información, y su apoyo conceptual.</caption>
+      <thead>
+        <tr><th scope="col">Decisión de diseño</th><th scope="col">Qué entregar</th><th scope="col">Apoyo conceptual</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Qué pasos y en qué orden</th><td>Flujo de tareas / storyboard</td><td>Etapas de la acción · objetivos &gt; tareas</td></tr>
+        <tr><th scope="row">Cómo se entiende el sistema</th><td>Modelo conceptual (metáfora, conceptos)</td><td>Modelo conceptual / mental</td></tr>
+        <tr><th scope="row">Cómo dialoga cada paso</th><td>Estilo de interacción justificado</td><td>Estilos de interacción</td></tr>
+        <tr><th scope="row">Cómo se organiza la pantalla</th><td>Agrupación y jerarquía visual</td><td>Gestalt · jerarquía · leyes cognitivas</td></tr>
+        <tr><th scope="row">Que lo perciba todo el mundo</th><td>Comprobación de contraste y «no solo color»</td><td>WCAG AA</td></tr>
+        <tr><th scope="row">Qué duda resuelve el prototipo</th><td>La pregunta del prototipo, en una frase</td><td>El prototipo como pregunta barata</td></tr>
+        <tr><th scope="row">Cómo se prueba la idea (baja fidelidad)</th><td>Fotos de las pantallas en papel y notas de la prueba</td><td>Prototipado en papel · Mago de Oz</td></tr>
+      </tbody>
+    </table>
+
+    <p>Documentar de forma clara estas decisiones es competencia evaluable (<strong>CB04</strong>): el diseño tiene que poder explicarse, no solo verse. Recordad también los mínimos del proyecto: hay que <strong>evidenciar el proceso</strong> (no solo el resultado) y mantener la accesibilidad ya desde el boceto (jerarquía, «no solo color», objetivos táctiles).</p>
+  </section>
+
+  <section id="trazabilidad" class="sec--c" aria-labelledby="trazabilidad-h">
+    <h3 id="trazabilidad-h"><span class="num" aria-hidden="true">3.3</span>Cada decisión sirve a una meta de la Actividad B</h3>
+
+    <p>El diseño no es libre: cada decisión debe poder justificarse contra un requisito o una meta de la Actividad B.</p>
+    <p>Es la trazabilidad de antes, ahora en sentido de diseño: del requisito a la solución.</p>
+
+    <pre class="code" aria-label="De la meta de la Actividad B a la decisión de diseño"><code><span class="cm"># Meta de la Actividad B</span>
+Tiempo en tarea "validar billete" <span class="kw">≤ 30 s</span>
+
+<span class="cm"># Decisión de diseño (Actividad C) que la sirve</span>
+<span class="kw">Flujo</span> de 3 pasos (no 6), botón de confirmar
+grande y cercano <span class="cm">(ley de Fitts)</span>, sin menús anidados.</code></pre>
+
+    <p>Si una decisión de diseño no sirve a ninguna meta, sobra o falta una meta. En ambos casos, a revisar.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Buen diseño = decisiones <strong>trazables</strong>: cada paso del flujo y cada elección visual responde a un requisito o una meta de la Actividad B. Así, la evaluación de la Actividad D tendrá contra qué comparar.</p>
+    </div>
+  </section>
+
+  <section id="iteracion" class="sec--c" aria-labelledby="iteracion-h">
+    <h3 id="iteracion-h"><span class="num" aria-hidden="true">3.4</span>La evidencia de iteración</h3>
+
+    <p>Lo que más se valora no es la pantalla final, sino la <strong>prueba de que iterasteis</strong>: que probasteis, descubristeis problemas y mejorasteis.</p>
+
+    <pre class="code" aria-label="Evidencia de iteración de papel a wireframe"><code><span class="cm"># Versión 1 (papel)</span>
+El usuario no encontró cómo confirmar
+→ el botón "Confirmar" estaba abajo, fuera de vista.
+
+<span class="cm"># Cambio (wireframe v2)</span>
+Botón "Confirmar" <span class="kw">fijo y visible</span> al pie,
+con estado claro tras pulsarlo (realimentación).</code></pre>
+
+    <p>Esa traza —problema detectado → cambio realizado— es la prueba de que seguisteis un proceso iterativo de DCH.</p>
+    <p>Un prototipo perfecto sin historia de cambios es sospechoso: o no se probó, o no se cuenta.</p>
+
+    <div class="box key">
+      <span class="label">Idea clave</span>
+      <p>Se evalúa la <strong>iteración</strong>, no solo el resultado. Documentad qué falló en el papel y cómo lo arreglasteis en el wireframe: esa traza es la evidencia del proceso de diseño.</p>
+    </div>
+  </section>
+
+  <section id="hilo" class="sec--c" aria-labelledby="hilo-h">
+    <h3 id="hilo-h"><span class="num" aria-hidden="true">3.5</span>Hacia la próxima sesión (Sesión 08)</h3>
+
+    <p>Decididos el comportamiento y la organización, y validados idea y flujo en papel, falta subir de nivel.</p>
+
+    <ul class="cycle">
+      <li><b>Hoy · Diseño y papel</b>Actividad, información y prototipo en baja fidelidad: validáis idea y flujo, barato y desechable.</li>
+      <li><b>Sesión 08 · Media y alta fidelidad</b>Wireframes enlazados y maqueta interactiva casi real, la que llevaréis a evaluación.</li>
+      <li><b>Cierre de la Actividad C</b>Prototipos en los tres niveles, con evidencia de la iteración entre ellos.</li>
+    </ul>
+
+    <p>El flujo y la información de hoy, y el papel ya probado, son el plano que el wireframe y la maqueta convertirán en algo que se puede tocar y probar. Subiréis de fidelidad solo porque lo de hoy ya funciona: esa es la regla de oro.</p>
+
+    <div class="box real">
+      <span class="label">Anclaje real</span>
+      <p>En la industria, el diseño de interacción y de la información (flujos, wireframes, jerarquía) precede siempre al diseño visual final. Decidir el comportamiento antes que la estética es la práctica profesional estándar, y la que evita rehacer pantallas bonitas pero inservibles. Y la secuencia papel → wireframe → maqueta es exactamente la que sigue un equipo de producto profesional: avanzar por niveles de fidelidad, probando en cada uno, es lo que evita rehacer una interfaz pulida pero equivocada.</p>
+    </div>
+  </section>
+
+  <section id="comprueba" class="sec--n" aria-labelledby="comprueba-h">
+    <h2 id="comprueba-h"><span class="num" aria-hidden="true">·</span>Comprueba tu comprensión</h2>
+    <p>Abre cada pregunta solo después de intentar responderla por tu cuenta.</p>
+
+    <details class="check">
+      <summary>¿Cuáles son los tres diseños de la Actividad C y en qué orden van?</summary>
+      <p>Diseño de la actividad (cómo interactúa la persona), diseño de la información (cómo se organiza lo que ve) y diseño del prototipo (en qué soporte se prueba). Primero el qué hace, luego el qué ve, luego en qué soporte.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué son los abismos de ejecución y de evaluación y cómo se cierran?</summary>
+      <p>El de ejecución es la distancia entre lo que la persona quiere y lo que el sistema le deja hacer (se cierra con acciones claras y pocos pasos); el de evaluación, entre lo que el sistema responde y lo que la persona entiende (se cierra con realimentación visible).</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Para qué sirven los principios de la Gestalt en el diseño de la información?</summary>
+      <p>Para agrupar visualmente la información de forma que la estructura «se vea» sin leerla: proximidad, semejanza, región común, continuidad y cierre guían cómo el ojo agrupa lo que ve.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué implica que «la gente no lee, escanea»?</summary>
+      <p>Que hay que diseñar una jerarquía visual clara (tamaño, peso, color, posición) para guiar la mirada, con una sola cosa destacando más que el resto en cada pantalla.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Cómo se conecta este diseño con las actividades B y D?</summary>
+      <p>Cada decisión de diseño se justifica contra una meta de la Actividad B (trazabilidad), y esas mismas metas se comprobarán sobre el prototipo en la evaluación de la Actividad D.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué es un prototipo y para qué sirve?</summary>
+      <p>Una versión provisional e incompleta del sistema, hecha para verla, tocarla y probarla antes de construir el producto. Sirve para pensar mejor, comunicar y, sobre todo, hacer preguntas baratas.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué mide la fidelidad y qué pregunta responde cada nivel?</summary>
+      <p>El parecido con el producto final, no la calidad. Baja (papel): ¿la idea y el flujo? Media (wireframe): ¿estructura y navegación? Alta (interactiva): ¿detalles y apariencia?</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Por qué empezar en baja fidelidad y no en alta?</summary>
+      <p>Porque es barato y flexible, y porque cuando algo «parece terminado» la gente critica menos. La baja fidelidad invita a opinar del flujo sin distraerse con el color. Se sube de nivel solo cuando lo anterior funciona.</p>
+    </details>
+
+    <details class="check">
+      <summary>¿Qué diferencia un prototipo de usar y tirar de uno evolutivo?</summary>
+      <p>El de usar y tirar se construye para aprender y se desecha; el evolutivo se construye para crecer hasta el producto. Confundirlos lleva a arrastrar a producción los atajos de un prototipo «rápido y sucio».</p>
+    </details>
+  </section>
+
+  <section id="glosario" class="sec--n" aria-labelledby="glosario-h">
+    <h2 id="glosario-h"><span class="num" aria-hidden="true">·</span>Glosario rápido</h2>
+    <dl class="glossary">
+      <dt>Actividad C (DCH)</dt>
+      <dd>«Producir soluciones de diseño que satisfagan los requisitos»: tercera actividad del ciclo del DCH. Su resultado característico son los prototipos.</dd>
+      <dt>Diseño de la actividad</dt>
+      <dd>Decidir cómo interactuará la persona con el sistema: tareas, pasos y flujo de la interacción.</dd>
+      <dt>Diseño de la información</dt>
+      <dd>Decidir cómo se organiza y presenta lo que el usuario ve: agrupación, jerarquía y énfasis.</dd>
+      <dt>Modelo conceptual / mental</dt>
+      <dd>El conceptual es cómo debe entenderse el sistema (lo diseña el equipo); el mental es la idea que la persona se forma de él a partir de la imagen del sistema.</dd>
+      <dt>Etapas de la acción</dt>
+      <dd>Las siete etapas de Norman que recorre una acción: meta, planear, especificar, ejecutar, percibir, interpretar y comparar.</dd>
+      <dt>Abismo de ejecución / evaluación</dt>
+      <dd>Distancia entre lo que la persona quiere hacer y lo que el sistema permite (ejecución), y entre lo que el sistema responde y lo que la persona entiende (evaluación).</dd>
+      <dt>Estilo de interacción</dt>
+      <dd>Forma de diálogo con el sistema: manipulación directa, menús, rellenado de formularios, lenguaje de comandos, etc.</dd>
+      <dt>Principios de la Gestalt</dt>
+      <dd>Reglas de percepción (proximidad, semejanza, región común, continuidad, cierre) por las que el ojo agrupa lo que ve.</dd>
+      <dt>Jerarquía visual</dt>
+      <dd>Organización de los elementos por importancia mediante tamaño, peso, color y posición, para guiar el escaneo.</dd>
+      <dt>Leyes cognitivas</dt>
+      <dd>Regularidades sobre percepción y memoria (Hick, Fitts, Miller, tiempos de respuesta) que se usan como restricciones de diseño.</dd>
+      <dt>Carga cognitiva</dt>
+      <dd>Esfuerzo mental que un diseño impone al usuario; reducirla es objetivo central del diseño de la información.</dd>
+      <dt>Diseño del prototipo</dt>
+      <dd>Tercer diseño de la Actividad C: materializar la actividad y la información en un artefacto provisional para pensarlo y probarlo.</dd>
+      <dt>Prototipo</dt>
+      <dd>Versión provisional e incompleta del sistema, hecha para representar una idea y poder verla, tocarla y probarla antes de construir el producto.</dd>
+      <dt>Fidelidad</dt>
+      <dd>Grado de parecido del prototipo con el producto final, en aspecto y comportamiento. No mide calidad, sino semejanza.</dd>
+      <dt>Baja fidelidad</dt>
+      <dd>Prototipo en papel o bocetos, sin color ni detalle. Responde si la idea y el flujo tienen sentido. Muy barato y flexible.</dd>
+      <dt>Media fidelidad</dt>
+      <dd>Wireframe digital en gris, sin estilo final. Responde si la estructura y la navegación funcionan.</dd>
+      <dt>Alta fidelidad</dt>
+      <dd>Maqueta interactiva, casi como el producto. Responde si los detalles y la apariencia convencen. Cara y poco flexible.</dd>
+      <dt>Wireframe</dt>
+      <dd>Prototipo de media fidelidad: estructura digital de la pantalla sin estilo visual, para validar organización y navegación.</dd>
+      <dt>Prototipo horizontal / vertical</dt>
+      <dd>Horizontal: muchas funciones superficiales (valida alcance y navegación). Vertical: una tarea completa a fondo (valida en detalle).</dd>
+      <dt>De usar y tirar / evolutivo</dt>
+      <dd>De usar y tirar: se desecha tras aprender. Evolutivo: crece hasta el producto final.</dd>
+      <dt>Prototipado en papel</dt>
+      <dd>Técnica en la que las pantallas se dibujan en papel y una persona simula el sistema cambiando las hojas.</dd>
+      <dt>Mago de Oz</dt>
+      <dd>Técnica en la que el usuario cree interactuar con un sistema real, pero una persona simula las respuestas.</dd>
+    </dl>
+  </section>
+
+  <section id="resumen" class="sec--n" aria-labelledby="resumen-h">
+    <h2 id="resumen-h"><span class="num" aria-hidden="true">·</span>Resumen: ideas clave</h2>
+    <div class="box key">
+      <span class="label">Para llevarte a casa</span>
+      <ul>
+        <li>Con esta sesión arranca la Actividad C: producir soluciones; sus tres diseños son actividad, información y prototipo.</li>
+        <li>Diseñar es generar alternativas y rediseñar para el objetivo, no calcar el proceso actual.</li>
+        <li>El diseño de la actividad escribe el guion: pasos y flujo que cierran el abismo de ejecución, y realimentación que cierra el de evaluación.</li>
+        <li>Se eligen modelo conceptual y estilo de interacción según la persona y la tarea.</li>
+        <li>El diseño de la información agrupa (Gestalt) y jerarquiza (qué se ve primero) porque la gente escanea, no lee.</li>
+        <li>Las leyes cognitivas (Hick, Fitts, Miller, tiempos) son restricciones para reducir la carga cognitiva.</li>
+        <li>La información accesible (contraste, no solo color, legibilidad) se diseña ahora, cumpliendo las metas WCAG AA de la Actividad B.</li>
+        <li>El prototipo es el tercer diseño de la Actividad C: materializa actividad e información en un artefacto provisional para pensar y probar.</li>
+        <li>Prototipar es preguntar barato: define la duda antes de empezar, porque decide la fidelidad y el alcance.</li>
+        <li>La fidelidad mide el parecido, no la calidad: baja (papel, el flujo), media (wireframe, la estructura), alta (interactiva, los detalles); se sube de nivel solo cuando lo anterior funciona.</li>
+        <li>Elige entre horizontal (ancho) y vertical (profundo); para el proyecto, suele convenir vertical de la tarea clave.</li>
+        <li>En fases tempranas, el prototipo es de usar y tirar: explora barato y debe tirarse.</li>
+        <li>Se prueba sin programar con prototipado en papel y Mago de Oz; iterar en papel cuesta minutos. Documenta la iteración, no solo el resultado.</li>
+        <li>Cada decisión debe ser trazable a una meta de la Actividad B; la próxima sesión llevará el prototipo a media y alta fidelidad.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="refs" class="sec--n" aria-labelledby="refs-h">
+    <h2 id="refs-h"><span class="num" aria-hidden="true">·</span>Referencias y recursos</h2>
+    <p>Bibliografía del plan docente en la que se apoya esta sesión:</p>
+    <ol class="refs">
+      <li>Norman, D. A. <em>La psicología de los objetos cotidianos</em>. Nerea, 1990. (Etapas de la acción, abismos, modelos mentales; realimentación.)</li>
+      <li>Cooper, A. et&nbsp;al. <em lang="en">About Face: The Essentials of Interaction Design</em>. 4.ª ed. Wiley, 2014. (Diseño de la interacción y objetivos.)</li>
+      <li>Hartson, R. &amp; Pyla, P. S. <em lang="en">The UX Book</em>. 3.ª ed. Morgan Kaufmann, 2025. (Diseño de la interacción y de la información; prototipos de baja a alta fidelidad.)</li>
+      <li>Preece, J. et&nbsp;al. <em lang="en">Interaction Design: Beyond Human-Computer Interaction</em>. 6.ª ed. Wiley, 2023. (Estilos de interacción, principios de diseño; prototipado y niveles de fidelidad.)</li>
+      <li>Shneiderman, B. <em>Diseño de interfaces de usuario</em>. 4.ª ed. Pearson, 2006. (Principios y reglas de oro.)</li>
+      <li>Dix, A. et&nbsp;al. <em lang="en">Human-Computer Interaction</em>. 3.ª ed. Prentice-Hall, 2004. (Prototipado en el proceso.)</li>
+      <li>Krug, S. <em>No me hagas pensar. Actualización</em>. 3.ª ed. Anaya Multimedia, 2015.</li>
+    </ol>
+    <p>Normas técnicas y marco legal:</p>
+    <ol class="refs" start="8">
+      <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (Actividad C: producir soluciones).</li>
+      <li>W3C-WAI, <em>WCAG 2.1</em> (nivel AA); UNE-EN 301&nbsp;549 (principio Perceptible: contraste, no solo color; la accesibilidad se cuida desde el boceto).</li>
+    </ol>
+    <p>Recursos en línea:</p>
+    <ol class="refs" start="10">
+      <li>Nielsen Norman Group. <a href="https://www.nngroup.com/">nngroup.com</a> (jerarquía visual, Gestalt, leyes de UX, prototipado en papel, fidelidad, wireframes). Asociación para la Interacción Persona-Ordenador (AIPO). <a href="http://www.aipo.es">aipo.es</a>. Instituto Nacional de Estadística (INE).</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Material de apoyo docente · Sesión 07 de laboratorio: <em>Diseño de la actividad y de la información, y prototipo en papel (inicio de la Actividad C)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
+    <p>Escuela Politécnica · Universidad de Extremadura. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+  </div>
+</footer>
+
+</body>
+</html>
