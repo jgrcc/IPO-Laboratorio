@@ -48,11 +48,12 @@
       </li>
       <li><a href="#parte2">Parte 2 · Transferencia curricular: retos de esta sesión</a>
         <ol>
-          <li class="lvl2"><a href="#reto1">Reto 1 · Evaluación heurística del prototipo</a></li>
-          <li class="lvl2"><a href="#reto2">Reto 2 · Recorrido cognitivo de la tarea clave</a></li>
-          <li class="lvl2"><a href="#reto3">Reto 3 · Inspección de accesibilidad WCAG AA</a></li>
-          <li class="lvl2"><a href="#reto4">Reto 4 · Valorad la gravedad y priorizad</a></li>
-          <li class="lvl2"><a href="#reto5">Reto 5 · Redactad el informe de hallazgos</a></li>
+          <li class="lvl2"><a href="#reto1">Reto 1 · Indagación temprana antes de inspeccionar</a></li>
+          <li class="lvl2"><a href="#reto2">Reto 2 · Evaluación heurística del prototipo</a></li>
+          <li class="lvl2"><a href="#reto3">Reto 3 · Recorrido cognitivo de la tarea clave</a></li>
+          <li class="lvl2"><a href="#reto4">Reto 4 · Inspección de accesibilidad WCAG AA</a></li>
+          <li class="lvl2"><a href="#reto5">Reto 5 · Valorad la gravedad y priorizad</a></li>
+          <li class="lvl2"><a href="#reto6">Reto 6 · Redactad el informe de hallazgos</a></li>
           <li class="lvl2"><a href="#entorno">Por qué te concierne como ingeniero o ingeniera</a></li>
         </ol>
       </li>
@@ -78,14 +79,14 @@
     <h2 id="como-usar-h"><span class="num" aria-hidden="true">·</span>Cómo usar esta sesión</h2>
     <p>Con el prototipo de alta fidelidad listo (Actividad C), empieza la última actividad: <strong>evaluar el diseño respecto a los requisitos</strong>. Es el <strong>Tema 4</strong> y la <strong>Actividad D</strong>.</p>
     <p>Hoy aprendéis a evaluar <strong>sin usuarios</strong>: por inspección. Es lo más rápido y barato para limpiar lo evidente antes del test.</p>
-    <p>Léela antes del laboratorio y traed el prototipo de alta fidelidad, la especificación de requisitos de la Actividad B y la lista de criterios WCAG AA.</p>
+    <p>Léela antes del laboratorio y traed el prototipo de alta fidelidad (Sesión 08), la especificación de requisitos de la Actividad B y la lista de criterios WCAG AA de la plantilla de la Actividad D.</p>
     <div class="box key">
       <span class="label">Antes de empezar</span>
-      <p>Esta sesión cubre dos de las familias de la Actividad D: presenta las tres y se centra en la <strong>inspección</strong> (incluida la revisión de accesibilidad WCAG AA). El <strong>test con usuarios</strong> será la Sesión 11.</p>
+      <p>Esta sesión presenta las <strong>tres familias</strong> de la Actividad D y trabaja dos: una <strong>indagación temprana</strong> con la que empezar y, sobre todo, la <strong>inspección</strong> (incluida la revisión de accesibilidad WCAG AA). El <strong>test con usuarios</strong> será la Sesión 11.</p>
     </div>
     <div class="box curio">
       <span class="label">Nota para el profesorado</span>
-      <p>El <strong>número de evaluadores</strong>, el <strong>alcance de la inspección</strong> y el <strong>formato del informe</strong> de evaluación se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
+      <p>El <strong>alcance de la inspección</strong> (qué pantallas revisa cada evaluador), el <strong>formato del informe</strong> de evaluación y el modo de registrar la indagación se publicarán en el aula virtual. Aquí se proponen como plantilla.</p>
     </div>
   </section>
 
@@ -103,7 +104,7 @@
       <h3>Competencias del plan docente que se trabajan hoy</h3>
       <p>
         <span class="pill">CI17 · evaluar usabilidad y accesibilidad</span>
-        <span class="pill">CG03 · calidad y accesibilidad</span>
+        <span class="pill">CG03 · calidad, ergonomía y accesibilidad</span>
         <span class="pill">CB03 · emitir juicios con criterio</span>
         <span class="pill">CB04 · comunicar conclusiones</span>
       </p>
@@ -200,7 +201,7 @@
       <li><b>Definir el alcance</b>Qué pantallas o tareas se inspeccionan y con qué criterios.</li>
       <li><b>Recorrer con criterios</b>Revisar la interfaz comparándola con las reglas elegidas.</li>
       <li><b>Registrar los hallazgos</b>Anotar cada problema, dónde está y qué regla incumple.</li>
-      <li><b>Valorar la gravedad</b>Clasificar cada hallazgo: cosmético, menor o grave.</li>
+      <li><b>Valorar la gravedad</b>Clasificar cada hallazgo con la escala del proyecto: cosmético (1), menor (2) o grave (3).</li>
       <li><b>Redactar el informe</b>Comunicar los hallazgos con su gravedad y una recomendación.</li>
     </ol>
 
@@ -208,7 +209,7 @@
 
     <div class="box key">
       <span class="label">Idea clave</span>
-      <p>Una inspección sigue cinco pasos: <strong>alcance, recorrer con criterios, registrar, valorar la gravedad e informar</strong>. La gravedad (cosmético/menor/grave) ordena qué arreglar primero.</p>
+      <p>Una inspección sigue cinco pasos: <strong>alcance, recorrer con criterios, registrar, valorar la gravedad e informar</strong>. La gravedad —cosmético (1), menor (2), grave (3)— ordena qué arreglar primero.</p>
     </div>
   </section>
 
@@ -219,13 +220,18 @@
 
     <h4>1 · Evaluación heurística</h4>
     <p>Revisar la interfaz comparándola con un conjunto de principios de usabilidad, las <strong>10 heurísticas de Nielsen</strong> (visibilidad del estado, prevención de errores, consistencia, etc.), anotando cuáles se incumplen y con qué gravedad.</p>
-    <p>Suele hacerse con <strong>3–5 evaluadores por separado</strong> que luego combinan sus hallazgos: cada uno detecta cosas distintas y juntos cubren mucho más.</p>
+    <p>Suele hacerse con varios evaluadores por separado que luego combinan sus hallazgos: cada uno detecta cosas distintas y juntos cubren mucho más. <strong>En el proyecto son tres evaluadores (E1, E2 y E3)</strong>, cada uno con sus pantallas y flujos asignados, que primero trabajan solos y después unifican la lista.</p>
 
     <h4>2 · Recorrido cognitivo</h4>
     <p>El evaluador se pone en la piel de un <strong>usuario nuevo</strong> y recorre una tarea paso a paso, haciéndose en cada paso cuatro preguntas: ¿buscará el efecto correcto?, ¿verá la acción?, ¿la asociará con su meta?, ¿notará el progreso? Evalúa la <strong>facilidad de aprendizaje</strong>.</p>
 
     <h4>3 · Inspección de accesibilidad</h4>
-    <p>Comprueba la conformidad con una norma; en esta asignatura, las <strong>WCAG nivel AA</strong> (exigidas por la EN 301 549 y la Directiva 2019/882). Combina <strong>herramientas automáticas</strong> y <strong>revisión manual</strong>: contraste, textos alternativos, formularios, manejo con teclado.</p>
+    <p>Comprueba la conformidad con una norma; en esta asignatura, las <strong>WCAG 2.1 nivel AA</strong> (exigidas por la EN 301 549 y la Directiva 2019/882). Combina <strong>herramientas automáticas</strong> y <strong>revisión manual</strong>: contraste, textos alternativos, formularios, manejo con teclado.</p>
+    <p>En el proyecto se guía con los <strong>criterios de WAI Easy Checks</strong> (la revisión preliminar del W3C): título de página, textos alternativos, encabezados, contraste, cambio de tamaño del texto, imágenes de texto, multimedia, formularios y etiquetas, teclado y foco, y movimiento. Cada criterio se registra con uno de estos <strong>estados</strong>:</p>
+    <ul>
+      <li><strong>Cumple en el alcance comprobado</strong> · <strong>No cumple</strong> · <strong>No verificable con este prototipo</strong> · <strong>No aplica</strong>.</li>
+    </ul>
+    <p>Sobre una maqueta hay criterios que no se pueden verificar de verdad (por ejemplo, el manejo real con teclado o con lector de pantalla): en esos casos se marca «no verificable con este prototipo» en lugar de darlos por buenos. Por eso <strong>no se escribe «la maqueta cumple WCAG AA»</strong>, sino qué criterios se comprobaron, con qué resultado y en qué alcance.</p>
 
     <div class="box curio">
       <span class="label">¿Sabías que?</span>
@@ -256,34 +262,56 @@
   <div class="part part--2" id="parte2">
     <span class="tag">Parte 2</span>
     <h2>Transferencia curricular: retos de esta sesión</h2>
-    <p class="lead">Cinco retos para inspeccionar vuestro prototipo: de la evaluación heurística y el recorrido cognitivo a la revisión WCAG AA, la gravedad y el informe.</p>
+    <p class="lead">Seis retos para empezar la Actividad D: de la indagación temprana a la evaluación heurística y el recorrido cognitivo a la revisión WCAG AA, la gravedad y el informe.</p>
   </div>
 
   <section id="reto1" class="sec--p" aria-labelledby="reto1-h">
-    <h3 id="reto1-h"><span class="num">2.1</span>Reto 1 · Evaluación heurística del prototipo</h3>
+    <h3 id="reto1-h"><span class="num">2.1</span>Reto 1 · Indagación temprana antes de inspeccionar</h3>
 
-    <p>Empezad por el método más asequible: revisar vuestro prototipo con las 10 heurísticas de Nielsen.</p>
+    <p>Antes de revisar el prototipo con criterios de experto, recuperad la voz de las personas usuarias. Es la familia de la <strong>indagación</strong>, y es obligatoria en la Actividad D.</p>
 
     <div class="box challenge">
-      <span class="label">Reto 1 · Cada uno por su cuenta, luego en común</span>
-      <p>Cada miembro recorre el prototipo <strong>por separado</strong> con las 10 heurísticas al lado y anota los incumplimientos. Después <strong>combinad</strong> las listas en una sola tabla de hallazgos sin duplicados.</p>
+      <span class="label">Reto 1 · Preguntad y observad primero</span>
+      <p>Aplicad un método de indagación breve con una o dos personas del perfil (entrevista corta u observación) sobre cómo resuelven hoy la tarea clave y qué esperan del sistema. Anotad las respuestas con códigos de participante y vinculadlas a lo que vais a inspeccionar.</p>
+    </div>
+
+    <p>Cómo sacarle partido:</p>
+    <ul>
+      <li>Preguntad por <strong>hechos</strong> («cuénteme la última vez que pidió cita»), no por opiniones ni hipótesis.</li>
+      <li>Usad lo que descubráis para <strong>priorizar el alcance</strong> de la inspección: qué pantallas y qué tareas revisar primero.</li>
+      <li>Pedid <strong>consentimiento informado</strong> y tratad los datos con cuidado.</li>
+      <li>La indagación se repetirá, más breve, <strong>después del test</strong> (Sesión 11): mismo método, distinta pregunta.</li>
+    </ul>
+    <p>En el caso principal, con Mari Carmen la pregunta útil es qué necesitaría ver para estar segura de que la cita quedó guardada; en el complementario, con Marta, en qué momento duda al pagar en la parada.</p>
+  </section>
+
+
+  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
+    <h3 id="reto2-h"><span class="num">2.2</span>Reto 2 · Evaluación heurística del prototipo</h3>
+
+    <p>Empezad por el método más asequible: revisar vuestro prototipo con las 10 heurísticas de Nielsen. En el caso principal, el de Mari Carmen, la heurística 1 (visibilidad del estado) salta en cuanto se pulsa «Confirmar» y no aparece ningún indicador; en el complementario, el de Marta, salta la 1 y la ley de Fitts en el botón «Pagar y subir».</p>
+
+    <div class="box challenge">
+      <span class="label">Reto 2 · Cada uno por su cuenta, luego en común</span>
+      <p><strong>Tres evaluadores (E1, E2 y E3)</strong> recorren el prototipo <strong>por separado</strong>, con las pantallas y flujos que les toquen y las 10 heurísticas al lado, y anotan los incumplimientos. Después <strong>combinad</strong> las listas en una sola tabla de hallazgos sin duplicados.</p>
     </div>
 
     <p>Para que funcione:</p>
     <ul>
       <li>Trabajad <strong>en solitario primero</strong>: combinar después detecta más que en grupo desde el inicio.</li>
+      <li>Dejad constancia de <strong>qué revisó cada evaluador</strong> y cuántos hallazgos registró: la plantilla de la Actividad D lo pide.</li>
       <li>Para cada hallazgo, anotad <strong>qué heurística</strong> incumple y <strong>dónde</strong>.</li>
       <li>No propongáis aún la solución: primero, detectar bien.</li>
     </ul>
   </section>
 
-  <section id="reto2" class="sec--p" aria-labelledby="reto2-h">
-    <h3 id="reto2-h"><span class="num">2.2</span>Reto 2 · Recorrido cognitivo de la tarea clave</h3>
+  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
+    <h3 id="reto3-h"><span class="num">2.3</span>Reto 3 · Recorrido cognitivo de la tarea clave</h3>
 
-    <p>Cambiad de lente: ahora miráis con los ojos de quien llega por primera vez.</p>
+    <p>Cambiad de lente: ahora miráis con los ojos de quien llega por primera vez. Con Mari Carmen, la tarea clave es «pedir cita con el Dr. Ramos»; con Marta, «pagar y validar» antes de subir al autobús.</p>
 
     <div class="box challenge">
-      <span class="label">Reto 2 · Las cuatro preguntas, paso a paso</span>
+      <span class="label">Reto 3 · Las cuatro preguntas, paso a paso</span>
       <p>Recorred la <strong>tarea clave</strong> paso a paso y, en cada uno, responded: ¿el usuario buscará el <strong>efecto correcto</strong>?, ¿<strong>verá</strong> la acción?, ¿la <strong>asociará</strong> con su meta?, ¿<strong>notará el progreso</strong>? Anotad cada «no».</p>
     </div>
 
@@ -295,14 +323,14 @@
     </ul>
   </section>
 
-  <section id="reto3" class="sec--p" aria-labelledby="reto3-h">
-    <h3 id="reto3-h"><span class="num">2.3</span>Reto 3 · Inspección de accesibilidad WCAG AA</h3>
+  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
+    <h3 id="reto4-h"><span class="num">2.4</span>Reto 4 · Inspección de accesibilidad WCAG AA</h3>
 
     <p>El método obligatorio e irrenunciable: comprobar la conformidad con las WCAG nivel AA.</p>
 
     <div class="box challenge">
-      <span class="label">Reto 3 · Automático y manual</span>
-      <p>Pasad una <strong>inspección de accesibilidad</strong> a vuestro prototipo: una herramienta automática (WAVE, axe, Lighthouse) <strong>y</strong> una revisión manual (contraste, teclado, foco, etiquetas, textos alternativos). Registrad cada incumplimiento con su criterio WCAG.</p>
+      <span class="label">Reto 4 · Automático y manual</span>
+      <p>Pasad una <strong>inspección de accesibilidad</strong> a vuestro prototipo siguiendo los <strong>criterios de WAI Easy Checks</strong>: una herramienta automática (WAVE, axe, Lighthouse) <strong>y</strong> una revisión manual (contraste, teclado, foco, etiquetas, textos alternativos). Registrad cada criterio con su <strong>estado</strong> (cumple en el alcance comprobado / no cumple / no verificable con este prototipo / no aplica) y, en los incumplimientos, su criterio WCAG 2.1 AA y su evidencia.</p>
     </div>
 
     <p>Recordad de la Sesión 01:</p>
@@ -310,60 +338,82 @@
       <li>Las herramientas automáticas detectan solo una parte (~30–55 %): la revisión manual es imprescindible.</li>
       <li>Comprobad lo que la máquina no ve: orden de foco, sentido de los textos alternativos, manejo solo con teclado.</li>
       <li>El nivel <strong>AA</strong> es el <strong>mínimo del proyecto</strong>: lo que falle aquí, hay que corregirlo.</li>
+      <li>No deis por bueno lo que la maqueta no permite comprobar: usad «<strong>no verificable con este prototipo</strong>» y decidlo en el informe.</li>
     </ul>
+
+    <h4>Las tres comprobaciones de accesibilidad del proyecto</h4>
+    <div class="table-scroll">
+    <table class="data">
+      <caption>Cuándo se comprueba la accesibilidad en el proyecto y con qué papel; los criterios son siempre los mismos (Easy Checks, WCAG 2.1 AA).</caption>
+      <thead>
+        <tr><th scope="col">Cuándo</th><th scope="col">Qué es</th><th scope="col">Para qué sirve</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Sesión 08 · autocomprobación</th><td>Filtro rápido del equipo antes de dar el prototipo por terminado</td><td>Llegar a la inspección sin fallos evidentes</td></tr>
+        <tr><th scope="row">Sesión 10 · inspección formal (hoy)</th><td>Revisión completa con Easy Checks, manual y automática, con estados y evidencia</td><td>Es la que se documenta en el informe de evaluación</td></tr>
+        <tr><th scope="row">Sesión 12 · reverificación</th><td>Nueva comprobación de los criterios corregidos sobre el prototipo final</td><td>Demostrar que lo detectado se arregló</td></tr>
+      </tbody>
+    </table>
+    </div>
   </section>
 
-  <section id="reto4" class="sec--p" aria-labelledby="reto4-h">
-    <h3 id="reto4-h"><span class="num">2.4</span>Reto 4 · Valorad la gravedad y priorizad</h3>
+  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
+    <h3 id="reto5-h"><span class="num">2.5</span>Reto 5 · Valorad la gravedad y priorizad</h3>
 
     <p>Una lista de problemas sin prioridad no guía la acción. Ponedle gravedad a cada hallazgo.</p>
 
     <div class="box challenge">
-      <span class="label">Reto 4 · Cosmético, menor o grave</span>
-      <p>Clasificad cada hallazgo por <strong>gravedad</strong> (cosmético, menor, grave) y ordenad la tabla. Marcad como <strong>prioritarios</strong> los graves y los incumplimientos de accesibilidad AA.</p>
+      <span class="label">Reto 5 · Cosmético (1), menor (2) o grave (3)</span>
+      <p>Clasificad cada hallazgo por <strong>gravedad</strong> con la escala del proyecto —cosmético (1), menor (2) o grave (3)— y ordenad la tabla. Marcad como <strong>prioritarios</strong> los graves y los incumplimientos de accesibilidad AA.</p>
     </div>
 
     <div class="table-scroll">
     <table class="data">
-      <caption>Una escala sencilla de gravedad para vuestros hallazgos.</caption>
+      <caption>La escala de gravedad del proyecto: el nombre y su valor numérico, que es el que se registra en el informe y en la plantilla de la Actividad D.</caption>
       <thead>
-        <tr><th scope="col">Gravedad</th><th scope="col">Qué significa</th><th scope="col">Prioridad</th></tr>
+        <tr><th scope="col">Gravedad</th><th scope="col">Valor</th><th scope="col">Qué significa</th><th scope="col">Prioridad</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row">Cosmético</th><td>Molesta, pero no impide la tarea</td><td>Baja</td></tr>
-        <tr><th scope="row">Menor</th><td>Dificulta o ralentiza la tarea</td><td>Media</td></tr>
-        <tr><th scope="row">Grave</th><td>Impide completar la tarea o excluye a usuarios</td><td>Alta</td></tr>
+        <tr><th scope="row">Cosmético</th><td>1</td><td>Molestia menor: no impide la tarea</td><td>Baja</td></tr>
+        <tr><th scope="row">Menor</th><td>2</td><td>Enlentece o confunde</td><td>Media</td></tr>
+        <tr><th scope="row">Grave</th><td>3</td><td>Impide completar la tarea o deja una duda grave; también excluye a usuarios</td><td>Alta</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Los incumplimientos de accesibilidad AA suelen ser <strong>graves</strong>: excluyen a personas, no solo molestan.</p>
+    <p>Los incumplimientos de accesibilidad AA suelen ser <strong>graves (3)</strong>: excluyen a personas, no solo molestan.</p>
+    <p>Es la misma escala del Tema 3 y de los apuntes del Tema 4, y es el número —1, 2 o 3— el que se anota en el informe. La escala clásica de Nielsen va de 0 a 4 y no equivale punto por punto a esta, que es más simple.</p>
   </section>
 
-  <section id="reto5" class="sec--p" aria-labelledby="reto5-h">
-    <h3 id="reto5-h"><span class="num">2.5</span>Reto 5 · Redactad el informe de hallazgos</h3>
+  <section id="reto6" class="sec--p" aria-labelledby="reto6-h">
+    <h3 id="reto6-h"><span class="num">2.6</span>Reto 6 · Redactad el informe de hallazgos</h3>
 
     <p>Una inspección sin informe no sirve. El valor está en comunicar qué arreglar y por qué.</p>
 
     <div class="box challenge">
-      <span class="label">Reto 5 · El informe de evaluación</span>
-      <p>Reunid todos los hallazgos en un <strong>informe</strong>: cada uno con su descripción, dónde ocurre, qué regla o criterio incumple, su gravedad y una <strong>recomendación</strong> de mejora. Ordenadlo por prioridad.</p>
+      <span class="label">Reto 6 · El informe de evaluación</span>
+      <p>Reunid todos los hallazgos en un <strong>informe</strong>: cada uno con su <strong>identificador</strong> (I-01, I-02…), su descripción, dónde ocurre, qué regla o criterio incumple, la <strong>evidencia</strong>, quién lo detectó, su <strong>gravedad</strong> (1 a 3), el <strong>requisito afectado</strong>, la <strong>recomendación</strong> de mejora y la <strong>actividad a la que vuelve</strong> (A, B o C). Ordenadlo por prioridad.</p>
     </div>
 
-    <p>Una ficha de hallazgo bien formada:</p>
+    <p>Cada hallazgo de la inspección se identifica como <strong>I-01, I-02…</strong> (los del test, en la Sesión 11, serán <strong>T-01, T-02…</strong>). Una ficha de hallazgo bien formada:</p>
     <figure class="codefig">
-    <pre class="code"><code><span class="kw">ID:</span> H-03   <span class="kw">Gravedad:</span> Grave
-<span class="kw">Dónde:</span> Pantalla de confirmación de billete
-<span class="kw">Regla:</span> WCAG 1.4.3 (contraste) <span class="cm">// también Nielsen: visibilidad</span>
-<span class="kw">Problema:</span> El texto del importe (gris claro) no
+    <pre class="code"><code><span class="kw">ID:</span> I-03   <span class="kw">Gravedad:</span> Grave (3)   <span class="kw">Detectado por:</span> E1, E3
+<span class="kw">Dónde:</span> Pantalla «Cita guardada»
+<span class="kw">Criterio:</span> WCAG 1.4.3 (contraste) <span class="cm">// también Nielsen H1: visibilidad</span>
+<span class="kw">Problema:</span> El texto de la fecha (gris claro) no
         alcanza el contraste mínimo AA sobre blanco.
-<span class="kw">Recomendación:</span> Subir el contraste a ≥ 4,5:1.</code></pre>
+<span class="kw">Evidencia:</span> Medida 3,1:1 con el medidor de contraste
+        (captura adjunta).
+<span class="kw">Requisito afectado:</span> R-02 (la cita, en texto, con
+        médico, día, hora y centro)
+<span class="kw">Recomendación:</span> Oscurecer el texto hasta ≥ 4,5:1.
+<span class="kw">Vuelve a:</span> Actividad C (7.4.4)</code></pre>
     <figcaption>Ejemplo de ficha de hallazgo de inspección.</figcaption>
     </figure>
     <p>Parte de este reto es trabajo no presencial: montad el informe entre todos y ordenadlo por gravedad.</p>
   </section>
 
   <section id="entorno" class="sec--p" aria-labelledby="entorno-h">
-    <h3 id="entorno-h"><span class="num">2.6</span>Por qué te concierne como ingeniero o ingeniera</h3>
+    <h3 id="entorno-h"><span class="num">2.7</span>Por qué te concierne como ingeniero o ingeniera</h3>
 
     <p>La inspección de accesibilidad no es solo buena práctica: es <strong>obligatoria por ley</strong> (Directiva 2019/882, EN 301 549) y cubre competencias del plan docente (CI17, CG03, CB03, CB04).</p>
     <p>Saber inspeccionar una interfaz —con heurísticas y contra norma— es una destreza profesional directamente empleable.</p>
@@ -389,7 +439,7 @@
     <h3 id="actividad-h"><span class="num">3.1</span>Al menos un método de cada familia</h3>
 
     <p>La Actividad D de vuestro proyecto pide aplicar <strong>al menos un método de cada familia</strong>: indagación, inspección y test.</p>
-    <p>La <strong>inspección es obligatoria</strong>, y hoy ponéis sus cimientos. Lo más asequible para empezar es la evaluación heurística en equipo.</p>
+    <p>La <strong>inspección es obligatoria</strong> y hoy la hacéis entera: con <strong>tres evaluadores</strong> y los <strong>tres métodos</strong> (evaluación heurística, recorrido cognitivo e inspección de accesibilidad). Hoy también dais el primer paso de la indagación, que se completará tras el test.</p>
 
     <h4>Lo que habéis producido hoy</h4>
     <ul>
@@ -397,6 +447,7 @@
       <li>Un <strong>recorrido cognitivo</strong> de la tarea clave.</li>
       <li>Una <strong>inspección de accesibilidad WCAG AA</strong> (obligatoria).</li>
       <li>Un <strong>informe de hallazgos</strong> con gravedad y recomendaciones.</li>
+      <li>Las notas de la <strong>indagación temprana</strong> con personas del perfil.</li>
     </ul>
     <p>La inspección de accesibilidad es, además, requisito mínimo del bloque: no es opcional.</p>
   </section>
@@ -413,9 +464,9 @@
         <tr><th scope="col">Método</th><th scope="col">Qué aporta al informe</th><th scope="col">¿Obligatorio?</th></tr>
       </thead>
       <tbody>
-        <tr><th scope="row">Evaluación heurística</th><td>Lista de problemas de usabilidad con gravedad</td><td>Recomendado (inspección)</td></tr>
-        <tr><th scope="row">Recorrido cognitivo</th><td>Puntos de atasco para el usuario nuevo</td><td>Opcional (inspección)</td></tr>
-        <tr><th scope="row">Inspección WCAG AA</th><td>Incumplimientos de accesibilidad con su criterio</td><td>Sí (mínimo del bloque)</td></tr>
+        <tr><th scope="row">Evaluación heurística</th><td>Lista de problemas de usabilidad con gravedad</td><td>Sí (tres evaluadores)</td></tr>
+        <tr><th scope="row">Recorrido cognitivo</th><td>Puntos de atasco para el usuario nuevo</td><td>Sí (tarea clave)</td></tr>
+        <tr><th scope="row">Inspección WCAG AA con Easy Checks</th><td>Incumplimientos de accesibilidad con su criterio y su estado</td><td>Sí (mínimo del bloque)</td></tr>
       </tbody>
     </table>
     </div>
@@ -430,12 +481,14 @@
     <p>No evaluáis «si os gusta», sino si cumple lo que prometisteis.</p>
 
     <figure class="codefig">
-    <pre class="code"><code><span class="cm"># Meta de la Actividad B</span>
+    <pre class="code"><code><span class="cm"># Meta de la Actividad B (caso de Mari Carmen)</span>
 Todo el texto cumple contraste <span class="kw">WCAG AA</span> (1.4.3)
 
 <span class="cm"># Hallazgo de la inspección (Actividad D)</span>
-El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
-→ gravedad: grave → recomendación: subir contraste</code></pre>
+I-03: la fecha en gris claro <span class="kw">NO</span> cumple 1.4.3 (3,1:1)
+→ gravedad: grave (3) → requisito R-02
+→ recomendación: oscurecer el texto hasta ≥ 4,5:1
+→ vuelve a la Actividad C (7.4.4)</code></pre>
     <figcaption>Del requisito de la Actividad B al hallazgo de la inspección.</figcaption>
     </figure>
 
@@ -456,7 +509,8 @@ El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
       <li><b>Hoy · Inspección</b>Detectáis problemas posibles, sin usuarios, y comprobáis WCAG AA.</li>
       <li><b>Sesión 11 · Test con usuarios</b>Personas reales realizan tareas; confirmáis qué problemas son reales y medís las metas.</li>
       <li><b>Indagación</b>Entrevistas o cuestionarios que explican el porqué de lo observado.</li>
-      <li><b>Cierre de la Actividad D</b>Informe de evaluación completo con las tres familias y propuestas de mejora.</li>
+      <li><b>Cierre de la Actividad D</b>Informe de evaluación completo con las tres familias y propuestas de mejora priorizadas.</li>
+      <li><b>Sesión 12 · Prototipo final</b>Las mejoras del informe se aplican al prototipo y se reverifica la accesibilidad.</li>
     </ul>
 
     <p>Llegaréis al test con un prototipo ya depurado: así los participantes os ayudarán a encontrar lo que de verdad no se ve sin ellos.</p>
@@ -479,12 +533,12 @@ El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
 
     <details class="check">
       <summary>¿Cuáles son los cinco pasos de una inspección?</summary>
-      <p>Definir el alcance, recorrer con criterios, registrar los hallazgos, valorar su gravedad y redactar el informe. La gravedad permite priorizar qué arreglar primero.</p>
+      <p>Definir el alcance, recorrer con criterios, registrar los hallazgos, valorar su gravedad —cosmético (1), menor (2), grave (3)— y redactar el informe. La gravedad permite priorizar qué arreglar primero.</p>
     </details>
 
     <details class="check">
       <summary>¿En qué consisten la evaluación heurística y el recorrido cognitivo?</summary>
-      <p>La heurística contrasta la interfaz con las 10 heurísticas de Nielsen (3-5 evaluadores que combinan hallazgos). El recorrido cognitivo recorre una tarea paso a paso con la mirada de un usuario nuevo, evaluando la facilidad de aprendizaje.</p>
+      <p>La heurística contrasta la interfaz con las 10 heurísticas de Nielsen (en el proyecto, tres evaluadores que trabajan por separado y combinan hallazgos). El recorrido cognitivo recorre una tarea paso a paso con la mirada de un usuario nuevo, evaluando la facilidad de aprendizaje.</p>
     </details>
 
     <details class="check">
@@ -511,17 +565,17 @@ El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
       <dt>Métodos de inspección</dt>
       <dd>Aquellos en que un experto examina la interfaz contra reglas conocidas, sin usuarios. Rápidos y baratos; detectan problemas potenciales.</dd>
       <dt>Evaluación heurística</dt>
-      <dd>Inspección que contrasta la interfaz con un conjunto de principios (las 10 heurísticas de Nielsen). Suele hacerse con 3-5 evaluadores que combinan hallazgos.</dd>
+      <dd>Inspección que contrasta la interfaz con un conjunto de principios (las 10 heurísticas de Nielsen). En el proyecto la realizan tres evaluadores por separado, que después combinan sus hallazgos.</dd>
       <dt>Recorrido cognitivo</dt>
       <dd>Inspección que recorre una tarea paso a paso con la mirada de un usuario nuevo; evalúa la facilidad de aprendizaje con cuatro preguntas por paso.</dd>
       <dt>Inspección de accesibilidad</dt>
       <dd>Inspección de conformidad centrada en la accesibilidad: comprueba si el sistema cumple las WCAG (nivel AA), con herramientas automáticas y revisión manual.</dd>
       <dt>Gravedad</dt>
-      <dd>Clasificación de un hallazgo según su impacto: cosmético, menor o grave. Permite priorizar las correcciones.</dd>
+      <dd>Clasificación de un hallazgo según su impacto, con la escala del proyecto: cosmético (1), menor (2) o grave (3). Permite priorizar las correcciones.</dd>
       <dt>Reglas de oro de Shneiderman</dt>
       <dd>Conjunto alternativo de ocho principios de diseño de interfaces, con ideas que se solapan con las heurísticas de Nielsen.</dd>
       <dt>Informe de evaluación</dt>
-      <dd>Documento que reúne los hallazgos con su gravedad y recomendaciones de mejora.</dd>
+      <dd>Documento que reúne los hallazgos, cada uno con su identificador, evidencia, gravedad, requisito afectado, recomendación y actividad a la que vuelve.</dd>
     </dl>
   </section>
 
@@ -557,7 +611,7 @@ El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
     <p>Normas técnicas y marco legal:</p>
     <ol class="refs" start="6">
       <li>UNE-EN ISO 9241-210:2019. <em>Diseño centrado en el operador humano para sistemas interactivos</em> (Actividad D: evaluación).</li>
-      <li>W3C-WAI, <em>WCAG 2.2</em> (nivel AA); UNE-EN 301&nbsp;549. Directiva (UE) 2019/882; RD 1112/2018.</li>
+      <li>W3C-WAI, <em>WCAG 2.1</em> (nivel AA); UNE-EN 301&nbsp;549. Directiva (UE) 2019/882; RD 1112/2018.</li>
     </ol>
     <p>Recursos en línea:</p>
     <ol class="refs" start="8">
@@ -571,7 +625,7 @@ El importe en gris claro <span class="kw">NO</span> cumple 1.4.3
 <footer>
   <div class="wrap">
     <p>Material de apoyo docente · Sesión 10 de laboratorio: <em>Evaluación por inspección y revisión WCAG AA (inicio de la Actividad D)</em> · Asignatura <em>Diseño e Interacción en Sistemas de Información</em> (501282).</p>
-    <p>Escuela Politécnica · Universidad de Extremadura · Curso 2026/2027. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
+    <p>Escuela Politécnica · Universidad de Extremadura. Documento elaborado bajo los principios del Diseño Universal para el Aprendizaje (DUA) y conforme a WCAG&nbsp;2.1 nivel AA.</p>
   </div>
 </footer>
 
